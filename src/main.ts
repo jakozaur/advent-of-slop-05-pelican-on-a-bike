@@ -29,7 +29,6 @@ type Release = {
   id: string;
   model: string;
   vendor: string;
-  lab: string; // the lab's own name, when `vendor` is "Other"
   date: string; // YYYY-MM-DD
   dateKind: 'release' | 'published';
   rep: number;
@@ -48,9 +47,9 @@ const colors: Record<string, string> = {
   Mistral: '#df3c6c',
   'Z.ai': '#3f9440',
   Moonshot: '#7d8794',
-  Other: '#a98a63',
 };
-const color = (vendor: string): string => colors[vendor] ?? colors.Other!;
+const smallLab = '#a98a63'; // the labs with a release or three share one colour
+const color = (vendor: string): string => colors[vendor] ?? smallLab;
 
 const el = <T extends Element>(id: string): T => {
   const found = document.getElementById(id);
@@ -152,7 +151,7 @@ const showCaption = (variant: Variant): void => {
   const post = el<HTMLAnchorElement>('post');
   post.href = variant.post;
   const [, year, month, date] = /\/(\d{4})\/(\w{3})\/(\d+)\//.exec(variant.post) ?? [];
-  post.textContent = year === undefined ? 'his post' : `post of ${date} ${month} ${year}`;
+  post.textContent = year === undefined ? 'Post' : `Post of ${date} ${month} ${year}`;
 };
 
 // --- The chart: one dot per release, by date and score. It is also the map of where the player is. ---
@@ -258,7 +257,7 @@ const show = (announce: boolean): void => {
   // Read out only what the visitor picked, not every frame of the film.
   el<HTMLElement>('model').setAttribute('aria-live', announce ? 'polite' : 'off');
   el<HTMLElement>('model').textContent = release.model;
-  el<HTMLElement>('vendor').textContent = release.vendor === 'Other' ? release.lab : release.vendor;
+  el<HTMLElement>('vendor').textContent = release.vendor;
   el<HTMLElement>('vendorDot').style.background = color(release.vendor);
 
   variantsBox.hidden = release.variants.length < 2;
@@ -354,6 +353,7 @@ const inFilm = (release: Release, vendor: string | null): boolean =>
 const applyFilter = (): void => {
   const current = shown[index];
   shown = all.filter((release) => inFilm(release, lab));
+  document.body.dataset.mode = frontierOnly ? 'film' : 'all';
   for (const release of all) {
     const dot = dots.get(release.id)!;
     dot.classList.toggle('dim', lab !== null && release.vendor !== lab);
@@ -367,11 +367,8 @@ const applyFilter = (): void => {
     const inside = all.filter((release) => inFilm(release, vendor));
     const count = inside.length;
     chip.setAttribute('aria-pressed', String(vendor === lab));
-    chip.disabled = count === 0;
-    // The small labs share one chip; when only one of them is in view, it carries that lab's name.
-    const labs = new Set(inside.map((release) => release.lab));
-    const name = vendor === 'Other' && labs.size === 1 ? [...labs][0] : chip.dataset.name;
-    chip.lastChild!.textContent = `${name} ${count}`;
+    chip.hidden = count === 0; // a lab with nothing in the film is not offered there
+    chip.lastChild!.textContent = `${chip.dataset.name} ${count}`;
   }
   drawFrontier();
   // Stay on the same release if it is still there, else start this story from its beginning.
@@ -402,13 +399,13 @@ const drawFilter = (): void => {
   const counts = new Map<string, number>();
   for (const release of all) counts.set(release.vendor, (counts.get(release.vendor) ?? 0) + 1);
   const names = [...counts.keys()].sort(
-    (a, b) => Number(a === 'Other') - Number(b === 'Other') || counts.get(b)! - counts.get(a)!,
+    (a, b) => counts.get(b)! - counts.get(a)! || a.localeCompare(b),
   );
   for (const vendor of ['', ...names]) {
     const chip = document.createElement('button');
     chip.type = 'button';
     chip.dataset.vendor = vendor;
-    chip.dataset.name = vendor === '' ? 'All labs' : vendor === 'Other' ? 'Other labs' : vendor;
+    chip.dataset.name = vendor === '' ? 'All labs' : vendor;
     if (vendor !== '') {
       const dot = document.createElement('span');
       dot.className = 'dot';
@@ -429,8 +426,6 @@ const drawFilter = (): void => {
 
 drawChart();
 drawFilter();
-el<HTMLElement>('count').textContent = String(all.length);
-el<HTMLElement>('filmCount').textContent = String(nearRecord.size);
 
 playButton.addEventListener('click', () => (playing ? pause() : play()));
 el<HTMLButtonElement>('prev').addEventListener('click', () => {

@@ -95,6 +95,13 @@ a {
   object-fit: contain;
 }
 
+/* Showing every release lists every lab, two more rows of chips, so the picture gives up that much. */
+@media (min-width: 1001px) {
+  body[data-mode='all'] .stage {
+    height: clamp(15rem, calc(100vh - 26.75rem), 34rem);
+  }
+}
+
 /* The card is as tall as the picture and no taller, whatever it holds, so nothing under it moves during the film. */
 .card {
   display: flex;
@@ -273,8 +280,7 @@ a {
 }
 
 .credit {
-  margin-top: auto !important;
-  padding-top: 0.5rem;
+  margin-top: 0.6rem !important;
   color: var(--soft);
   font-size: 0.9375rem;
 }
@@ -389,14 +395,26 @@ a {
   gap: 0.25rem;
 }
 
-.filter button:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-
 .filter button[aria-pressed='true'] {
   border-color: var(--ink);
   font-weight: 700;
+}
+
+footer h2,
+footer h3 {
+  margin: 1.25rem 0 0.4rem;
+  color: var(--ink);
+  font-stretch: 80%;
+  line-height: 1.1;
+}
+
+footer h2 {
+  margin-top: 0.25rem;
+  font-size: 1.5rem;
+}
+
+footer h3 {
+  font-size: 1.125rem;
 }
 
 footer .thanks q {
