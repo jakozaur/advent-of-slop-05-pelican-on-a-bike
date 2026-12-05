@@ -5,6 +5,8 @@
   --soft: #4d646d;
   --line: #b9ccd2;
   --bill: #f2921d;
+  --bill-low: #f7bd77;
+  --bill-high: #efdcc0;
   --sea: #17647f;
   font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
   color: var(--ink);
@@ -50,20 +52,8 @@ a {
 }
 
 .byline {
-  margin: 0.8rem 0 0;
+  margin: 0.8rem 0 1.5rem;
   font-size: 1.125rem;
-  font-weight: 600;
-}
-
-.lede {
-  max-width: 62ch;
-  margin: 0.5rem 0 1.5rem;
-  color: var(--soft);
-  font-size: 1.0625rem;
-}
-
-.lede q {
-  color: var(--ink);
   font-weight: 600;
 }
 
@@ -114,11 +104,15 @@ a {
   border-radius: 3px;
 }
 
+/* The card is as tall as the picture and no taller, whatever it holds, so nothing under it moves during the film. */
 .card {
   display: flex;
   flex-direction: column;
   align-self: stretch;
   min-width: 0;
+  height: 0;
+  min-height: 100%;
+  overflow: hidden;
 }
 
 .card p {
@@ -162,15 +156,33 @@ a {
 .score {
   display: grid;
   gap: 0.3rem;
-  margin: 1rem 0;
-  padding: 0.9rem 0 0;
-  border-top: 2px solid var(--ink);
+  margin: 0.75rem 0 1rem;
 }
 
 .score > div {
+  position: relative;
   display: grid;
   grid-template-columns: 5.5rem 1fr;
   align-items: center;
+  cursor: help;
+}
+
+/* What each of the three raters gave, on hover, focus or tap. */
+.score > div[data-tip]:hover::after,
+.score > div[data-tip]:focus::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 5.5rem;
+  bottom: calc(100% + 2px);
+  z-index: 2;
+  padding: 0.35rem 0.6rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  white-space: pre;
+  border-radius: 4px;
+  pointer-events: none;
 }
 
 .score dt {
@@ -208,14 +220,6 @@ a {
   box-shadow: inset 0 0 0 1.5px var(--ink);
 }
 
-.pips i.on {
-  background: var(--bill);
-}
-
-.pips i.half {
-  background: linear-gradient(90deg, var(--bill) 50%, var(--line) 50%);
-}
-
 .variants > p {
   margin-bottom: 0.4rem;
   color: var(--soft);
@@ -224,11 +228,13 @@ a {
 .thumbs {
   display: flex;
   align-items: stretch;
-  flex-wrap: wrap;
   gap: 0.4rem;
+  overflow-x: auto;
+  padding-bottom: 0.3rem;
 }
 
 .thumbs button {
+  flex: none;
   width: 5.5rem;
   padding: 2px;
   border: 2px solid var(--line);
@@ -254,7 +260,9 @@ a {
 
 .thumbs span {
   display: block;
-  overflow-wrap: anywhere;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .credit {
@@ -409,6 +417,10 @@ a {
   font-weight: 700;
 }
 
+footer .thanks q {
+  font-weight: 600;
+}
+
 footer .thanks {
   color: var(--ink);
   font-size: 1.0625rem;
@@ -423,7 +435,7 @@ footer {
   font-size: 0.9375rem;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1000px) {
   #app {
     padding: 2.75rem 1rem 2rem;
   }
@@ -439,6 +451,19 @@ footer {
 
   .card {
     order: 2;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .thumbs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .thumbs span {
+    overflow-wrap: anywhere;
+    white-space: normal;
   }
 
   .card h2 {
@@ -447,7 +472,6 @@ footer {
 
   .score {
     margin: 0.6rem 0;
-    padding-top: 0.6rem;
   }
 
   .score .total dd {

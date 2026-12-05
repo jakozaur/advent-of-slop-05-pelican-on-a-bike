@@ -16,11 +16,31 @@
     "alt": "Cream egg-shaped bird facing forward with orange triangular beak, two outlined wing loops and orange rectangle legs, perched at the apex of black lines joining two outlined wheels.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -41,11 +61,31 @@
     "alt": "Grey outlined circle head with two oval eyes and a chevron shape on top, an oval body, overlapped by a dark grey bar with two grey discs.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "neon": [
+      0,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -66,11 +106,31 @@
     "alt": "Light grey oval bird with round head and thin curved yellow beak sits atop a black triangle joining two large outlined wheels, two short line legs hanging down.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -91,11 +151,31 @@
     "alt": "Grey round bird facing front with orange triangle beak and orange legs stands over a black inverted-V bar connecting two solid black wheels on white background.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     1.5,
-     1.5,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      1.5,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -116,11 +196,31 @@
     "alt": "Pink circle with a black dot and a curved black stroke above grey circles, a grey rounded bar and thin vertical lines on white.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     0,
+     1,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -141,11 +241,31 @@
     "alt": "White ellipse with two black dots and scattered yellow bars on a grey block above two solid black circles, on sky blue background with green ground strip.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.5
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.5
+     ],
+     "astra": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -167,10 +287,30 @@
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
      0.5,
-     0.0,
-     0.0,
-     1.0
-    ]
+     0,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      0.5,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -191,11 +331,31 @@
     "alt": "Two large dark grey filled circles side by side with crossing dark lines rising to a small white oval with an eye dot and tiny orange beak.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -216,11 +376,31 @@
     "alt": "Blue-grey bird with round head, thin neck, orange triangular beak and two side wings stands atop an inverted-V of black lines joining two outline wheels on white.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     2.0,
-     1.5,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -241,11 +421,31 @@
     "alt": "Abstract yellow shield-like shape with black curved bar ending in two black dots, two small black ovals and angled black lines above, on white background.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     0.5,
-     1.0,
-     0.0,
+     0,
+     1,
+     0,
      0.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      0.5,
+      1.0,
+      0.0,
+      0.5
+     ],
+     "astra": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -266,11 +466,31 @@
     "alt": "Large yellow two-lobed heart-like blob with black ovals and squiggles on it, sitting on a grey bar with two black arrow shapes.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     0.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     0,
+     0,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -291,11 +511,31 @@
     "alt": "Pale grey bird with small head and orange triangular beak stands on a black triangle frame joining two plain black wheel circles on white background.",
     "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -316,11 +556,31 @@
     "alt": "Yellow oval with two stick legs and a black circle head trailing a curved black line stands beside a brown rectangular cart shape with two brown circle wheels on white.",
     "post": "https://simonwillison.net/2024/Nov/12/qwen25-coder/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -341,11 +601,31 @@
     "alt": "Two yellow ovals with a dot eye and a salmon beak shape facing left, over a black arch outline resting on a line with two solid black wheels.",
     "post": "https://simonwillison.net/2024/Nov/22/gemini-exp-1121/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -366,11 +646,31 @@
     "alt": "Light blue ellipse with two wing shapes above thin black lines and two half circles cut off at the bottom edge, on a white background.",
     "post": "https://simonwillison.net/2024/Nov/27/qwq/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -391,11 +691,31 @@
     "alt": "Large grey circle with two smaller grey circles at its sides and a black rectangle, with small grey shapes and a yellow dot above.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -416,11 +736,31 @@
     "alt": "Yellow oval with black outline and curved face-like marks sits above black circles and small outlined rectangles on a pale blue background.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
+     1,
      0.5,
-     0.5,
-     1.0
-    ]
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -441,11 +781,31 @@
     "alt": "Grey rounded body with small grey head and yellow triangle beak overlaps black line frame above two outlined wheels with grey hubs on white.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.5,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -466,11 +826,31 @@
     "alt": "Black line drawing of a white bird with orange pointed beak and raised wing perched at the apex of an inverted V joining two wheel circles on white.",
     "post": "https://simonwillison.net/2025/Mar/19/o1-pro/",
     "parts": [
-     2.0,
-     1.5,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "o1-pro-2.webp",
@@ -480,11 +860,31 @@
     "alt": "Outline bird with oval body, small round head and short orange beak perched atop an inverted-V line frame joining two outline wheels, with a small crank line, on white.",
     "post": "https://simonwillison.net/2025/Mar/19/o1-pro/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -505,11 +905,31 @@
     "alt": "White bird with straight orange pointed beak sits atop a small black bicycle of two wheels and triangle lines, orange legs down to the middle, blue sky and green ground.",
     "post": "https://simonwillison.net/2024/Dec/6/gemini-exp-1206/",
     "parts": [
-     2.0,
-     2.0,
-     3.0,
-     2.0
-    ]
+     2,
+     2,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -530,11 +950,31 @@
     "alt": "White oval with two dot eyes, yellow triangle on top and stick legs beside a grey blob with two round lumps, on brown ground under blue sky.",
     "post": "https://simonwillison.net/2024/Dec/9/llama-33-70b/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -555,11 +995,31 @@
     "alt": "Blue ellipse with two blue wing arcs, yellow circles and an orange triangle stands on two legs above stacked black rectangles, two black circles and a V of lines.",
     "post": "https://simonwillison.net/2025/Jan/8/phi-4/",
     "parts": [
-     1.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -580,11 +1040,31 @@
     "alt": "Grey geometric bird with triangular wings and yellow beak facing left sits on a grey angular cart-like body with two wheels and a curled handlebar, on white.",
     "post": "https://simonwillison.net/2024/Dec/19/gemini-thinking-mode/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -606,10 +1086,30 @@
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
      1.5,
-     2.0,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -630,11 +1130,31 @@
     "alt": "Thin grey line bicycle with two wheels and angular frame, a small pale bird with yellow triangular beak placed between the wheels below the frame.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     2.0,
-     2.0,
-     1.0,
-     1.0
-    ]
+     2,
+     3,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -655,11 +1175,31 @@
     "alt": "Flat white angular elongated shapes with curved bumps on a plain sky blue background, resembling a streamlined silhouette with no identifiable bird or bicycle parts.",
     "post": "https://simonwillison.net/2025/Jan/20/deepseek-r1/",
     "parts": [
-     0.0,
-     0.0,
-     0.0,
-     0.0
-    ]
+     0,
+     0,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "astra": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -680,11 +1220,31 @@
     "alt": "White oval body with small round head and orange triangle rests on a thick black horizontal bar joining two black circles, thin black lines beneath, light blue panel.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.0,
-     2.0,
-     1.0
-    ]
+     1,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -705,11 +1265,31 @@
     "alt": "Yellow blob bird with small orange beak pieces floating at right, separate from two outlined wheels joined by hexagonal lines and two vertical posts on light blue.",
     "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
     "parts": [
-     1.0,
-     1.5,
-     0.0,
-     1.0
-    ]
+     1,
+     2,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -730,11 +1310,31 @@
     "alt": "White rounded body with grey triangle, small oval head and orange diamond shape above it rests on a brown trapezoid frame joining two white wheels on light blue.",
     "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
     "parts": [
-     1.0,
-     1.5,
-     1.5,
-     1.5
-    ]
+     1,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      1.5,
+      1.5
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -755,11 +1355,31 @@
     "alt": "Outlined oval bird body with small head and large orange and yellow bill stands above a simple line bicycle with two crossed wheels, legs ending in orange dots near the pedal area.",
     "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
     "parts": [
-     3.0,
-     2.0,
-     3.0,
-     2.0
-    ]
+     3,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -780,11 +1400,31 @@
     "alt": "Outline drawing of a two-circle bird with dot eyes and a yellow beak, curved line wings, sitting on a horizontal bar between two large outlined wheels with diagonal lines.",
     "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "grok-3-2.webp",
@@ -794,11 +1434,31 @@
     "alt": "Black outline drawing: two large circles joined by straight lines, with an oval bird body, leaf-shaped tail, round head and yellow beak lying on top.",
     "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.0
-    ]
+     3,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "grok-3-3.webp",
@@ -808,11 +1468,31 @@
     "alt": "Line drawing of a small bird with yellow triangular beak and outstretched wing arcs standing on a horizontal bar joining two widely spaced circles.",
     "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -833,11 +1513,31 @@
     "alt": "Grey goose-like bird with open yellow bill and two wings stands with yellow legs on a black saddle atop a low V-shaped frame joining two spoked wheels.",
     "post": "https://simonwillison.net/2025/Feb/24/claude-37-sonnet-and-claude-code/",
     "parts": [
-     2.0,
-     2.0,
-     2.5,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "claude-3-7-sonnet-2.webp",
@@ -847,11 +1547,31 @@
     "alt": "White oval bird with orange triangular beak facing left resting on a black line frame joining two wheels with dashed inner rims, small circle near the front, white background.",
     "post": "https://simonwillison.net/2025/Feb/24/claude-37-sonnet-and-claude-code/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    },
    {
     "img": "claude-3-7-sonnet-3.webp",
@@ -861,11 +1581,31 @@
     "alt": "Small grey bird with orange beak crouched atop a black triangular bike frame with two spoked wheels, orange legs reaching to a chainring and pedal, green ground line.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     2.0,
-     2.5,
-     2.5,
-     2.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.5,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -886,11 +1626,31 @@
     "alt": "Cream egg-shaped bird body with thin curved neck, oval head and orange angular beak, standing on a black line frame of crossing struts between two outlined wheels, white background.",
     "post": "https://simonwillison.net/2025/Feb/27/introducing-gpt-45/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gpt-4-5-preview-2.webp",
@@ -900,11 +1660,31 @@
     "alt": "Small tan duck-like bird with short orange beak and curved neck perched atop a thin line bicycle made of two circles and a few crossing strokes.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -925,11 +1705,31 @@
     "alt": "White egg-shaped body with two yellow leg bars, a detached white triangle and yellow crescent above, two grey wheels on black posts joined by horizontal bars, light blue background.",
     "post": "https://simonwillison.net/2025/Mar/12/gemma-3/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -950,11 +1750,31 @@
     "alt": "Four blue wavy horizontal lines with flat segments, two black rectangles, and two black circles each with a narrow vertical rectangle, on a white background.",
     "post": "https://simonwillison.net/2025/Mar/16/olmo2/",
     "parts": [
-     0.0,
-     0.0,
-     0.0,
-     0.0
-    ]
+     0,
+     0,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "astra": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -975,11 +1795,31 @@
     "alt": "Grey oval bird with round head and small orange pointed beak facing left, overlapping two black circles joined by thick zigzag lines and a small hub circle.",
     "post": "https://simonwillison.net/2025/Mar/24/deepseek/",
     "parts": [
-     2.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     2,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1000,11 +1840,31 @@
     "alt": "Light grey bird with round head and large yellow pouch-like bill sits on a blue inverted-V frame between two dark wheels, wing touching a handlebar, thin legs dangling near a grey crank.",
     "post": "https://simonwillison.net/2025/Mar/25/gemini/",
     "parts": [
-     3.0,
-     2.0,
-     3.0,
-     2.0
-    ]
+     3,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      2,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-2-5-pro-experimental-03-25-2.webp",
@@ -1014,11 +1874,31 @@
     "alt": "White round bird with yellow bill and pink pouch sits atop a solid grey triangle frame between two dark spoked wheels, orange legs dangling, one pedal below.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     3.0,
-     2.5,
-     3.5,
-     2.0
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      3.5,
+      2.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1039,11 +1919,31 @@
     "alt": "Small white blob with black eye on a blue bar between two red wheels with green hubs, on grey ground under blue sky.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.5,
-     2.0,
-     1.5
-    ]
+     1,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1064,11 +1964,31 @@
     "alt": "Outline figure made of a circle on an ellipse with a triangle on top, two vertical lines, and a diagonal line to four grey circles.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      1,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1089,11 +2009,31 @@
     "alt": "White oval bird with round head and straight yellow bill perched on the apex of a blue triangular bike frame, yellow legs hanging toward orange pedals, brown handlebar.",
     "post": "https://simonwillison.net/2025/Apr/14/gpt-4-1/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1114,11 +2054,31 @@
     "alt": "Grey egg-shaped bird with round head and short orange beak perched on black stick lines joining two grey wheel discs on white background.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1139,11 +2099,31 @@
     "alt": "White oval body and round head with a thin yellow beak perched on the apex of dark lines joining two grey filled wheels, on a blank background.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.5,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1164,11 +2144,31 @@
     "alt": "White round bird with orange triangular beak sitting on a black bicycle with dark spoked wheels, orange legs to a pedal, sun, grass, and a text label.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     2.5
-    ]
+     2,
+     3,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -1189,11 +2189,31 @@
     "alt": "Small grey oval bird with tiny yellow beak hovering above a brown saddle on a black line bicycle with two empty circle wheels and angled handlebar stem.",
     "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
     "parts": [
-     1.5,
-     2.0,
-     1.5,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.0,
+      1.5,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1214,11 +2234,31 @@
     "alt": "Yellow chick-like bird with open orange beak perched on a post above two dark wheels joined by a bar and central hub, green ground line, pale blue background.",
     "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-2-5-flash-preview-04-17-2.webp",
@@ -1228,11 +2268,31 @@
     "alt": "Grey bird facing left with long curved neck and large orange-red bill, small body over the rear wheel of a dark line bicycle, orange legs on pedals, ground line.",
     "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     3,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-2-5-flash-preview-04-17-3.webp",
@@ -1242,11 +2302,31 @@
     "alt": "Slate grey bird with round head and pink pouch-shaped bill sitting over a black line bicycle with two wheels, triangle frame and pedal cranks, white background.",
     "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
     "parts": [
-     3.0,
-     3.0,
+     3,
+     3,
      2.5,
-     2.0
-    ]
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      4,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1267,11 +2347,31 @@
     "alt": "Blue blob bird with yellow triangle beak, brown rectangles and lighter blue wing sits on a black angular cart-like frame with two dark grey wheels marked with white crosses.",
     "post": "https://simonwillison.net/2025/Apr/29/qwen-3/",
     "parts": [
-     1.5,
-     1.0,
-     2.0,
-     1.0
-    ]
+     1,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      1.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      3,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "qwen3-32b-2.webp",
@@ -1281,11 +2381,31 @@
     "alt": "Light blue oval body with a small white circle head and an orange wedge sits on a black block above two solid black discs joined by angled lines.",
     "post": "https://simonwillison.net/2025/Nov/22/olmo-3/",
     "parts": [
-     1.0,
-     1.5,
-     2.0,
-     1.0
-    ]
+     1,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1306,11 +2426,31 @@
     "alt": "White egg-shaped bird with round head and short orange duck-like bill sits over a blue bicycle with oddly crossed frame tubes, brown saddle behind, yellow leg to a pedal.",
     "post": "https://simonwillison.net/2025/May/6/gemini-25-pro-preview/",
     "parts": [
-     2.0,
-     3.0,
-     3.5,
-     2.0
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1332,10 +2472,30 @@
     "post": "https://simonwillison.net/2025/May/20/gemini-25/",
     "parts": [
      2.5,
-     2.0,
-     2.5,
-     2.0
-    ]
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-2-5-flash-preview-05-20-2.webp",
@@ -1345,11 +2505,31 @@
     "alt": "White outlined bird with curved neck and orange pouch-like beak sits on a dark bicycle with grey spoked wheels, orange legs toward a pedal crank, white background.",
     "post": "https://simonwillison.net/2025/May/20/gemini-25/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1370,11 +2550,31 @@
     "alt": "Light grey egg-shaped bird with small round head and short orange bill perched on a pink three-line frame joining two black wheel circles, white background.",
     "post": "https://simonwillison.net/2025/May/22/code-with-claude-live-blog/",
     "parts": [
-     2.5,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "claude-opus-4-2.webp",
@@ -1384,11 +2584,31 @@
     "alt": "White round bird with orange bill pointing left and grey wings spread stands atop an orange V-shaped frame joining two wheels, orange legs reaching a small crank circle.",
     "post": "https://simonwillison.net/2025/Aug/5/claude-opus-41/",
     "parts": [
-     2.5,
-     2.5,
-     2.5,
-     2.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.5,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1409,11 +2629,31 @@
     "alt": "Cream bird with open orange bill and lavender wing hovers behind the handlebar of a grey bike with spoked wheels, brown saddle, orange pedals, and faint speed lines on white.",
     "post": "https://simonwillison.net/2025/May/22/code-with-claude-live-blog/",
     "parts": [
-     3.0,
-     2.5,
-     2.0,
-     2.0
-    ]
+     3,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1434,11 +2674,31 @@
     "alt": "White oval bird with round head, small orange beak and grey pointed tail sits above a low black frame with two small dark wheels, white sun, pale sky, grey-blue ground.",
     "post": "https://simonwillison.net/2025/Jun/10/magistral/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1459,11 +2719,31 @@
     "alt": "White circle over a yellow circle with an orange dot, a brown curved bar spanning the width like a branch, small black dots and brown strokes on blue.",
     "post": "https://simonwillison.net/2025/Jun/10/magistral/",
     "parts": [
-     1.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     1,
+     0,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1484,11 +2764,31 @@
     "alt": "Round white bird with short yellow beak sits on a dark grey bicycle with frame, crank and two orange pedals, pale blue background with ground shadow ellipse.",
     "post": "https://simonwillison.net/2025/Jun/10/o3-pro/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
+     2,
+     3,
+     3,
      2.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1509,11 +2809,31 @@
     "alt": "White bird with round head, yellow bill and pink pouch, brown tail, sits on a dark angular bicycle frame with two dark spoked wheels, orange legs toward a pedal, white background.",
     "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     3,
+     3,
+     1,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      3,
+      1,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1534,11 +2854,31 @@
     "alt": "Yellow bird with a round head, small orange beak and thin neck stands on a thick black bar linking two wheels with cross spokes, on a white background.",
     "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1559,11 +2899,31 @@
     "alt": "Large egg-shaped white bird with curved neck, crested head and long yellow bill leans forward over a dark bicycle, wing extended to the handlebar, foot on a pedal, speed lines.",
     "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1584,11 +2944,31 @@
     "alt": "Cream duck-like bird with raised wings and small pink beak atop a blue post, above grey slabs resembling a trailer with two small white wheels on blue.",
     "post": "https://simonwillison.net/2025/Jun/20/mistral-small-32/",
     "parts": [
-     2.0,
-     0.5,
-     0.5,
+     2,
+     2,
+     1,
      1.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      0.5,
+      0.5,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1609,11 +2989,31 @@
     "alt": "Grey oval blob with two small ovals, side flaps, a dot eye and orange curved beak, floating apart from a black rectangle with two black semicircle wheels on light blue.",
     "post": "https://simonwillison.net/2025/Jun/26/gemma-3n/",
     "parts": [
-     1.0,
-     0.5,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.5,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      1,
+      0,
+      1
+     ]
+    }
    },
    {
     "img": "gemma-3n-e4b-2.webp",
@@ -1623,11 +3023,31 @@
     "alt": "Cream bird body with small head and black triangular beak sits on a wavy black line connecting two solid black wheels, with a red ellipse and stray strokes on light blue.",
     "post": "https://simonwillison.net/2025/Jun/26/gemma-3n/",
     "parts": [
-     1.5,
-     1.0,
-     1.0,
-     1.0
-    ]
+     2,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1648,11 +3068,31 @@
     "alt": "White oval bird with yellow triangular beak, small wing and stick legs with yellow dots, above two empty wheel circles joined by slanted lines, green ground strip.",
     "post": "https://simonwillison.net/2025/Jul/10/grok-4/",
     "parts": [
-     2.0,
-     1.5,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1673,11 +3113,31 @@
     "alt": "White duck-like bird with an orange bill and orange legs perches atop a tall red frame joining two spoked wheels, with a dark saddle to its side and a small crank circle.",
     "post": "https://simonwillison.net/2025/Jul/11/kimi-k2/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1698,11 +3158,31 @@
     "alt": "White bird with small orange beak and raised wing lies facing left across a black bicycle frame below the saddle, with blue sky, cloud, sun and green ground.",
     "post": "https://simonwillison.net/2025/Jul/22/qwen3-235b-a22b-instruct-2507/",
     "parts": [
-     2.0,
-     3.0,
-     1.5,
-     3.0
-    ]
+     2,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      1.5,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      3
+     ]
+    }
    }
   ]
  },
@@ -1723,11 +3203,31 @@
     "alt": "Pale yellow round bird with yellow bill and red hanging pouch, body overlapping a triangular frame between two large black-outlined wheels, orange dots below, a black post with ball above.",
     "post": "https://simonwillison.net/2025/Jul/22/qwen3-coder/",
     "parts": [
-     3.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1748,11 +3248,31 @@
     "alt": "Pale round bird with orange beak and blue wing overlaps a purple quadrilateral between two grey wheels, with a seat post, T shape and scattered dots.",
     "post": "https://simonwillison.net/2025/Jul/25/qwen3-235b-a22b-thinking-2507/",
     "parts": [
-     2.0,
-     1.5,
-     1.0,
+     2,
+     2,
+     1,
      1.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      1.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1773,11 +3293,31 @@
     "alt": "White bird with orange bill and small pouch sits on a small red bicycle, grey wing extending to handlebars, orange legs to a pedal, with speed lines, shadow and ground line on pale blue.",
     "post": "https://simonwillison.net/2025/Jul/28/glm-45/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -1798,11 +3338,31 @@
     "alt": "Front-facing pale grey bird with two oval wings and short orange rectangular beak sits on a brown saddle, feet dangling, above a thin grey bike with spoked wheels.",
     "post": "https://simonwillison.net/2025/Jul/28/glm-45/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    },
    {
     "img": "glm-4-5-air-2.webp",
@@ -1812,11 +3372,31 @@
     "alt": "Cream blob bird with a small orange beak facing left above a dark V-shaped frame joining two spoked wheels, orange feet below, teal ground ellipse, blue sky.",
     "post": "https://simonwillison.net/2025/Jul/29/space-invaders/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1837,11 +3417,31 @@
     "alt": "Grey circle body and head with small orange triangle beak between two outlined circles, a diamond outline above and a horizontal line with dot ends.",
     "post": "https://simonwillison.net/2025/Jul/30/qwen3-30b-a3b-thinking-2507/",
     "parts": [
-     1.5,
-     1.0,
-     1.0,
-     1.0
-    ]
+     2,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "neon": [
+      2,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1862,11 +3462,31 @@
     "alt": "White oval bird with round head and small orange triangular beak, orange legs, overlapping two black circles, a square and stray thick black lines.",
     "post": "https://simonwillison.net/2025/Jul/31/qwen3-coder-flash/",
     "parts": [
-     2.0,
+     2,
      1.5,
-     1.5,
-     1.0
-    ]
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      1.5,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1887,11 +3507,31 @@
     "alt": "White pelican with long neck and yellow-orange pouch bill rides a red bicycle with grey wheels, wing extended to the handlebar, orange legs reaching a pedal, grey road.",
     "post": "https://simonwillison.net/2025/Aug/1/deep-think-in-the-gemini-app/",
     "parts": [
-     4.0,
-     4.0,
+     4,
+     4,
      4.5,
-     3.0
-    ]
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -1912,11 +3552,31 @@
     "alt": "Blue oval body with small blue head, red semicircle patch and orange stick legs over a black bar joining two dark filled circles, blue curved lines at each side.",
     "post": "https://simonwillison.net/2025/Aug/3/xbai-o4/",
     "parts": [
-     1.0,
+     2,
+     2,
      1.5,
-     1.5,
-     1.0
-    ]
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.5,
+      1.5,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -1937,11 +3597,31 @@
     "alt": "Outlined white bird with short orange bill and wing sits atop a red-framed bicycle with two widely spaced wheels, orange legs reaching down to a pedal crank.",
     "post": "https://simonwillison.net/2025/Aug/5/claude-opus-41/",
     "parts": [
-     2.0,
-     2.5,
-     3.5,
-     2.0
-    ]
+     2,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.5,
+      3.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1962,11 +3642,31 @@
     "alt": "Small yellow chick-like bird with an orange beak lies across the top of a dark line-drawn bicycle with two large white wheels and a rectangular saddle, on a pale blue background.",
     "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
     "parts": [
-     1.5,
+     2,
      2.5,
-     2.0,
-     2.0
-    ]
+     1,
+     2
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.5,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      1,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -1987,11 +3687,31 @@
     "alt": "Yellow chick-like bird with a small orange beak stands over a grey diamond shape flanked by two dark wheel rings, with a short lever on the right wheel.",
     "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
     "parts": [
-     2.0,
-     1.0,
+     2,
+     2,
      1.5,
      1.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.0,
+      1.5,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "gpt-oss-20b-2.webp",
@@ -2001,11 +3721,31 @@
     "alt": "Blue and white bird with a small orange beak seen front-on, overlapping two spoked wheels at different heights joined by scattered grey bars on white.",
     "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
     "parts": [
-     1.5,
-     1.0,
-     1.0,
-     1.0
-    ]
+     2,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      1
+     ]
+    }
    },
    {
     "img": "gpt-oss-20b-3.webp",
@@ -2016,10 +3756,30 @@
     "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
     "parts": [
      1.5,
-     2.0,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2040,11 +3800,31 @@
     "alt": "Yellow and orange overlapping ovals stacked over two grey circles and a dark vertical rectangle on a sky blue background, with overlapping caption text.",
     "post": "https://simonwillison.net/2025/Aug/10/qwen3-4b/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2065,11 +3845,31 @@
     "alt": "Blue circle with black curved mark and yellow sliver beside a brown circle over a dark polygon, with red caption text reading 'This is art - pelicans don't ride bikes!'",
     "post": "https://simonwillison.net/2025/Aug/10/qwen3-4b/",
     "parts": [
-     1.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     1,
+     0,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -2090,11 +3890,31 @@
     "alt": "White oval bird with a small head and orange bill with lower pouch sits on a teal diamond-frame bicycle with thick black tyres, orange legs reaching the pedals.",
     "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
     "parts": [
-     3.0,
-     4.0,
-     4.0,
-     3.5
-    ]
+     3,
+     4,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      4.0,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      4,
+      4,
+      2
+     ]
+    }
    },
    {
     "img": "gpt-5-2.webp",
@@ -2104,11 +3924,31 @@
     "alt": "White round bird with small head and open yellow beak crouches on a blue-framed bicycle, wing reaching handlebar, orange legs on pedals with crank, thick spoked wheels, shadows.",
     "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
     "parts": [
-     2.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     2,
+     4,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      4,
+      5,
+      2
+     ],
+     "neon": [
+      2,
+      4,
+      4,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2129,11 +3969,31 @@
     "alt": "White oval bird with grey wing and orange bill with pouch leans over a teal-framed bicycle, orange legs on pedals with crank, spoked wheels, faint ground lines.",
     "post": "https://simonwillison.net/2025/Oct/6/gpt-5-pro/",
     "parts": [
-     3.0,
-     3.5,
-     4.0,
-     3.5
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2154,11 +4014,31 @@
     "alt": "White pelican with long orange bill and curved neck leaning forward over a blue-framed bicycle with spoked wheels, orange feet on pedals, gradient sky, clouds, ground shadow.",
     "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
     "parts": [
-     4.0,
-     3.0,
-     4.0,
-     4.0
-    ]
+     3,
+     3,
+     3,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      4
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2179,11 +4059,31 @@
     "alt": "White oval bird body with thin neck, small head and long orange bill, hovering between two dark outlined wheels joined by a few disconnected angled lines, grey shadow beneath.",
     "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
     "parts": [
-     3.0,
-     1.5,
-     2.0,
-     2.0
-    ]
+     3,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      1.5,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      3,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2204,11 +4104,31 @@
     "alt": "Small white bird with orange beak facing left perched over two white wheels linked by a thin arc and short lines, blue sky and bright green ground.",
     "post": "https://simonwillison.net/2025/Aug/22/deepseek-31/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2229,11 +4149,31 @@
     "alt": "Outlined white bird with two oval wings, thin neck, small head and orange beak facing left, sitting on a red-framed bicycle with handlebar, chainring and orange pedals.",
     "post": "https://simonwillison.net/2025/Sep/6/kimi-k2-instruct-0905/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2254,11 +4194,31 @@
     "alt": "White oval bird with yellow pointed beak and grey wings on a black line cart with two small black wheels, blue sky, brown ground, title text.",
     "post": "https://simonwillison.net/2025/Sep/12/qwen3-next/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2279,11 +4239,31 @@
     "alt": "Two black circle wheels joined by a long horizontal bar with a T handlebar, small outlined oval bird with orange triangular beak standing on the bar, white background.",
     "post": "https://simonwillison.net/2025/Sep/12/qwen3-next/",
     "parts": [
-     1.5,
-     2.0,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.5,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2304,11 +4284,31 @@
     "alt": "Cream-coloured plump bird with large orange bill, tan wing and tail, leaning over a dark blue bicycle with spoked wheels, orange leg on pedal, speed lines, pale ground shadow.",
     "post": "https://simonwillison.net/2025/Sep/23/gpt-5-codex/",
     "parts": [
-     3.0,
-     3.0,
-     3.5,
-     4.0
-    ]
+     3,
+     3,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.5,
+      4.0
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-codex-2.webp",
@@ -2318,11 +4318,31 @@
     "alt": "White bird with a large orange bill and orange feet stands in front of a dark bicycle on grass, with a road band, gradient sky and small clouds behind.",
     "post": "https://simonwillison.net/2025/Sep/15/gpt-5-codex/",
     "parts": [
-     3.0,
-     2.5,
-     1.0,
-     3.0
-    ]
+     3,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      1.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      0,
+      4
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      2
+     ]
+    }
    },
    {
     "img": "gpt-5-codex-3.webp",
@@ -2332,11 +4352,31 @@
     "alt": "Cream bird with large round head and curved orange bill lying horizontally over two thick black wheels, with grey angular frame lines and yellow legs to small pedals.",
     "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
     "parts": [
-     2.5,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     1,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      1,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2358,10 +4398,30 @@
     "post": "https://simonwillison.net/2025/Sep/20/grok-4-fast/",
     "parts": [
      2.5,
-     2.0,
-     2.0,
+     3,
+     2,
      2.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      2.0,
+      2.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    },
    {
     "img": "grok-4-fast-2.webp",
@@ -2371,11 +4431,31 @@
     "alt": "Outlined white bird with oval body, wing ellipse, round head, thin yellow beak and yellow crescent, orange bent legs, lying over two thick black wheels joined by straight lines.",
     "post": "https://simonwillison.net/2025/Sep/20/grok-4-fast/",
     "parts": [
-     2.5,
-     2.0,
-     2.0,
-     2.0
-    ]
+     3,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      2,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2396,11 +4476,31 @@
     "alt": "Light blue oval bird with green tail and cream boxy bill perched on a stick bicycle with two hollow wheels, thin legs ending in orange dots, grey background.",
     "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
     "parts": [
-     2.0,
+     3,
      2.5,
-     2.5,
-     2.0
-    ]
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.5,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-2-5-flash-preview-09-2025-2.webp",
@@ -2410,11 +4510,31 @@
     "alt": "White oval body with small round head and a yellow-orange trapezoid bill, sitting on a grey line bicycle with two cross-spoked wheels, thin black legs toward a crank disc.",
     "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     3,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      1
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2435,11 +4555,31 @@
     "alt": "Pale yellow oval body with a rounded rectangle head, tan triangle beak and brown outline lines, overlapping two dark filled wheels, brown leg stubs, green ground line on white.",
     "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    },
    {
     "img": "gemini-2-5-flash-lite-preview-09-2025-2.webp",
@@ -2449,11 +4589,31 @@
     "alt": "White oval bird with round head and yellow downward bill lies over two solid black wheels joined by a dark bar and post, peach legs dangling, white background.",
     "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      2,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2474,11 +4634,31 @@
     "alt": "White pelican with long neck and large orange pouch bill sits on a red-framed bicycle with thin spoked wheels, orange feet near a small crank circle.",
     "post": "https://simonwillison.net/2025/Sep/29/claude-sonnet-4-5/",
     "parts": [
-     3.5,
-     3.0,
-     3.0,
-     2.0
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    },
    {
     "img": "claude-sonnet-4-5-2.webp",
@@ -2488,11 +4668,31 @@
     "alt": "White round bird with grey wing and orange pouched bill sits on a red stick-frame bike with two outline wheels, orange legs dangling to a small pedal, on plain blue background.",
     "post": "https://simonwillison.net/2025/Sep/29/claude-sonnet-4-5/",
     "parts": [
-     3.5,
-     2.5,
-     3.0,
-     2.5
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      2.5,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2513,11 +4713,31 @@
     "alt": "Line-drawn bird with long curved neck, small head and orange triangular beak, oval body atop a triangular bike frame with two dotted-rim wheels, chainring with orange pedals, dashed ground.",
     "post": "https://simonwillison.net/2025/Oct/1/two-pelicans/",
     "parts": [
-     2.0,
-     3.0,
-     2.0,
-     2.0
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2538,11 +4758,31 @@
     "alt": "Plump white bird with short orange pointed beak perched on a small dark bicycle with two hollow wheels and brown seat, orange feet forward, sun and clouds.",
     "post": "https://simonwillison.net/2025/Oct/1/two-pelicans/",
     "parts": [
-     2.0,
-     2.0,
-     3.0,
-     3.0
-    ]
+     2,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2563,11 +4803,31 @@
     "alt": "Round beige bird with two tan wings and a pink bill perched at the apex of an inverted V joining two spoked wheels, orange legs dangling, sky and grass.",
     "post": "https://simonwillison.net/2025/Oct/15/claude-haiku-45/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      3
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2588,11 +4848,31 @@
     "alt": "White pelican with a huge orange bill lying horizontally across a low blue bicycle with two spoked wheels, pale sky gradient and light green ground.",
     "post": "https://simonwillison.net/2025/Oct/29/minimax-m2/",
     "parts": [
-     3.0,
-     3.0,
-     1.0,
-     3.0
-    ]
+     3,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      1.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2613,11 +4893,31 @@
     "alt": "Cream-coloured bird with a yellow pointed beak lies across a small bicycle with two white wheels, orange legs trailing to the hub, blue sky, sun, cloud and green ground.",
     "post": "https://simonwillison.net/2025/Oct/29/cursor-composer/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     3.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2638,11 +4938,31 @@
     "alt": "White bird with grey wing and thin orange beak stands on long orange legs above an orange-red frame joining two dark solid wheels, sky, clouds, sun and grass.",
     "post": "https://simonwillison.net/2025/Oct/29/swe-15/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     3.0
-    ]
+     2,
+     2,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      3
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2663,11 +4983,31 @@
     "alt": "White bird with orange bill and pink pouch patch, grey wings, perched on red lines joining two spoked wheels, one orange leg hanging down, blue background.",
     "post": "https://simonwillison.net/2025/Nov/6/kimi-k2-thinking/",
     "parts": [
-     3.0,
-     1.5,
-     1.5,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      1.5,
+      1.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "kimi-k2-thinking-2.webp",
@@ -2677,11 +5017,31 @@
     "alt": "White bird with yellow bill and orange pouch facing left sits inside a tall triangular frame above two spoked wheels, with handlebars, a high saddle and brown ground.",
     "post": "https://simonwillison.net/2025/Nov/6/kimi-k2-thinking/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     3,
+     1,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      1,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2702,11 +5062,31 @@
     "alt": "Dark grey line bicycle with two large wheels and tangled frame strokes, a white blob with a dot eye and yellow dash overlapping the frame, pale blue background.",
     "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
     "parts": [
-     1.0,
-     3.0,
-     1.0,
-     1.0
-    ]
+     1,
+     3,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      3.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      3,
+      2,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2727,11 +5107,31 @@
     "alt": "Grey-white bird with long open orange bill leans forward on a black bicycle, orange legs reaching a pedal, wing toward handlebars, ground line and shadow on pale background.",
     "post": "https://simonwillison.net/2025/Nov/13/gpt-51/",
     "parts": [
-     3.0,
-     3.0,
-     3.5,
-     3.0
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gpt-5-1-2.webp",
@@ -2741,11 +5141,31 @@
     "alt": "White round-bodied bird with large orange bill and pale wing sits over a blue bike frame, orange legs reaching pedals, dark wheels with cross spokes, light blue background.",
     "post": "https://simonwillison.net/2025/Nov/13/gpt-51/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2766,11 +5186,31 @@
     "alt": "White pelican in a blue hat on a red bicycle, wing reaching the handlebar, orange leg to pedal, pale sun, green ground, speed lines behind.",
     "post": "https://simonwillison.net/2025/Nov/18/gemini-3/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gemini-3-pro-preview-2.webp",
@@ -2780,11 +5220,31 @@
     "alt": "White pelican with orange bill and pale pouch seated on a red bicycle, wing reaching the grey handlebar, orange leg to pedal, spoked wheels, green ground strip.",
     "post": "https://simonwillison.net/2025/Nov/18/gemini-3/",
     "parts": [
-     4.0,
-     3.5,
-     4.5,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.5,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2805,11 +5265,31 @@
     "alt": "Large white round bird with orange beak and pointed crest sits over a red bicycle with spoked wheels, orange legs splayed down, on a beach with sea and sky gradient.",
     "post": "https://simonwillison.net/2025/Nov/19/gpt-51-codex-max/",
     "parts": [
-     2.0,
-     2.5,
-     2.5,
-     3.5
-    ]
+     2,
+     3,
+     2,
+     4
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.5,
+      2.5,
+      3.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      4
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-1-codex-max-2.webp",
@@ -2819,11 +5299,31 @@
     "alt": "Plump white bird with orange beak crouched over two thick black wheels with blue struts, dark handlebar line across its head, orange legs, motion streaks on gradient blue.",
     "post": "https://simonwillison.net/2025/Nov/19/gpt-51-codex-max/",
     "parts": [
-     2.5,
-     2.0,
-     3.0,
+     2,
+     2,
+     2,
      3.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.0,
+      3.0,
+      3.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      4
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -2844,11 +5344,31 @@
     "alt": "Abstract arrangement of a brown rectangle, two partial black circle arcs with thick bars, black triangles and grey triangles on white; no identifiable bird.",
     "post": "https://simonwillison.net/2025/Nov/22/olmo-3/",
     "parts": [
-     0.0,
-     1.0,
-     0.0,
-     0.0
-    ]
+     0,
+     1,
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "astra": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      0
+     ]
+    }
    }
   ]
  },
@@ -2869,11 +5389,31 @@
     "alt": "Cream bird with orange pouched bill facing left sits on a red bicycle with spoked wheels, short orange legs dangling, small wing near handlebar, green ground.",
     "post": "https://simonwillison.net/2025/Nov/24/claude-opus/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     2.5
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2894,11 +5434,31 @@
     "alt": "Small white bird with orange beak hovering above the saddle of a brown bicycle with dark spoked wheels, on a road with dashed centre line, gradient sky, sun, clouds, grass.",
     "post": "https://simonwillison.net/2025/Dec/1/deepseek-v32/",
     "parts": [
-     2.0,
-     3.0,
-     2.0,
-     3.5
-    ]
+     2,
+     3,
+     2,
+     4
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      2.0,
+      3.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      4
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      4
+     ]
+    }
    }
   ]
  },
@@ -2919,11 +5479,31 @@
     "alt": "Line-drawn bicycle with two spoked wheels and angular frame, an outlined oval with an orange pouch shape and long thin line bill sitting at the saddle position, white background.",
     "post": "https://simonwillison.net/2025/Dec/1/deepseek-v32/",
     "parts": [
-     1.0,
-     3.0,
+     1,
+     3,
      1.5,
-     1.0
-    ]
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      3.0,
+      1.5,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      3,
+      2,
+      1
+     ]
+    }
    }
   ]
  },
@@ -2944,11 +5524,31 @@
     "alt": "White bird with small orange beak lying on a grey slab with two dark wheels resembling a cart, black legs dangling, green ground, blue sky, yellow sun.",
     "post": "https://simonwillison.net/2025/Dec/9/devstral-2/",
     "parts": [
-     2.0,
-     1.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2969,11 +5569,31 @@
     "alt": "White oval bird with small triangular beak and red patch standing on a dark cart-like block with two small wheels, grey road, blue sky, spoked yellow sun.",
     "post": "https://simonwillison.net/2025/Dec/9/devstral-2/",
     "parts": [
-     2.0,
-     1.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -2994,11 +5614,31 @@
     "alt": "Cream outlined pelican with orange bill and pouch and pink scarf leaning forward on a blue-framed bicycle with spoked wheels, sun, clouds, road and motion lines.",
     "post": "https://simonwillison.net/2025/Dec/11/gpt-52/",
     "parts": [
-     4.0,
-     3.0,
-     4.0,
-     4.0
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3019,11 +5659,31 @@
     "alt": "White bird with orange bill and red helmet perched over a dark blue bike frame, one orange leg reaching a pedal, saddle oddly at the front, grey ground line.",
     "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     2.5
-    ]
+     3,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-3-flash-preview-2.webp",
@@ -3033,11 +5693,31 @@
     "alt": "White bird with large blocky orange bill leans forward on a red-framed bicycle with two dark wheels, wing touching the handlebar and one yellow leg ending in a flat foot.",
     "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
     "parts": [
-     3.0,
-     3.0,
+     3,
+     3,
      3.5,
-     2.5
-    ]
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.5,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-3-flash-preview-3.webp",
@@ -3047,11 +5727,31 @@
     "alt": "White egg-shaped bird with round head and big rounded orange bill resting on a red-framed bicycle with two black wheels, drop handlebar, single pedal and dashed ground line.",
     "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     3,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    },
    {
     "img": "gemini-3-flash-preview-4.webp",
@@ -3061,11 +5761,31 @@
     "alt": "Line-art white bird with round head and wide orange bill sitting on a dark thin-framed bicycle, orange leg to a flat pedal, within a pale blue circle.",
     "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3086,11 +5806,31 @@
     "alt": "Cream pelican with big orange bill crouched over a teal bicycle with dark wheels, legs to pedals, wing toward handlebar, speed lines, sun, sandy ground in beige tones.",
     "post": "https://simonwillison.net/2025/Dec/19/introducing-gpt-52-codex/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -3111,11 +5851,31 @@
     "alt": "White pelican with orange bill and pouch rides a green-framed bicycle with spoked wheels, crank and pedals under orange legs, wing reaching toward handlebar, gradient sky and green hill.",
     "post": "https://simonwillison.net/2026/Jan/27/kimi-k25/",
     "parts": [
-     4.0,
-     3.5,
-     4.0,
-     4.0
-    ]
+     3,
+     3,
+     3,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      4
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      4
+     ]
+    }
    }
   ]
  },
@@ -3136,11 +5896,31 @@
     "alt": "Cream pelican with long curved neck and orange pouch bill sits on a red bicycle saddle, wing reaching the handlebar, orange legs to pedals, spoked wheels, blue sky, sun, clouds, grass.",
     "post": "https://simonwillison.net/2026/Feb/5/two-new-models/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.5
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      5,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3161,11 +5941,31 @@
     "alt": "Outlined cream pelican with open orange bill on a dark navy bicycle with spoked wheels, thin legs to pedals, line wing reaching toward handlebars, grass, gradient sky.",
     "post": "https://simonwillison.net/2026/Feb/12/codex-spark/",
     "parts": [
-     4.0,
+     3,
      3.5,
-     4.0,
-     4.0
-    ]
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-3-codex-2.webp",
@@ -3175,11 +5975,31 @@
     "alt": "White bird with open orange bill sitting on a thin dark bicycle with cross-spoked wheels and chainring, orange legs to pedals, pale wing toward handlebar, sun and pale grass.",
     "post": "https://simonwillison.net/2026/Feb/5/two-new-models/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3200,11 +6020,31 @@
     "alt": "White pelican with orange bill and pouch sits on a red bicycle with spoked wheels, orange legs reaching pedals, grey wing toward the bars, sun, cloud, grass and motion dashes.",
     "post": "https://simonwillison.net/2026/Feb/11/glm-5/",
     "parts": [
-     3.5,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3225,11 +6065,31 @@
     "alt": "Orange long-necked bird with a thin yellow beak and spread wing shapes perches on a dark bicycle with spoked wheels and detached pedal cranks, against sky and green ground.",
     "post": "https://simonwillison.net/2026/Feb/12/codex-spark/",
     "parts": [
-     2.0,
-     3.0,
-     2.0,
-     3.0
-    ]
+     2,
+     3,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      2.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      3
+     ],
+     "neon": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -3250,11 +6110,31 @@
     "alt": "Outlined pelican in pink cap and bandana pedalling a teal bicycle with chain and front basket holding a fish, sunset over sea, clouds, birds, sparkles.",
     "post": "https://simonwillison.net/2026/Feb/12/gemini-3-deep-think/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -3275,11 +6155,31 @@
     "alt": "Upright white pelican with orange bill and yellow pouch sits on a red-framed bicycle, wing extended to the black handlebar, orange feet near the crank, speed lines and shadow.",
     "post": "https://simonwillison.net/2026/Feb/17/qwen35/",
     "parts": [
-     4.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3300,11 +6200,31 @@
     "alt": "White pelican with yellow bill and orange pouch sits on a red-framed bicycle, orange legs dangling near the frame, pink wing mark, motion lines and brown ground line.",
     "post": "https://simonwillison.net/2026/Feb/17/qwen35/",
     "parts": [
-     4.0,
-     4.0,
-     3.0,
-     3.0
-    ]
+     4,
+     4,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3325,11 +6245,31 @@
     "alt": "White bird in a top hat with orange open bill sits on an orange-framed bicycle with spoked wheels, orange legs reaching pedals, blue sky and green ground.",
     "post": "https://simonwillison.net/2026/Feb/17/claude-sonnet-46/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    }
   ]
  },
@@ -3350,11 +6290,31 @@
     "alt": "White pelican in a cap with large orange pouch riding a red bicycle with chain, fenders and a front basket holding a fish, wing on grip, road, sun, clouds.",
     "post": "https://simonwillison.net/2026/Feb/19/gemini-31-pro/",
     "parts": [
-     4.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -3375,11 +6335,31 @@
     "alt": "Upright grey bird with a yellow triangular beak and small wing standing on top of two dark wheels joined by an inverted V of lines, white background.",
     "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
     "parts": [
-     2.0,
-     1.0,
-     2.0,
-     1.5
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.0,
+      2.0,
+      1.5
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "gemini-3-1-flash-lite-preview-2.webp",
@@ -3389,11 +6369,31 @@
     "alt": "Light blue upright bird with round head and yellow pouch-like beak shape on its chest, orange legs, standing over two wheels joined by a V of dark lines.",
     "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
     "parts": [
-     2.0,
-     2.0,
-     2.0,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "gemini-3-1-flash-lite-preview-3.webp",
@@ -3403,11 +6403,31 @@
     "alt": "Grey oval bird with round head and drooping yellow beak atop two thick diagonal lines leading to two black wheel rings, one yellow bent leg, white background.",
     "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
     "parts": [
-     2.0,
-     1.5,
-     2.0,
-     1.0
-    ]
+     2,
+     2,
+     2,
+     1
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      1.5,
+      2.0,
+      1.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      1
+     ]
+    }
    },
    {
     "img": "gemini-3-1-flash-lite-preview-4.webp",
@@ -3417,11 +6437,31 @@
     "alt": "Grey oval bird with round head and large yellow triangular beak sits above a triangle frame joining two thick-outlined wheels, one orange leg, ground line.",
     "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
     "parts": [
-     2.0,
-     2.0,
-     2.5,
-     2.0
-    ]
+     2,
+     2,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.0,
+      2.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "neon": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -3442,11 +6482,31 @@
     "alt": "Grey outlined pelican with orange bill and pale pouch leans forward over a navy bicycle, wing reaching handlebars, long orange legs to pedals, motion lines, pale blue background.",
     "post": "https://simonwillison.net/2026/Mar/5/introducing-gpt54/",
     "parts": [
-     4.0,
+     3,
      3.5,
-     4.5,
-     3.5
-    ]
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.5,
+      3.5
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3468,10 +6528,30 @@
     "post": "https://simonwillison.net/2026/Mar/5/introducing-gpt54/",
     "parts": [
      4.5,
-     4.5,
-     4.5,
+     5,
+     5,
      4.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.5,
+      4.5,
+      4.5
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -3492,11 +6572,31 @@
     "alt": "Tangle of dark lines with three circles resembling an inverted stick frame, a separate flat grey wavy shape with a dot eye and orange triangle beak beside it, blue sky, brown ground.",
     "post": "https://simonwillison.net/2026/Mar/16/mistral-small-4/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     1,
+     1,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      1,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -3517,11 +6617,31 @@
     "alt": "Round white bird with orange bill hunches over a dark line-drawn bicycle with spoked wheels, speed lines beside it and a green ground line.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
+     3,
      3.5,
      3.5,
-     2.5
-    ]
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      3.5,
+      2.5
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-mini-2.webp",
@@ -3531,11 +6651,31 @@
     "alt": "White rounded bird with orange pointed beak leaning forward over a small bicycle with two spoked wheels, orange feet near pedals, shadow below.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     2.5,
-     2.5,
+     3,
+     3,
      3.5,
-     3.0
-    ]
+     3
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.5,
+      3.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-mini-3.webp",
@@ -3545,11 +6685,31 @@
     "alt": "Cream duck-like bird with a long orange bill sits on a dark bicycle, orange legs to the crank, blue gradient sky, clouds and green ground.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
-     3.5,
-     3.5,
+     3,
+     3,
+     4,
      3.5
-    ]
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      3.5,
+      3.5
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-4-mini-4.webp",
@@ -3559,11 +6719,31 @@
     "alt": "Plump white bird with thin orange bill sits low over a dark bicycle with spoked wheels, orange feet near the crank, pale blue gradient backdrop.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
+     3,
      3.5,
-     3.5,
-     3.0
-    ]
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      3.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-mini-5.webp",
@@ -3573,11 +6753,31 @@
     "alt": "Cream bird with orange belly and long yellow bill stands over a dark bicycle with two spoked wheels, feet on the ground, sun in sky.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
-     2.5,
-     2.5,
-     2.5
-    ]
+     3,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      2.5,
+      2.5
+     ],
+     "astra": [
+      4,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      1,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3598,11 +6798,31 @@
     "alt": "Round white bird with short orange beak standing in front of two spoked wheels joined by thin lines, legs on the ground, sun, sky and green hills.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     2.5,
-     2.5,
-     1.0,
-     3.0
-    ]
+     2,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      2.5,
+      1.0,
+      3.0
+     ],
+     "astra": [
+      2,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-nano-2.webp",
@@ -3612,11 +6832,31 @@
     "alt": "Small round white bird with a large ringed eye and short orange beak perched on a dark bicycle with two solid black wheels over a pale blue ground patch.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     2.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      1,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "gpt-5-4-nano-3.webp",
@@ -3626,11 +6866,31 @@
     "alt": "Small white bird with red crest and orange pouch-like bill sits low between two dark spoked wheels, sun and green hill in the background.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
+     3,
+     3,
      2.5,
-     2.5,
-     3.0
-    ]
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      2.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-nano-4.webp",
@@ -3640,11 +6900,31 @@
     "alt": "Small white bird with orange bill and pouch positioned between two spoked wheels of a dark bicycle, orange feet hanging, sun in blue sky above grass.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     3.0,
-     2.5,
-     2.0,
-     3.0
-    ]
+     3,
+     3,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.5,
+      2.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      1,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-4-nano-5.webp",
@@ -3654,11 +6934,31 @@
     "alt": "White goose-like bird with orange bill stands on grass in front of a dark outlined bicycle, overlapping it, with clouds and a pale sun.",
     "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
     "parts": [
-     2.0,
-     2.5,
-     1.0,
-     2.5
-    ]
+     2,
+     3,
+     1,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      2.5,
+      1.0,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      1,
+      4
+     ],
+     "neon": [
+      2,
+      3,
+      1,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3679,11 +6979,31 @@
     "alt": "Small white pelican with orange pouch and thin neck perched on a red bicycle with spoked wheels and chain, grassy hills, sun, clouds, small flowers.",
     "post": "https://simonwillison.net/2026/Apr/7/glm-51/",
     "parts": [
-     3.5,
-     4.0,
-     3.0,
-     4.0
-    ]
+     3,
+     4,
+     3,
+     4
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      4.0,
+      3.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      4,
+      3,
+      4
+     ],
+     "neon": [
+      3,
+      4,
+      3,
+      4
+     ]
+    }
    }
   ]
  },
@@ -3704,11 +7024,31 @@
     "alt": "White bird with curved neck and long orange triangular bill resting on a red bicycle frame with two dark wheels, single pale leg line, detached handlebar, green ground.",
     "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
     "parts": [
-     3.0,
-     3.0,
-     2.5,
-     2.5
-    ]
+     2,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      2.5,
+      2.5
+     ],
+     "astra": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -3729,11 +7069,31 @@
     "alt": "Pale grey pelican with a curved neck and a big orange pouch sits on the saddle of a red-framed bicycle, an orange leg reaching the pedal, with motion lines and a ground line.",
     "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
     "parts": [
+     3,
+     3,
      3.5,
-     3.0,
-     3.5,
-     3.0
-    ]
+     2
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      3.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -3754,11 +7114,31 @@
     "alt": "Orange rounded blob with a yellow triangle and black triangle sits between two solid blue circles overlapping a brown horizontal rectangle on a white background.",
     "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
     "parts": [
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ]
+     1,
+     1,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -3779,11 +7159,31 @@
     "alt": "Two solid dark wheels joined by a long grey curved wedge with a green ellipse; above floats a white bowl shape with a pale blue ellipse and small red triangles.",
     "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
     "parts": [
-     1.0,
-     1.0,
-     0.5,
-     1.0
-    ]
+     1,
+     2,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.5,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      2,
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -3804,11 +7204,31 @@
     "alt": "White oval bird with round head and orange bill sits on a red-framed bicycle, orange legs reaching toward a dark crank hub, grey ground line.",
     "post": "https://simonwillison.net/2026/Apr/8/muse-spark/",
     "parts": [
-     2.5,
-     3.0,
-     4.0,
-     2.5
-    ]
+     3,
+     3,
+     4,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      3.0,
+      4.0,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      2
+     ]
+    }
    },
    {
     "img": "muse-spark-2.webp",
@@ -3819,10 +7239,30 @@
     "post": "https://simonwillison.net/2026/Apr/8/muse-spark/",
     "parts": [
      3.5,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3843,11 +7283,31 @@
     "alt": "White pelican with orange bill and pouch and grey wing sitting on a red-framed bicycle, orange legs reaching both pedals, spoked wheels, sun, cloud, green ground.",
     "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
     "parts": [
-     4.0,
-     3.5,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-4-7-2.webp",
@@ -3857,11 +7317,31 @@
     "alt": "White pelican with orange bill and pouch sitting on a red bicycle facing right while handlebars are on the left, grey wing reaching back to bars, orange legs to pedals, grass, sun.",
     "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
     "parts": [
-     3.5,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3883,10 +7363,30 @@
     "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
     "parts": [
      3.5,
-     4.0,
-     5.0,
-     3.5
-    ]
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      4.0,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      4,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3907,11 +7407,31 @@
     "alt": "White bird with curved neck and orange bill on a red bicycle with spoked wheels and chain, yellow legs reaching toward pedals, banded sky, grey ground, shadow.",
     "post": "https://simonwillison.net/2026/Apr/20/llm-openrouter/",
     "parts": [
-     3.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     3,
+     3,
+     2,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "neon": [
+      2,
+      3,
+      2,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3932,11 +7452,31 @@
     "alt": "White pelican with long neck and orange pouched bill on a red diamond-frame bicycle with spoked wheels, chain and cranks, wing reaching toward handlebars, orange legs on pedals, sun, clouds, grass.",
     "post": "https://simonwillison.net/2026/Apr/22/qwen36-27b/",
     "parts": [
-     4.0,
-     5.0,
-     4.0,
-     4.0
-    ]
+     4,
+     5,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      5.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      3
+     ],
+     "neon": [
+      3,
+      5,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3957,11 +7497,31 @@
     "alt": "Shaded white pelican with large orange pouch sitting on a blue bicycle with spoked wheels, orange feet on pedals, wing toward handlebars, grassy hill, clouds, motion lines.",
     "post": "https://simonwillison.net/2026/Apr/23/gpt-5-5/",
     "parts": [
-     5.0,
-     4.0,
-     4.0,
-     5.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      4.0,
+      4.0,
+      5.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-5-2.webp",
@@ -3971,11 +7531,31 @@
     "alt": "White pelican with orange bill leaning forward on a blue bicycle with spoked wheels, orange legs reaching pedals, handlebar near the neck, sun, speed lines, green hill.",
     "post": "https://simonwillison.net/2026/Apr/23/gpt-5-5/",
     "parts": [
+     3,
      3.5,
-     3.5,
-     4.0,
-     3.5
-    ]
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.5,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -3996,11 +7576,31 @@
     "alt": "White pelican with orange bill and yellow pouch sits on a red-framed bicycle, wing reaching the handlebar, orange leg to pedal, dotted chain, speed lines, teal ground.",
     "post": "https://simonwillison.net/2026/Apr/24/deepseek-v4/",
     "parts": [
-     4.0,
-     4.5,
-     5.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.5,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4021,11 +7621,31 @@
     "alt": "Outlined white pelican with open orange bill and yellow pouch on a red and yellow bicycle with drop handlebar, chainring, pedals, densely spoked wheels, sun and shadow.",
     "post": "https://simonwillison.net/2026/Apr/24/deepseek-v4/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      3,
+      4,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4046,11 +7666,31 @@
     "alt": "Blue ellipses and triangles with two dot eyes and a brown half-disc beak in the top left, a separate green rectangle with two small dots, on a yellow background.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     1.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     1,
+     0,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
    },
    {
     "img": "granite-4-1-3b-2.webp",
@@ -4060,11 +7700,31 @@
     "alt": "Green wavy hill shapes across a white background, a small black shape with two black circles, and two black curved strokes below.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     0.0,
+     0,
      0.5,
-     0.0,
-     0.5
-    ]
+     0,
+     0
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "astra": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    },
    {
     "img": "granite-4-1-3b-3.webp",
@@ -4074,11 +7734,31 @@
     "alt": "Dark red circles of several sizes with a large yellow wedge shape and small black strokes on a beige background.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     1.0,
-     1.0,
+     1,
+     1,
      0.5,
-     1.0
-    ]
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.5,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "neon": [
+      0,
+      1,
+      0,
+      0
+     ]
+    }
    },
    {
     "img": "granite-4-1-3b-4.webp",
@@ -4088,11 +7768,31 @@
     "alt": "A peach square with yellow outline, three yellow circles, several black circles and a black ellipse with a short stick, arranged loosely on white.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     0.0,
-     0.0,
-     0.0,
-     1.0
-    ]
+     0,
+     0,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "neon": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
    },
    {
     "img": "granite-4-1-3b-5.webp",
@@ -4102,11 +7802,31 @@
     "alt": "Two white circles joined by lines at top, a large white curved shape below, and an orange oval with an eye on beige background.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     1.0,
-     1.0,
-     0.0,
-     1.0
-    ]
+     1,
+     2,
+     0,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      0,
+      0
+     ],
+     "neon": [
+      1,
+      2,
+      0,
+      1
+     ]
+    }
    },
    {
     "img": "granite-4-1-3b-6.webp",
@@ -4116,11 +7836,31 @@
     "alt": "Pink background with the text Pelican Rides, a pale circle beside a purple triangle, and below them two blue outlined circles joined by a few blue lines.",
     "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
     "parts": [
-     1.0,
-     2.0,
-     1.0,
-     1.0
-    ]
+     1,
+     2,
+     1,
+     1
+    ],
+    "by": {
+     "fable": [
+      1.0,
+      2.0,
+      1.0,
+      1.0
+     ],
+     "astra": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "neon": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
    }
   ]
  },
@@ -4141,11 +7881,31 @@
     "alt": "White pelican in sunglasses with large orange pouch rides a teal bicycle with spoked wheels and headlight beam, against a striped sunset sun and dark mountains.",
     "post": "https://simonwillison.net/2026/May/19/gemini-35-flash/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -4166,11 +7926,31 @@
     "alt": "White long-necked bird with orange bill and small pouch standing on a dark bicycle with cross-spoked wheels, two straight orange legs reaching one pedal, sky and grass.",
     "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     3,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    },
    {
     "img": "claude-opus-4-8-2.webp",
@@ -4180,11 +7960,31 @@
     "alt": "White long-necked bird with orange bill and small pouch sits upright on a dark line bicycle with spokeless wheels, wing to handlebar, orange legs to a pedal, blue sky and green ground.",
     "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-4-8-3.webp",
@@ -4194,11 +7994,31 @@
     "alt": "White bird with curved neck, round head and orange bill with small pouch sitting above a dark bicycle frame, one orange leg to the crank, cross-spoked wheels, pale sun, ground line.",
     "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
     "parts": [
-     3.5,
-     3.0,
-     3.0,
-     3.0
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
    },
    {
     "img": "claude-opus-4-8-4.webp",
@@ -4208,11 +8028,31 @@
     "alt": "White pelican with orange bill and large pouch sitting on a dark bicycle frame with two spokeless wheels, orange legs reaching a pedal, sun, blue sky, green ground.",
     "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
     "parts": [
-     4.0,
-     3.0,
-     3.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-4-8-5.webp",
@@ -4222,11 +8062,31 @@
     "alt": "White pelican with orange bill and pouch sits on a red-framed bicycle with spoked wheels, orange legs reaching pedals, wing toward handlebars, sun, cloud, grass.",
     "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4247,11 +8107,31 @@
     "alt": "White pelican with orange pouched bill sits on a red diamond-frame bicycle, wing reaching the handlebar and orange leg to a pedal, spoked wheels, sun, sky and grass.",
     "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
     "parts": [
-     3.5,
-     4.0,
-     4.5,
-     3.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      4.0,
+      4.5,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-2.webp",
@@ -4262,10 +8142,30 @@
     "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
     "parts": [
      3.5,
-     3.5,
-     3.0,
-     3.0
-    ]
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.5,
+      3.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-3.webp",
@@ -4275,11 +8175,31 @@
     "alt": "White pelican with orange bill and small pouch sits on a red-framed bicycle with spoked wheels, wing on handlebar, orange legs on pedals, yellow sun, blue sky, green grass.",
     "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     3.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-4.webp",
@@ -4289,11 +8209,31 @@
     "alt": "Outlined white pelican with orange bill and pouch sits on a red diamond-frame bicycle, wing gripping the handlebar, orange legs on both pedals, sun, clouds, grass and speed lines.",
     "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.5
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-5.webp",
@@ -4303,11 +8243,31 @@
     "alt": "White pelican with curved neck and orange pouched bill seated on a red diamond-frame bicycle with spokes and chain, wing on handlebar, orange legs on pedals, cloud and sun.",
     "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
     "parts": [
-     4.0,
-     4.5,
-     5.0,
-     4.0
-    ]
+     4,
+     5,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.5,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4328,11 +8288,31 @@
     "alt": "White oval bird with round head and large orange wedge bill above two dark wheels joined by partial red frame lines, orange stick legs, green ground line.",
     "post": "https://simonwillison.net/2026/Jun/10/diffusiongemma/",
     "parts": [
-     3.0,
-     2.0,
-     2.5,
-     2.5
-    ]
+     3,
+     3,
+     2,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      2.0,
+      2.5,
+      2.5
+     ],
+     "astra": [
+      3,
+      3,
+      2,
+      2
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      2
+     ]
+    }
    }
   ]
  },
@@ -4353,11 +8333,31 @@
     "alt": "Cream shaded pelican with large orange pouch and red scarf leaning forward on a teal bicycle with black spoked wheels, wing on handlebars, orange legs on pedals, tan road with dashed line.",
     "post": "https://simonwillison.net/2026/Jun/17/glm-52/",
     "parts": [
-     4.5,
-     4.0,
-     5.0,
-     4.5
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4378,11 +8378,31 @@
     "alt": "Thick-outlined cartoon white pelican with large orange pouched bill sitting on a red bicycle with spoked red wheels and a black handlebar, yellow leg to pedal, sun, clouds, green hills.",
     "post": "https://simonwillison.net/2026/Jun/29/ornith/",
     "parts": [
-     4.0,
-     2.0,
-     3.0,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      2.0,
+      3.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4403,11 +8423,31 @@
     "alt": "Light grey long-necked bird with orange two-part bill standing upright over a dark grey bicycle with spoked wheels, wing reaching a flat handlebar, orange feet dangling above pedals, brown ground line.",
     "post": "https://simonwillison.net/2026/Jun/30/claude-sonnet-5/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     2.0
-    ]
+     2,
+     3,
+     3,
+     2
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "astra": [
+      2,
+      3,
+      4,
+      2
+     ],
+     "neon": [
+      2,
+      3,
+      3,
+      2
+     ]
+    }
    }
   ]
  },
@@ -4428,11 +8468,31 @@
     "alt": "White pelican with curved neck and yellow-orange pouched bill sits on a red diamond-frame bicycle with saddle, handlebar and spoked wheels, orange legs to pedals, speed lines.",
     "post": "https://simonwillison.net/2026/Jul/6/hy3/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4453,11 +8513,31 @@
     "alt": "Outlined white pelican with orange bill and pouch sits upright on a teal bicycle, grey wing reaching the handlebar, orange legs on pedals, sun and green hills.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-5-6-luna-2.webp",
@@ -4467,11 +8547,31 @@
     "alt": "Grey and white pelican with large orange pouched bill seated on a teal bicycle, wing gripping the handlebar, legs on pedals, sky, sun, clouds, hills.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-6-luna-3.webp",
@@ -4481,11 +8581,31 @@
     "alt": "Round white bird with orange bill and grey wing perches upright on an orange bicycle, thin legs reaching the pedals, clouds and sun behind.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     3.5,
-     4.0,
-     3.5,
-     3.5
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      4.0,
+      3.5,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4506,11 +8626,31 @@
     "alt": "Cartoon white pelican with big orange pouch rides a teal bicycle, wing gripping handlebar, feet on pedals, green hills, blue sky, sun and clouds.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-6-sol-2.webp",
@@ -4520,11 +8660,31 @@
     "alt": "White pelican with orange bill sits on a red bicycle with spoked wheels, feet at the crank, blue sky, sun, clouds and green hills behind.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.5
-    ]
+     5,
+     4,
+     4,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.5
+     ],
+     "astra": [
+      5,
+      4,
+      4,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-5-6-sol-3.webp",
@@ -4535,10 +8695,30 @@
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
      4.5,
-     5.0,
-     5.0,
-     4.5
-    ]
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      5.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -4559,11 +8739,31 @@
     "alt": "Grey cartoon pelican with large orange bill rides a red bicycle, wing gripping the handlebar and feet on the yellow crank, with green hills, blue sky, clouds and speed lines.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     3.5,
-     4.5,
-     5.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.5,
+      5.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-5-6-terra-2.webp",
@@ -4573,11 +8773,31 @@
     "alt": "White pelican with a large orange pouch rides a teal bicycle, grey wing gripping the handlebar, orange feet on pedals, sun, clouds and green hill.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.0,
-     3.5,
+     5,
+     4,
      4.5,
-     4.5
-    ]
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.5,
+      4.5
+     ],
+     "astra": [
+      5,
+      4,
+      4,
+      5
+     ],
+     "neon": [
+      5,
+      4,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-5-6-terra-3.webp",
@@ -4587,11 +8807,31 @@
     "alt": "White pelican with large orange pouched bill on a teal bicycle, wing on handlebar, orange legs to pedals, road, green hills, sun and clouds.",
     "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
     "parts": [
-     4.5,
-     3.5,
-     5.0,
-     4.5
-    ]
+     5,
+     4,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      3.5,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      5,
+      4,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      4,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -4612,11 +8852,31 @@
     "alt": "White pelican with pink cap, yellow bill and orange pouch rides a teal bicycle, wing reaching the handlebar, orange feet on pedals, blue sky with clouds and grass.",
     "post": "https://simonwillison.net/2026/Jul/9/muse-spark-1-1/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.5
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4637,11 +8897,31 @@
     "alt": "White pelican with angular neck and orange open bill over a dark bicycle with spoked wheels, orange legs to pedals, saddle and bars behind body, green hills, sun, clouds.",
     "post": "https://simonwillison.net/2026/Jul/16/inkling/",
     "parts": [
-     3.0,
-     3.0,
-     3.0,
-     3.5
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      3.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4662,11 +8942,31 @@
     "alt": "White pelican with red scarf and orange pouched bill pedalling a red bicycle on a grey road, wing on handlebar, sun, clouds, distant birds, speed lines.",
     "post": "https://simonwillison.net/2026/Jul/16/kimi-k3/",
     "parts": [
-     4.5,
-     4.0,
-     5.0,
-     5.0
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4687,11 +8987,31 @@
     "alt": "White pelican with orange bill and pouch leaning forward on a red bicycle, wing on handlebar, orange legs on pedals, sun, clouds, speed lines.",
     "post": "https://simonwillison.net/2026/Jul/20/afraid-of-chinese-models/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4712,11 +9032,31 @@
     "alt": "White duck-like bird with orange bill sits on a red bicycle with spoked wheels, one orange leg extending to the pedal, green ground strip.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     2.0,
+     3,
      3.5,
-     3.0,
-     2.5
-    ]
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      2.0,
+      3.5,
+      3.0,
+      2.5
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-5-2.webp",
@@ -4726,11 +9066,31 @@
     "alt": "White bird with orange pouched bill on a red bicycle with spoked wheels, wing reaching the handlebar, orange leg to pedal, sun, cloud, grass.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     3.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-5-3.webp",
@@ -4740,11 +9100,31 @@
     "alt": "White pelican with a big orange pouch sits on a red-orange bicycle, legs down to the pedals, with blue sky, clouds, sun, grass strip and speed lines.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "claude-opus-5-4.webp",
@@ -4754,11 +9134,31 @@
     "alt": "White pelican with orange bill leans forward on a red bicycle, wing toward handlebars, orange legs to pedals, pale sky with clouds and green ground.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     3.5
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "claude-opus-5-5.webp",
@@ -4768,11 +9168,31 @@
     "alt": "Plump white pelican with orange pouch hunched over a red bicycle, wing on the handlebar, orange leg to pedal, speed lines, sun and clouds.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4793,11 +9213,31 @@
     "alt": "White pelican with orange pouch holding a blue fish leans forward on a blue and pink bicycle with chainring, spokes, wing on handlebar, legs on pedals, pink circular backdrop.",
     "post": "https://simonwillison.net/2026/Jul/31/deepseek-v4-flash-0731/",
     "parts": [
-     4.5,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "deepseek-v4-flash-0731-2.webp",
@@ -4807,11 +9247,31 @@
     "alt": "Large white pelican with orange pouch bill over a blue-framed bicycle with orange half-arc wheels and dotted chain, orange legs to pedals, sun, clouds, speed lines, dark road.",
     "post": "https://simonwillison.net/2026/Jul/31/deepseek-v4-flash-0731/",
     "parts": [
-     4.0,
-     3.0,
-     3.5,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      3.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    }
   ]
  },
@@ -4832,11 +9292,31 @@
     "alt": "Cartoon white pelican with large orange pouched bill and yellow cap sitting on a red bicycle with spoked wheels, orange legs reaching pedals, sky, clouds and grass strip.",
     "post": "https://simonwillison.net/2026/Aug/5/muse-code-and-muse-spark-12/",
     "parts": [
-     4.0,
-     3.5,
-     4.0,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4858,10 +9338,30 @@
     "post": "https://simonwillison.net/2026/Aug/10/introducing-muse-glimmer/",
     "parts": [
      2.5,
-     1.5,
-     1.5,
-     2.0
-    ]
+     2,
+     1,
+     2
+    ],
+    "by": {
+     "fable": [
+      2.5,
+      1.5,
+      1.5,
+      2.0
+     ],
+     "astra": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "neon": [
+      3,
+      2,
+      1,
+      2
+     ]
+    }
    }
   ]
  },
@@ -4882,11 +9382,31 @@
     "alt": "Gradient-shaded white pelican in a straw hat with big orange pouch, wing on handlebar and legs to chainring, on a teal frame with chain but no wheels, inside a dashed circle.",
     "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
     "parts": [
-     4.5,
-     2.0,
-     4.0,
-     4.0
-    ]
+     4,
+     3,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      2.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      3,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "deepseek-v4-pro-0813-2.webp",
@@ -4896,11 +9416,31 @@
     "alt": "Outline pelican with large orange pouch, yellow cap and red scarf leaning over a teal bike with dotted chain, orange legs on pedals, half-drawn yellow wheels, sun, clouds, fish basket.",
     "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "deepseek-v4-pro-0813-3.webp",
@@ -4910,11 +9450,31 @@
     "alt": "White pelican with huge yellow bill and pouch riding a red bicycle with chain and crank, wing on handlebars, basket holding a fish, purple flag, music notes, speed lines.",
     "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
     "parts": [
-     5.0,
-     4.0,
-     5.0,
-     5.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      4,
+      3,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -4935,11 +9495,31 @@
     "alt": "White pelican in captain's hat and red polka-dot scarf with big orange pouch rides a teal cruiser bicycle with basket holding a blue fish, sun glow, speed lines.",
     "post": "https://simonwillison.net/2026/Aug/13/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      4,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -4960,11 +9540,31 @@
     "alt": "White round bird with curved neck and short orange bill on a black bicycle with spoked wheels, orange leg to pedal, sun, cloud, sandy ground.",
     "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
     "parts": [
-     3.0,
-     3.5,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "glm-5-3-2.webp",
@@ -4974,11 +9574,31 @@
     "alt": "White pelican with a round orange pouch sits on the saddle of a red bicycle, wing on the handlebar, orange legs on pedals, with sun, clouds, grass and speed lines.",
     "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
     "parts": [
-     4.5,
-     4.0,
-     5.0,
-     4.5
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "glm-5-3-3.webp",
@@ -4989,10 +9609,30 @@
     "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
     "parts": [
      4.5,
-     4.5,
-     5.0,
-     3.5
-    ]
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.5,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5013,11 +9653,31 @@
     "alt": "White pelican with large orange pouch seated on saddle of red bicycle, wing reaching handlebar, orange legs on pedals, grassy hill, sun, clouds, speed lines.",
     "post": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.5
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      4
+     ]
+    }
    },
    {
     "img": "qwen3-8-27b-2.webp",
@@ -5027,11 +9687,31 @@
     "alt": "Cream long-necked pelican with open orange bill sits on a black bicycle with spoked wheels, orange legs reaching the pedals, under a yellow sun on blue sky and green grass with speed lines.",
     "post": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
     "parts": [
-     3.5,
-     3.5,
-     4.0,
-     3.5
-    ]
+     3,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.5,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -5052,11 +9732,31 @@
     "alt": "White pelican with orange pouch and red scarf rides a red bicycle carrying a wicker basket with a fish, feet on pedals, along a path with trees, sun, clouds and flowers.",
     "post": "https://simonwillison.net/2026/Aug/26/qwen38-flash-next/",
     "parts": [
-     4.5,
-     4.0,
-     4.0,
-     4.5
-    ]
+     4,
+     4,
+     4,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      4.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      4,
+      5
+     ],
+     "neon": [
+      4,
+      4,
+      3,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5077,11 +9777,31 @@
     "alt": "Shaded white pelican with large orange gradient pouch leans forward on a red bicycle with chain and spokes, foot on pedal, road with dashes, clouds, glowing sun, speed lines.",
     "post": "https://simonwillison.net/2026/Aug/29/hy4/",
     "parts": [
-     4.5,
-     4.0,
-     4.0,
-     5.0
-    ]
+     4,
+     4,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      4.0,
+      5.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      4,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5102,11 +9822,31 @@
     "alt": "Outlined white pelican with orange bill and pouch seated on a dark line-drawn bicycle, wing reaching the handlebar, orange legs on pedals, speed lines, pale blue background.",
     "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.5
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-1-2.webp",
@@ -5116,11 +9856,31 @@
     "alt": "White pelican with orange bill and pouch seated on a red diamond-frame bicycle, wing reaching the handlebar, orange legs on pedals, spoked wheels, green ground, pale sky.",
     "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-1-3.webp",
@@ -5130,11 +9890,31 @@
     "alt": "White pelican with orange pouch bill seated on black diamond-frame bicycle, wing reaching handlebar, orange legs on both pedals, spoked wheels, road with dashes, grass, sun, speed lines.",
     "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-fable-5-1-4.webp",
@@ -5144,11 +9924,31 @@
     "alt": "White pelican with large orange pouch bill sits on the saddle of a red diamond-frame bicycle, wing on handlebar, orange legs on pedals, chain and spokes drawn, sky, clouds, sun and grass.",
     "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     4.5
-    ]
+     5,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "claude-fable-5-1-5.webp",
@@ -5158,11 +9958,31 @@
     "alt": "White pelican in a blue helmet with big orange pouch rides a red bicycle with a fish in a front basket along a beach, sea, sailboat, sun and clouds behind.",
     "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5183,11 +10003,31 @@
     "alt": "White pelican wearing a red polka-dot scarf with orange-pink pouch rides a teal bicycle with fenders, chain and wicker basket holding a fish on a boardwalk at sunset, gradient shading.",
     "post": "https://simonwillison.net/2026/Sep/2/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5208,11 +10048,31 @@
     "alt": "White pelican with orange bill rides a teal bicycle, wing extended to the handlebars, orange legs on pedals, sun, cloud and speed lines behind.",
     "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-6-astra-2.webp",
@@ -5222,11 +10082,31 @@
     "alt": "White pelican with long yellow bill on a red bicycle with spoked wheels, wing reaching the handlebar, sun, clouds, green hills and sandy ground.",
     "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-6-astra-3.webp",
@@ -5236,11 +10116,31 @@
     "alt": "White pelican with orange bill and pouch seated on a teal bicycle, orange legs reaching the pedals, pale circular backdrop with sun, cloud and motion lines.",
     "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-astra-4.webp",
@@ -5250,11 +10150,31 @@
     "alt": "White pelican wearing a red scarf with long orange bill rides a teal bicycle, wing on the handlebar and legs on pedals, in front of a pale circle with a sun.",
     "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-astra-5.webp",
@@ -5264,11 +10184,31 @@
     "alt": "White pelican with red scarf and orange pouched bill rides a teal bicycle, wing on the handlebar and feet on pedals, with sea horizon, sun, clouds and sandy ground.",
     "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.5
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5290,10 +10230,30 @@
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
      3.5,
-     4.0,
-     4.5,
-     3.0
-    ]
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      4.0,
+      4.5,
+      3.0
+     ],
+     "astra": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-5-5-2.webp",
@@ -5303,11 +10263,31 @@
     "alt": "White pelican with long orange bill sits on a red bicycle, orange legs to pedals, blue sky with yellow sun, speed lines and green ground.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-5-5-3.webp",
@@ -5317,11 +10297,31 @@
     "alt": "White pelican with orange bill sits on a red bicycle with black wheels, orange legs down to pedals, blue sky, sun, clouds, green ground.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "claude-opus-5-5-4.webp",
@@ -5331,11 +10331,31 @@
     "alt": "White pelican with large orange pouch bill sits on a red bicycle, orange legs reaching the pedals, blue sky with clouds, sun and grass strip.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      3
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5356,11 +10376,31 @@
     "alt": "Small white bird with orange bill sitting upright on a blue triangle-frame bicycle, long orange legs reaching the pedals, sun and pale ground.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     3.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      3,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      2,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-luna-2.webp",
@@ -5370,11 +10410,31 @@
     "alt": "White bird with long orange bill sits on a teal bicycle, orange legs reaching toward pedals, sun and small birds in a pale sky.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     3.0,
-     3.5,
-     4.0,
-     3.5
-    ]
+     3,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      3.5,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-luna-3.webp",
@@ -5384,11 +10444,31 @@
     "alt": "White bird with orange bill and pouch seated on a dark teal bicycle with diamond frame, orange legs down to pedals, sun in pale sky.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     3.0,
-     4.0,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-luna-4.webp",
@@ -5398,11 +10478,31 @@
     "alt": "White pelican with orange bill pointing up-right sits on a teal and orange bicycle, legs at pedals, sun and sparkles on cream background.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-6-luna-5.webp",
@@ -5412,11 +10512,31 @@
     "alt": "White pelican with orange bill and pouch on a dark navy bicycle with thin wheels, orange legs reaching the pedals, beige sky with a yellow sun and soft hills.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     5,
+     4,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      4,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-6-luna-6.webp",
@@ -5426,11 +10546,31 @@
     "alt": "Small white bird with orange bill and teal scarf rides a teal bicycle, orange legs to pedals, pale sky, sun and rolling green hills.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     3.5,
-     3.5,
-     4.0,
-     3.5
-    ]
+     4,
+     3,
+     3,
+     3
+    ],
+    "by": {
+     "fable": [
+      3.5,
+      3.5,
+      4.0,
+      3.5
+     ],
+     "astra": [
+      4,
+      3,
+      3,
+      3
+     ],
+     "neon": [
+      4,
+      3,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -5451,11 +10591,31 @@
     "alt": "Cream pelican with long orange bill sitting upright on a dark navy bicycle, wing to handlebar, orange legs to pedals, green ground and blue sky.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-sol-2.webp",
@@ -5465,11 +10625,31 @@
     "alt": "White pelican with large orange pouched bill on a blue bicycle, orange legs to pedals, sun with cloud, sandy ground strip.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     3.5,
-     4.0,
-     3.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.5,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-sol-3.webp",
@@ -5479,11 +10659,31 @@
     "alt": "White pelican with orange pouch and grey wing perched on a teal bicycle, orange legs at the pedals, sun and clouds on pale blue sky.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gpt-6-sol-4.webp",
@@ -5493,11 +10693,31 @@
     "alt": "White pelican with orange pouch seated on a red bicycle, legs reaching the pedals, wing toward handlebars, sun, clouds and sandy ground behind.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     5,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-sol-5.webp",
@@ -5507,11 +10727,31 @@
     "alt": "White pelican with orange pouch sitting on a teal bicycle, legs reaching the pedals, pale sun and clouds on a light background.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     5,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      4,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-sol-6.webp",
@@ -5521,11 +10761,31 @@
     "alt": "Cream pelican with orange pouch bill sits on a dark navy outline bicycle, orange legs to pedals, pale blue sky, yellow sun and green hill.",
     "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
     "parts": [
-     4.0,
-     3.0,
-     4.0,
-     3.0
-    ]
+     4,
+     3,
+     4,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      3.0,
+      4.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "neon": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
    }
   ]
  },
@@ -5546,11 +10806,31 @@
     "alt": "White pelican with blue helmet and orange bill leans forward on a red bicycle with spoked wheels, grey wing reaching the handlebar, orange legs to pedals, sun, clouds, grass.",
     "post": "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     4.0
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5571,11 +10851,31 @@
     "alt": "White pelican with teal scarf and orange bill seated upright on a teal bicycle with spoked wheels and chainring, orange legs at pedals, sun and clouds.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     4.0,
+     4,
      4.5,
-     4.0,
-     4.0
-    ]
+     4,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.5,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      4,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      4,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-1-sol-2.webp",
@@ -5585,11 +10885,31 @@
     "alt": "White pelican with long yellow-orange pouch bill rides a teal bicycle, wing on handlebar, orange legs on pedals, pale circle backdrop, sun, cloud, speed lines.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     5.0,
-     4.5,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      4.5,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-1-sol-3.webp",
@@ -5599,11 +10919,31 @@
     "alt": "White pelican with long yellow bill sits on a red bicycle, wing stretched to the handlebar, orange legs on pedals, sun, cloud and pale circle backdrop.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.5
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5624,11 +10964,31 @@
     "alt": "White pelican with pink pouch and yellow crest riding a red bicycle, wing extended to handlebars, orange legs at pedals, sun, cloud, green road with dashes.",
     "post": "https://simonwillison.net/2026/Oct/6/le-chonk/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5649,11 +11009,31 @@
     "alt": "White pelican with orange pouch and red cap seated on a dark diamond-frame bicycle, wing on handlebars, orange legs on pedals, spoked wheels, sun, clouds, grass, speed lines.",
     "post": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5674,11 +11054,31 @@
     "alt": "White pelican with helmet, pink scarf and large orange pouch riding a red bicycle with spoked wheels and fenders, wing on handlebar, feet on pedals, road, tree, clouds, sun.",
     "post": "https://simonwillison.net/2026/Oct/12/llm-meta-ai/",
     "parts": [
-     5.0,
-     4.0,
-     5.0,
-     5.0
-    ]
+     4,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5699,11 +11099,31 @@
     "alt": "Pelican in red cap and striped scarf pedals a red cruiser bicycle with fenders, chain guard and a basket holding a blue fish, along a seaside promenade under a sun.",
     "post": "https://simonwillison.net/2026/Oct/13/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5724,11 +11144,31 @@
     "alt": "Cartoon white pelican with long orange pouched bill riding an orange-framed bicycle, wing gripping handlebar, orange legs on pedals, spoked wheels, speed lines, sun, cloud and soft ground shadows.",
     "post": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
     "parts": [
-     4.5,
-     4.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5749,11 +11189,31 @@
     "alt": "Outlined white pelican with large orange pouch bill sits on a red diamond-frame bicycle, wing gripping handlebars, orange legs on pedals, sun, clouds, hills and sandy ground.",
     "post": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
     "parts": [
-     5.0,
-     4.0,
-     5.0,
-     5.0
-    ]
+     5,
+     4,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      4,
+      5,
+      5
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5774,11 +11234,31 @@
     "alt": "White pelican with red scarf and large orange pouch bill rides a red bicycle with spokes and chainring along a seaside road, webbed feet on pedals, sun, clouds, sailboat.",
     "post": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5799,11 +11279,31 @@
     "alt": "White pelican in a sailor cap with large orange pouch rides a red cruiser bicycle with fenders, chain guard and a wicker basket holding fish, along a beach road with sun and clouds.",
     "post": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5824,11 +11324,31 @@
     "alt": "White pelican with large orange bill sits on a red bicycle, long wing reaching the handlebar, orange leg on pedal, spoked wheels, green ground line.",
     "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     3.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      3.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      4,
+      3
+     ]
+    }
    },
    {
     "img": "gemini-4-hydrogen-2.webp",
@@ -5838,11 +11358,31 @@
     "alt": "White pelican with long orange bill and pouch sits on a red bicycle with spoked wheels, wing reaching the handlebar, orange legs on pedals, sky with clouds and green ground.",
     "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     4.0
-    ]
+     4,
+     4,
+     5,
+     3
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      4,
+      5,
+      3
+     ],
+     "neon": [
+      4,
+      4,
+      5,
+      3
+     ]
+    }
    },
    {
     "img": "gemini-4-hydrogen-3.webp",
@@ -5852,11 +11392,31 @@
     "alt": "White pelican with large orange pouch sits on a red bicycle with chain and spokes, wing reaching the handlebar, one orange leg down to a pedal.",
     "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
     "parts": [
-     4.0,
-     5.0,
-     4.5,
-     4.0
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      5.0,
+      4.5,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  },
@@ -5877,11 +11437,31 @@
     "alt": "White pelican with large orange pouch and red scarf rides a teal bicycle on a beach, wing gripping the handlebar, feet on pedals, sea, hills, sun and gulls behind.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5902,11 +11482,31 @@
     "alt": "White pelican with large orange bill leaning forward on a teal bicycle with spoked wheels, orange legs reaching pedals, sun, clouds and sandy ground behind.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     5,
+     4,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      4,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      4,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gpt-6-2-sol-2.webp",
@@ -5916,11 +11516,31 @@
     "alt": "White pelican with red scarf and long orange bill riding a teal bicycle with spoked wheels, wing on handlebars, setting sun, sea and beach.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     4.0,
-     4.0,
-     4.5,
-     4.5
-    ]
+     4,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.5,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gpt-6-2-sol-3.webp",
@@ -5930,11 +11550,31 @@
     "alt": "White pelican in a teal scarf with long orange bill leaning over a red bicycle with spoked wheels, wing on handlebars, orange sun behind.",
     "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "parts": [
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ]
+     5,
+     4,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "astra": [
+      5,
+      4,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -5956,10 +11596,30 @@
     "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
     "parts": [
      4.5,
-     5.0,
-     5.0,
-     4.5
-    ]
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.5,
+      5.0,
+      5.0,
+      4.5
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      4
+     ]
+    }
    },
    {
     "img": "gemini-4-neon-2.webp",
@@ -5969,11 +11629,31 @@
     "alt": "White pelican with orange pouch riding a red bicycle with spokes, chain, fenders and a front basket holding a fish, on a road with hills and sun.",
     "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    },
    {
     "img": "gemini-4-neon-3.webp",
@@ -5983,11 +11663,31 @@
     "alt": "White pelican with big orange pouch rides a red bicycle with chain, fenders and spokes, wing on handlebar, feet on pedals, beach, sea, road and sun behind.",
     "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
     "parts": [
-     5.0,
-     5.0,
-     5.0,
-     5.0
-    ]
+     5,
+     5,
+     5,
+     5
+    ],
+    "by": {
+     "fable": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "astra": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "neon": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
    }
   ]
  },
@@ -6008,11 +11708,31 @@
     "alt": "White pelican with orange pouch sits on a red bicycle, wing reaching the handlebar, orange legs on pedals, dashed chain, spoked wheels, grass, sun, clouds and speed lines.",
     "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
     "parts": [
-     4.0,
-     4.0,
-     5.0,
-     4.0
-    ]
+     4,
+     5,
+     5,
+     4
+    ],
+    "by": {
+     "fable": [
+      4.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "astra": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "neon": [
+      4,
+      5,
+      5,
+      4
+     ]
+    }
    }
   ]
  }

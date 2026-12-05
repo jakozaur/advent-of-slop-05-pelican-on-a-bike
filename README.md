@@ -16,7 +16,7 @@ a release, placed by date and score.
 
 By default the film shows 64 releases: those that set a record or came close to the best pelican of their day. A
 release is kept if it scores at least a share of the best score so far, 100% at the first release easing linearly to
-73% at the last. "Every pelican" shows all 183.
+71% at the last. "Every pelican" shows all 183.
 
 ## Sources
 
@@ -40,9 +40,10 @@ release is kept if it scores at least a share of the best score so far, 100% at 
   run that is, else the middle of the published levels, else the only one. Other runs are shown beside it.
 - 27 releases only appear in Simon's comparison grids; their pictures are cut out of those. Slide frames and
   screenshots around 12 other pictures are cropped away. One slide label (o3) is painted over. Pictures cut from grids are small and soft.
-- Scores are not Simon's. Claude scored every picture twice without the model name, 0 to 5 each for pelican,
-  bicycle, riding and polish; the page shows the mean of the two passes. The two passes differed by 0.7 points of
-  20 on average.
+- Scores are not Simon's. Three models scored every picture without the model name, 0 to 5 each for pelican,
+  bicycle, riding and polish: Claude Fable 5.2 (mean of two passes), GPT-6.2 Astra (via Codex) and Gemini 4 Neon
+  (via Cursor). Each part shows the median of the three. Totals of 20 correlate 0.97 to 0.98 between raters; the
+  three differ by 0.4 of a point per part on average.
 
 ## How it was made
 

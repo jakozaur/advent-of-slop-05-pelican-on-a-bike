@@ -16,6 +16,7 @@
     />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="module" src="./src/badge.ts"></script>
     <script type="module" src="./src/main.ts"></script>
@@ -34,15 +35,6 @@
           >
           posts.
         </p>
-        <p class="lede">
-          Since
-          <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/" target="_blank" rel="noopener"
-            >October 2024</a
-          >
-          Simon has asked every new language model to <q>Generate an SVG of a pelican riding a bicycle</q>. Of
-          <span id="count">all</span> model releases, this film shows the <span id="filmCount">few</span> that set a
-          record or came close to the best pelican of their day. Watch where the feet meet the pedals.
-        </p>
       </header>
 
       <div class="deck">
@@ -59,11 +51,11 @@
           <p class="run" id="run"></p>
 
           <dl class="score" id="score" aria-label="Score">
-            <div class="total"><dt>Score</dt><dd><span id="total"></span><small> of 20</small></dd></div>
-            <div><dt>Pelican</dt><dd class="pips" id="pPelican"></dd></div>
-            <div><dt>Bicycle</dt><dd class="pips" id="pBicycle"></dd></div>
-            <div><dt>Riding</dt><dd class="pips" id="pRiding"></dd></div>
-            <div><dt>Polish</dt><dd class="pips" id="pPolish"></dd></div>
+            <div class="total" id="totalRow" tabindex="0"><dt>Score</dt><dd><span id="total"></span><small> of 20</small></dd></div>
+            <div data-name="Pelican" tabindex="0"><dt>Pelican</dt><dd class="pips" id="pPelican"></dd></div>
+            <div data-name="Bicycle" tabindex="0"><dt>Bicycle</dt><dd class="pips" id="pBicycle"></dd></div>
+            <div data-name="Riding" tabindex="0"><dt>Riding</dt><dd class="pips" id="pRiding"></dd></div>
+            <div data-name="Polish" tabindex="0"><dt>Polish</dt><dd class="pips" id="pPolish"></dd></div>
           </dl>
 
           <div class="variants" id="variantsBox" hidden>
@@ -73,8 +65,8 @@
 
           <p class="credit">
             Picture by
-            <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>, who ran the
-            prompt and rendered it. See it in <a id="post" target="_blank" rel="noopener">his post</a>.
+            <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>,
+            <a id="post" target="_blank" rel="noopener">his post</a>
           </p>
         </div>
       </section>
@@ -112,13 +104,17 @@
 
       <footer>
         <p class="thanks">
-          Every picture here is
-          <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>'s work. He invented
-          the
+          Since
           <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/" target="_blank" rel="noopener"
-            >pelican on a bicycle benchmark</a
-          >, ran the prompt against each model as it came out, rendered the SVG and wrote about the result. This page
-          only puts his pictures in a row. Read the originals, with his commentary, under
+            >October 2024</a
+          >
+          <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a> has asked every new
+          language model to <q>Generate an SVG of a pelican riding a bicycle</q>. Of
+          <span id="count">all</span> model releases, this film shows the <span id="filmCount">few</span> that set a
+          record or came close to the best pelican of their day. Watch where the feet meet the pedals. Every picture
+          here is his work: he invented the benchmark, ran the prompt against each model as it came out, rendered the
+          SVG and wrote about the result. This page only puts his pictures in a row. Read the originals, with his
+          commentary, under
           <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/" target="_blank" rel="noopener"
             >pelican-riding-a-bicycle</a
           >
@@ -130,10 +126,12 @@
           came out, not the day of the post.
         </p>
         <p>
-          The scores are not Simon's. Claude Fable 5.2 looked at every picture twice without being told which model
-          drew it, and gave 0 to 5 for the pelican, the bicycle, the riding and the polish. The dotted line on the
+          The scores are not Simon's. Three models, Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon, each looked
+          at every picture without being told which model drew it, and gave 0 to 5 for the pelican, the bicycle, the
+          riding and the polish. Each part shows the median of the three; the lighter shades on a bar run from the
+          lowest rating to the highest, and hovering a row lists who gave what. The dotted line on the
           chart is the best score so far. The film keeps a release if it scores at least a set share of that best: all
-          of it at the start, easing to 73% by the last release, because good pelicans became common.
+          of it at the start, easing to 71% by the last release, because good pelicans became common.
           <q>Every pelican</q> shows the rest.
         </p>
       </footer>

@@ -10,8 +10,19 @@ type Variant = {
   label: string; // effort level or run, '' for the plain one
   alt: string;
   post: string; // address of Simon Willison's post
-  parts: [number, number, number, number]; // pelican, bicycle, riding, polish: 0 to 5 each
+  parts: Parts; // the score: the median of the three raters, part by part
+  by: Record<RaterId, Parts>; // what each rater gave
 };
+
+type Parts = [number, number, number, number]; // pelican, bicycle, riding, polish: 0 to 5 each
+type RaterId = 'fable' | 'astra' | 'neon';
+
+// The three models that scored every picture, none told which model drew it.
+const raters: [RaterId, string][] = [
+  ['fable', 'Claude Fable 5.2'],
+  ['astra', 'GPT-6.2 Astra'],
+  ['neon', 'Gemini 4 Neon'],
+];
 
 // One model release, with every run of it that was pictured. `rep` is the run shown in the timeline.
 type Release = {
@@ -94,16 +105,25 @@ const load = (address: string): Promise<void> => {
   return pending;
 };
 
-const pips = (id: string, value: number): void => {
+// One row of the score. The bar is solid up to the median, lighter from the lowest rating up to it,
+// and faint from it up to the highest, so the spread between the three raters shows without a legend.
+const pips = (id: string, median: number, given: number[]): void => {
   const host = el<HTMLElement>(id);
+  const low = Math.min(...given);
+  const high = Math.max(...given);
   host.replaceChildren();
-  host.setAttribute('aria-label', `${value} of 5`);
-  for (let i = 1; i <= 5; i += 1) {
+  for (let i = 0; i < 5; i += 1) {
     const pip = document.createElement('i');
-    // Halves come from averaging two passes.
-    pip.className = value >= i ? 'on' : value >= i - 0.5 ? 'half' : '';
+    const at = (value: number): string => `${Math.min(1, Math.max(0, value - i)) * 100}%`;
+    pip.style.background =
+      `linear-gradient(90deg, var(--bill) ${at(low)}, var(--bill-low) ${at(low)} ${at(median)}, ` +
+      `var(--bill-high) ${at(median)} ${at(high)}, var(--line) ${at(high)})`;
     host.append(pip);
   }
+  const each = raters.map(([, name], rater) => `${name}: ${given[rater]}`);
+  const row = host.parentElement!;
+  row.dataset.tip = each.join('\n');
+  row.setAttribute('aria-label', `${row.dataset.name}: ${median} of 5, the median. ${each.join(', ')}.`);
 };
 
 const showPicture = async (variant: Variant): Promise<void> => {
@@ -123,15 +143,20 @@ const showPicture = async (variant: Variant): Promise<void> => {
 const showCaption = (variant: Variant): void => {
   const [pelican, bicycle, riding, polish] = variant.parts;
   el<HTMLElement>('total').textContent = String(total(variant));
-  pips('pPelican', pelican);
-  pips('pBicycle', bicycle);
-  pips('pRiding', riding);
-  pips('pPolish', polish);
+  const sums = raters.map(([rater, name]) => `${name}: ${variant.by[rater].reduce((sum, part) => sum + part, 0)}`);
+  const totalRow = el<HTMLElement>('totalRow');
+  totalRow.dataset.tip = sums.join('\n');
+  totalRow.setAttribute('aria-label', `Score: ${total(variant)} of 20, from medians. Each rater's own total: ${sums.join(', ')}.`);
+  const given = (part: number): number[] => raters.map(([rater]) => variant.by[rater][part]!);
+  pips('pPelican', pelican, given(0));
+  pips('pBicycle', bicycle, given(1));
+  pips('pRiding', riding, given(2));
+  pips('pPolish', polish, given(3));
   el<HTMLElement>('run').textContent = variant.label;
   const post = el<HTMLAnchorElement>('post');
   post.href = variant.post;
   const [, year, month, date] = /\/(\d{4})\/(\w{3})\/(\d+)\//.exec(variant.post) ?? [];
-  post.textContent = year === undefined ? 'his post' : `his post of ${date} ${month} ${year}`;
+  post.textContent = year === undefined ? 'his post' : `post of ${date} ${month} ${year}`;
 };
 
 // --- The chart: one dot per release, by date and score. It is also the map of where the player is. ---
@@ -315,13 +340,13 @@ const play = (): void => {
 // --- Showing one lab ---
 
 // The film, unless asked for everyone: the releases that matched or came near the best pelican of their day.
-// The bar starts at the record itself and eases to 73% of it by the last release, when good pelicans are common.
+// The bar starts at the record itself and eases to 71% of it by the last release, when good pelicans are common.
 const nearRecord = new Set<Release>();
 {
   let best = -1;
   all.forEach((release, at) => {
     const score = total(repOf(release));
-    if (score >= (1 - 0.27 * (at / (all.length - 1))) * best) nearRecord.add(release);
+    if (score >= (1 - 0.29 * (at / (all.length - 1))) * best) nearRecord.add(release);
     best = Math.max(best, score);
   });
 }
