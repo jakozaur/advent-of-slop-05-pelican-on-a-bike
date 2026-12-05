@@ -1,0 +1,6019 @@
+[
+ {
+  "id": "gpt-4o",
+  "model": "GPT-4o",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2024-05-13",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4o-1.webp",
+    "w": 960,
+    "h": 960,
+    "label": "",
+    "alt": "Cream egg-shaped bird facing forward with orange triangular beak, two outlined wing loops and orange rectangle legs, perched at the apex of black lines joining two outlined wheels.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-1-5-flash-001",
+  "model": "Gemini 1.5 Flash 001",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-05-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-1-5-flash-001-1.webp",
+    "w": 960,
+    "h": 640,
+    "label": "",
+    "alt": "Grey outlined circle head with two oval eyes and a chevron shape on top, an oval body, overlapped by a dark grey bar with two grey discs.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-3-5-sonnet-jun-2024",
+  "model": "Claude 3.5 Sonnet (Jun 2024)",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2024-06-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-3-5-sonnet-jun-2024-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "Light grey oval bird with round head and thin curved yellow beak sits atop a black triangle joining two large outlined wheels, two short line legs hanging down.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-4o-mini",
+  "model": "GPT-4o mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2024-07-18",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4o-mini-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "Grey round bird facing front with orange triangle beak and orange legs stands over a black inverted-V bar connecting two solid black wheels on white background.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     1.5,
+     1.5,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-3-1-405b",
+  "model": "Llama 3.1 405B",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2024-07-23",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-3-1-405b-1.webp",
+    "w": 582,
+    "h": 596,
+    "label": "",
+    "alt": "Pink circle with a black dot and a curved black stroke above grey circles, a grey rounded bar and thin vertical lines on white.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-3-1-70b",
+  "model": "Llama 3.1 70B",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2024-07-23",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-3-1-70b-1.webp",
+    "w": 960,
+    "h": 480,
+    "label": "via Cerebras",
+    "alt": "White ellipse with two black dots and scattered yellow bars on a grey block above two solid black circles, on sky blue background with green ground strip.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-3-1-8b",
+  "model": "Llama 3.1 8B",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2024-07-23",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-3-1-8b-1.webp",
+    "w": 960,
+    "h": 960,
+    "label": "via Cerebras",
+    "alt": "Overlapping yellow ellipses and two brown circles over a brown ellipse with two short stubs, clustered on a plain sky-blue rounded square.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     0.5,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o1-mini",
+  "model": "o1-mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2024-09-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "o1-mini-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "Two large dark grey filled circles side by side with crossing dark lines rising to a small white oval with an eye dot and tiny orange beak.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o1-preview",
+  "model": "o1-preview",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2024-09-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "o1-preview-1.webp",
+    "w": 960,
+    "h": 768,
+    "label": "",
+    "alt": "Blue-grey bird with round head, thin neck, orange triangular beak and two side wings stands atop an inverted-V of black lines joining two outline wheels on white.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     2.0,
+     1.5,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-1-5-flash-002",
+  "model": "Gemini 1.5 Flash 002",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-09-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-1-5-flash-002-1.webp",
+    "w": 960,
+    "h": 640,
+    "label": "",
+    "alt": "Abstract yellow shield-like shape with black curved bar ending in two black dots, two small black ovals and angled black lines above, on white background.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     0.5,
+     1.0,
+     0.0,
+     0.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-1-5-flash-8b",
+  "model": "Gemini 1.5 Flash-8B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-10-03",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-1-5-flash-8b-1.webp",
+    "w": 960,
+    "h": 960,
+    "label": "",
+    "alt": "Large yellow two-lobed heart-like blob with black ovals and squiggles on it, sitting on a grey bar with two black arrow shapes.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-3-5-sonnet-oct-2024",
+  "model": "Claude 3.5 Sonnet (Oct 2024)",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2024-10-22",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-3-5-sonnet-oct-2024-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "Pale grey bird with small head and orange triangular beak stands on a black triangle frame joining two plain black wheel circles on white background.",
+    "post": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen2-5-coder-32b",
+  "model": "Qwen2.5-Coder-32B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2024-11-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen2-5-coder-32b-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "Ollama 20GB, run locally",
+    "alt": "Yellow oval with two stick legs and a black circle head trailing a curved black line stands beside a brown rectangular cart shape with two brown circle wheels on white.",
+    "post": "https://simonwillison.net/2024/Nov/12/qwen25-coder/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-experimental-1121",
+  "model": "Gemini Experimental 1121",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-11-21",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-experimental-1121-1.webp",
+    "w": 960,
+    "h": 800,
+    "label": "",
+    "alt": "Two yellow ovals with a dot eye and a salmon beak shape facing left, over a black arch outline resting on a line with two solid black wheels.",
+    "post": "https://simonwillison.net/2024/Nov/22/gemini-exp-1121/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwq-32b-preview",
+  "model": "QwQ-32B-Preview",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2024-11-27",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwq-32b-preview-1.webp",
+    "w": 960,
+    "h": 480,
+    "label": "via Ollama",
+    "alt": "Light blue ellipse with two wing shapes above thin black lines and two half circles cut off at the bottom edge, on a white background.",
+    "post": "https://simonwillison.net/2024/Nov/27/qwq/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "amazon-nova-lite",
+  "model": "Amazon Nova Lite",
+  "vendor": "Other",
+  "lab": "Amazon",
+  "date": "2024-12-03",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "amazon-nova-lite-1.webp",
+    "w": 592,
+    "h": 482,
+    "label": "",
+    "alt": "Large grey circle with two smaller grey circles at its sides and a black rectangle, with small grey shapes and a yellow dot above.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "amazon-nova-micro",
+  "model": "Amazon Nova Micro",
+  "vendor": "Other",
+  "lab": "Amazon",
+  "date": "2024-12-03",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "amazon-nova-micro-1.webp",
+    "w": 592,
+    "h": 472,
+    "label": "",
+    "alt": "Yellow oval with black outline and curved face-like marks sits above black circles and small outlined rectangles on a pale blue background.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "amazon-nova-pro",
+  "model": "Amazon Nova Pro",
+  "vendor": "Other",
+  "lab": "Amazon",
+  "date": "2024-12-03",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "amazon-nova-pro-1.webp",
+    "w": 551,
+    "h": 436,
+    "label": "",
+    "alt": "Grey rounded body with small grey head and yellow triangle beak overlaps black line frame above two outlined wheels with grey hubs on white.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.5,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o1-pro",
+  "model": "o1-pro",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2024-12-05",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "o1-pro-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "high effort",
+    "alt": "Black line drawing of a white bird with orange pointed beak and raised wing perched at the apex of an inverted V joining two wheel circles on white.",
+    "post": "https://simonwillison.net/2025/Mar/19/o1-pro/",
+    "parts": [
+     2.0,
+     1.5,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "o1-pro-2.webp",
+    "w": 600,
+    "h": 600,
+    "label": "",
+    "alt": "Outline bird with oval body, small round head and short orange beak perched atop an inverted-V line frame joining two outline wheels, with a small crank line, on white.",
+    "post": "https://simonwillison.net/2025/Mar/19/o1-pro/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-experimental-1206",
+  "model": "Gemini Experimental 1206",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-12-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-experimental-1206-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "White bird with straight orange pointed beak sits atop a small black bicycle of two wheels and triangle lines, orange legs down to the middle, blue sky and green ground.",
+    "post": "https://simonwillison.net/2024/Dec/6/gemini-exp-1206/",
+    "parts": [
+     2.0,
+     2.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-3-3-70b",
+  "model": "Llama 3.3 70B",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2024-12-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-3-3-70b-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "4-bit MLX, run locally",
+    "alt": "White oval with two dot eyes, yellow triangle on top and stick legs beside a grey blob with two round lumps, on brown ground under blue sky.",
+    "post": "https://simonwillison.net/2024/Dec/9/llama-33-70b/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phi-4",
+  "model": "Phi-4",
+  "vendor": "Other",
+  "lab": "Microsoft",
+  "date": "2024-12-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "phi-4-1.webp",
+    "w": 960,
+    "h": 960,
+    "label": "4-bit MLX, run locally",
+    "alt": "Blue ellipse with two blue wing arcs, yellow circles and an orange triangle stands on two legs above stacked black rectangles, two black circles and a V of lines.",
+    "post": "https://simonwillison.net/2025/Jan/8/phi-4/",
+    "parts": [
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-0-flash-thinking-experimental-12-19",
+  "model": "Gemini 2.0 Flash Thinking Experimental 12-19",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2024-12-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-0-flash-thinking-experimental-12-19-1.webp",
+    "w": 960,
+    "h": 712,
+    "label": "",
+    "alt": "Grey geometric bird with triangular wings and yellow beak facing left sits on a grey angular cart-like body with two wheels and a curled handlebar, on white.",
+    "post": "https://simonwillison.net/2024/Dec/19/gemini-thinking-mode/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3",
+  "model": "DeepSeek V3",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2024-12-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-1.webp",
+    "w": 372,
+    "h": 335,
+    "label": "",
+    "alt": "Grey egg-shaped bird with dot eye, small yellow triangular beak and yellow stick legs standing over two black wheel circles joined by crossed black lines, on a white panel.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.5,
+     2.0,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-r1",
+  "model": "DeepSeek R1",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-01-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-r1-1.webp",
+    "w": 512,
+    "h": 318,
+    "label": "",
+    "alt": "Thin grey line bicycle with two wheels and angular frame, a small pale bird with yellow triangular beak placed between the wheels below the frame.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     2.0,
+     2.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-r1-distill-llama-8b",
+  "model": "DeepSeek R1 Distill Llama 8B",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-01-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-r1-distill-llama-8b-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "Q8_0 GGUF via Ollama",
+    "alt": "Flat white angular elongated shapes with curved bumps on a plain sky blue background, resembling a streamlined silhouette with no identifiable bird or bicycle parts.",
+    "post": "https://simonwillison.net/2025/Jan/20/deepseek-r1/",
+    "parts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mistral-small-3",
+  "model": "Mistral Small 3",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-01-30",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "mistral-small-3-1.webp",
+    "w": 502,
+    "h": 325,
+    "label": "",
+    "alt": "White oval body with small round head and orange triangle rests on a thick black horizontal bar joining two black circles, thin black lines beneath, light blue panel.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.0,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-0-flash",
+  "model": "Gemini 2.0 Flash",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-02-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-0-flash-1.webp",
+    "w": 960,
+    "h": 640,
+    "label": "",
+    "alt": "Yellow blob bird with small orange beak pieces floating at right, separate from two outlined wheels joined by hexagonal lines and two vertical posts on light blue.",
+    "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
+    "parts": [
+     1.0,
+     1.5,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-0-flash-lite-preview-02-05",
+  "model": "Gemini 2.0 Flash-Lite Preview 02-05",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-02-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-0-flash-lite-preview-02-05-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "White rounded body with grey triangle, small oval head and orange diamond shape above it rests on a brown trapezoid frame joining two white wheels on light blue.",
+    "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
+    "parts": [
+     1.0,
+     1.5,
+     1.5,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-0-pro-experimental-02-05",
+  "model": "Gemini 2.0 Pro Experimental 02-05",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-02-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-0-pro-experimental-02-05-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "",
+    "alt": "Outlined oval bird body with small head and large orange and yellow bill stands above a simple line bicycle with two crossed wheels, legs ending in orange dots near the pedal area.",
+    "post": "https://simonwillison.net/2025/Feb/5/gemini-2/",
+    "parts": [
+     3.0,
+     2.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grok-3",
+  "model": "Grok 3",
+  "vendor": "Other",
+  "lab": "xAI",
+  "date": "2025-02-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "grok-3-1.webp",
+    "w": 615,
+    "h": 400,
+    "label": "Karpathy run 1 of 3",
+    "alt": "Outline drawing of a two-circle bird with dot eyes and a yellow beak, curved line wings, sitting on a horizontal bar between two large outlined wheels with diagonal lines.",
+    "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   },
+   {
+    "img": "grok-3-2.webp",
+    "w": 764,
+    "h": 400,
+    "label": "Karpathy run 2 of 3",
+    "alt": "Black outline drawing: two large circles joined by straight lines, with an oval bird body, leaf-shaped tail, round head and yellow beak lying on top.",
+    "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   },
+   {
+    "img": "grok-3-3.webp",
+    "w": 586,
+    "h": 400,
+    "label": "Karpathy run 3 of 3",
+    "alt": "Line drawing of a small bird with yellow triangular beak and outstretched wing arcs standing on a horizontal bar joining two widely spaced circles.",
+    "post": "https://simonwillison.net/2025/Feb/18/andrej-karpathy-grok-3/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-3-7-sonnet",
+  "model": "Claude 3.7 Sonnet",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-02-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-3-7-sonnet-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "no thinking",
+    "alt": "Grey goose-like bird with open yellow bill and two wings stands with yellow legs on a black saddle atop a low V-shaped frame joining two spoked wheels.",
+    "post": "https://simonwillison.net/2025/Feb/24/claude-37-sonnet-and-claude-code/",
+    "parts": [
+     2.0,
+     2.0,
+     2.5,
+     2.0
+    ]
+   },
+   {
+    "img": "claude-3-7-sonnet-2.webp",
+    "w": 960,
+    "h": 720,
+    "label": "thinking on",
+    "alt": "White oval bird with orange triangular beak facing left resting on a black line frame joining two wheels with dashed inner rims, small circle near the front, white background.",
+    "post": "https://simonwillison.net/2025/Feb/24/claude-37-sonnet-and-claude-code/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "claude-3-7-sonnet-3.webp",
+    "w": 502,
+    "h": 386,
+    "label": "talk slide, different run",
+    "alt": "Small grey bird with orange beak crouched atop a black triangular bike frame with two spoked wheels, orange legs reaching to a chainring and pedal, green ground line.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     2.0,
+     2.5,
+     2.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-4-5-preview",
+  "model": "GPT-4.5 Preview",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-02-27",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4-5-preview-1.webp",
+    "w": 960,
+    "h": 831,
+    "label": "",
+    "alt": "Cream egg-shaped bird body with thin curved neck, oval head and orange angular beak, standing on a black line frame of crossing struts between two outlined wheels, white background.",
+    "post": "https://simonwillison.net/2025/Feb/27/introducing-gpt-45/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gpt-4-5-preview-2.webp",
+    "w": 294,
+    "h": 293,
+    "label": "talk slide, different run",
+    "alt": "Small tan duck-like bird with short orange beak and curved neck perched atop a thin line bicycle made of two circles and a few crossing strokes.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-3-27b",
+  "model": "Gemma 3 27B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-03-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-3-27b-1.webp",
+    "w": 960,
+    "h": 960,
+    "label": "via Ollama",
+    "alt": "White egg-shaped body with two yellow leg bars, a detached white triangle and yellow crescent above, two grey wheels on black posts joined by horizontal bars, light blue background.",
+    "post": "https://simonwillison.net/2025/Mar/12/gemma-3/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "olmo-2-32b-instruct",
+  "model": "OLMo 2 32B Instruct",
+  "vendor": "Other",
+  "lab": "AI2",
+  "date": "2025-03-13",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "olmo-2-32b-instruct-1.webp",
+    "w": 928,
+    "h": 780,
+    "label": "4-bit quantized",
+    "alt": "Four blue wavy horizontal lines with flat segments, two black rectangles, and two black circles each with a narrow vertical rectangle, on a white background.",
+    "post": "https://simonwillison.net/2025/Nov/22/olmo-3/",
+    "parts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3-0324",
+  "model": "DeepSeek V3 0324",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-03-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-0324-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Grey oval bird with round head and small orange pointed beak facing left, overlapping two black circles joined by thick zigzag lines and a small hub circle.",
+    "post": "https://simonwillison.net/2025/Mar/24/deepseek/",
+    "parts": [
+     2.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-pro-experimental-03-25",
+  "model": "Gemini 2.5 Pro Experimental 03-25",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-03-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-pro-experimental-03-25-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "",
+    "alt": "Light grey bird with round head and large yellow pouch-like bill sits on a blue inverted-V frame between two dark wheels, wing touching a handlebar, thin legs dangling near a grey crank.",
+    "post": "https://simonwillison.net/2025/Mar/25/gemini/",
+    "parts": [
+     3.0,
+     2.0,
+     3.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-pro-experimental-03-25-2.webp",
+    "w": 366,
+    "h": 288,
+    "label": "talk slide, another run",
+    "alt": "White round bird with yellow bill and pink pouch sits atop a solid grey triangle frame between two dark spoked wheels, orange legs dangling, one pedal below.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     3.0,
+     2.5,
+     3.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-4-maverick",
+  "model": "Llama 4 Maverick",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2025-04-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-4-maverick-1.webp",
+    "w": 862,
+    "h": 575,
+    "label": "",
+    "alt": "Small white blob with black eye on a blue bar between two red wheels with green hubs, on grey ground under blue sky.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.5,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "llama-4-scout",
+  "model": "Llama 4 Scout",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2025-04-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "llama-4-scout-1.webp",
+    "w": 902,
+    "h": 738,
+    "label": "",
+    "alt": "Outline figure made of a circle on an ellipse with a triangle on top, two vertical lines, and a diagonal line to four grey circles.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-4-1",
+  "model": "GPT-4.1",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-04-14",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4-1-1.webp",
+    "w": 800,
+    "h": 457,
+    "label": "",
+    "alt": "White oval bird with round head and straight yellow bill perched on the apex of a blue triangular bike frame, yellow legs hanging toward orange pedals, brown handlebar.",
+    "post": "https://simonwillison.net/2025/Apr/14/gpt-4-1/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-4-1-mini",
+  "model": "GPT-4.1 mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-04-14",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4-1-mini-1.webp",
+    "w": 540,
+    "h": 432,
+    "label": "",
+    "alt": "Grey egg-shaped bird with round head and short orange beak perched on black stick lines joining two grey wheel discs on white background.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-4-1-nano",
+  "model": "GPT-4.1 nano",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-04-14",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-4-1-nano-1.webp",
+    "w": 540,
+    "h": 432,
+    "label": "",
+    "alt": "White oval body and round head with a thin yellow beak perched on the apex of dark lines joining two grey filled wheels, on a blank background.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.5,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o3",
+  "model": "o3",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-04-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "o3-1.webp",
+    "w": 804,
+    "h": 804,
+    "label": "",
+    "alt": "White round bird with orange triangular beak sitting on a black bicycle with dark spoked wheels, orange legs to a pedal, sun, grass, and a text label.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o4-mini",
+  "model": "o4-mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-04-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "o4-mini-1.webp",
+    "w": 803,
+    "h": 654,
+    "label": "",
+    "alt": "Small grey oval bird with tiny yellow beak hovering above a brown saddle on a black line bicycle with two empty circle wheels and angled handlebar stem.",
+    "post": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+    "parts": [
+     1.5,
+     2.0,
+     1.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash-preview-04-17",
+  "model": "Gemini 2.5 Flash Preview 04-17",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-04-17",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-preview-04-17-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "no thinking",
+    "alt": "Yellow chick-like bird with open orange beak perched on a post above two dark wheels joined by a bar and central hub, green ground line, pale blue background.",
+    "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-flash-preview-04-17-2.webp",
+    "w": 800,
+    "h": 500,
+    "label": "max thinking budget",
+    "alt": "Grey bird facing left with long curved neck and large orange-red bill, small body over the rear wheel of a dark line bicycle, orange legs on pedals, ground line.",
+    "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-flash-preview-04-17-3.webp",
+    "w": 800,
+    "h": 500,
+    "label": "default thinking",
+    "alt": "Slate grey bird with round head and pink pouch-shaped bill sitting over a black line bicycle with two wheels, triangle frame and pedal cranks, white background.",
+    "post": "https://simonwillison.net/2025/Apr/17/start-building-with-gemini-25-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     2.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-32b",
+  "model": "Qwen3-32B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-04-28",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-32b-1.webp",
+    "w": 647,
+    "h": 508,
+    "label": "Ollama, run locally",
+    "alt": "Blue blob bird with yellow triangle beak, brown rectangles and lighter blue wing sits on a black angular cart-like frame with two dark grey wheels marked with white crosses.",
+    "post": "https://simonwillison.net/2025/Apr/29/qwen-3/",
+    "parts": [
+     1.5,
+     1.0,
+     2.0,
+     1.0
+    ]
+   },
+   {
+    "img": "qwen3-32b-2.webp",
+    "w": 800,
+    "h": 800,
+    "label": "via OpenRouter, Nov 2025",
+    "alt": "Light blue oval body with a small white circle head and an orange wedge sits on a black block above two solid black discs joined by angled lines.",
+    "post": "https://simonwillison.net/2025/Nov/22/olmo-3/",
+    "parts": [
+     1.0,
+     1.5,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-pro-preview-05-06",
+  "model": "Gemini 2.5 Pro Preview 05-06",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-05-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-pro-preview-05-06-1.webp",
+    "w": 800,
+    "h": 700,
+    "label": "",
+    "alt": "White egg-shaped bird with round head and short orange duck-like bill sits over a blue bicycle with oddly crossed frame tubes, brown saddle behind, yellow leg to a pedal.",
+    "post": "https://simonwillison.net/2025/May/6/gemini-25-pro-preview/",
+    "parts": [
+     2.0,
+     3.0,
+     3.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash-preview-05-20",
+  "model": "Gemini 2.5 Flash Preview 05-20",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-05-20",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-preview-05-20-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "no thinking",
+    "alt": "Yellow chick-like bird with large orange bill and pouch sitting on a dark stick-frame bike with two small wheels, thin legs to pedals, sun and grass strip.",
+    "post": "https://simonwillison.net/2025/May/20/gemini-25/",
+    "parts": [
+     2.5,
+     2.0,
+     2.5,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-flash-preview-05-20-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "default thinking",
+    "alt": "White outlined bird with curved neck and orange pouch-like beak sits on a dark bicycle with grey spoked wheels, orange legs toward a pedal crank, white background.",
+    "post": "https://simonwillison.net/2025/May/20/gemini-25/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4",
+  "model": "Claude Opus 4",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-05-22",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-opus-4-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Light grey egg-shaped bird with small round head and short orange bill perched on a pink three-line frame joining two black wheel circles, white background.",
+    "post": "https://simonwillison.net/2025/May/22/code-with-claude-live-blog/",
+    "parts": [
+     2.5,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "second run, Aug 2025",
+    "alt": "White round bird with orange bill pointing left and grey wings spread stands atop an orange V-shaped frame joining two wheels, orange legs reaching a small crank circle.",
+    "post": "https://simonwillison.net/2025/Aug/5/claude-opus-41/",
+    "parts": [
+     2.5,
+     2.5,
+     2.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-sonnet-4",
+  "model": "Claude Sonnet 4",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-05-22",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-sonnet-4-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Cream bird with open orange bill and lavender wing hovers behind the handlebar of a grey bike with spoked wheels, brown saddle, orange pedals, and faint speed lines on white.",
+    "post": "https://simonwillison.net/2025/May/22/code-with-claude-live-blog/",
+    "parts": [
+     3.0,
+     2.5,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "magistral-medium-2506",
+  "model": "Magistral Medium (2506)",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-06-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "magistral-medium-2506-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White oval bird with round head, small orange beak and grey pointed tail sits above a low black frame with two small dark wheels, white sun, pale sky, grey-blue ground.",
+    "post": "https://simonwillison.net/2025/Jun/10/magistral/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "magistral-small-2506",
+  "model": "Magistral Small (2506)",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-06-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "magistral-small-2506-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Q8_0 GGUF, run locally",
+    "alt": "White circle over a yellow circle with an orange dot, a brown curved bar spanning the width like a branch, small black dots and brown strokes on blue.",
+    "post": "https://simonwillison.net/2025/Jun/10/magistral/",
+    "parts": [
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o3-pro",
+  "model": "o3-pro",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-06-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "o3-pro-1.webp",
+    "w": 800,
+    "h": 640,
+    "label": "",
+    "alt": "Round white bird with short yellow beak sits on a dark grey bicycle with frame, crank and two orange pedals, pale blue background with ground shadow ellipse.",
+    "post": "https://simonwillison.net/2025/Jun/10/o3-pro/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash",
+  "model": "Gemini 2.5 Flash",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-06-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White bird with round head, yellow bill and pink pouch, brown tail, sits on a dark angular bicycle frame with two dark spoked wheels, orange legs toward a pedal, white background.",
+    "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash-lite-preview-06-17",
+  "model": "Gemini 2.5 Flash-Lite Preview 06-17",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-06-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-lite-preview-06-17-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "",
+    "alt": "Yellow bird with a round head, small orange beak and thin neck stands on a thick black bar linking two wheels with cross spokes, on a white background.",
+    "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-pro",
+  "model": "Gemini 2.5 Pro",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-06-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-pro-1.webp",
+    "w": 800,
+    "h": 700,
+    "label": "",
+    "alt": "Large egg-shaped white bird with curved neck, crested head and long yellow bill leans forward over a dark bicycle, wing extended to the handlebar, foot on a pedal, speed lines.",
+    "post": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mistral-small-3-2",
+  "model": "Mistral Small 3.2",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-06-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "mistral-small-3-2-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "Q4_K_M GGUF via Ollama",
+    "alt": "Cream duck-like bird with raised wings and small pink beak atop a blue post, above grey slabs resembling a trailer with two small white wheels on blue.",
+    "post": "https://simonwillison.net/2025/Jun/20/mistral-small-32/",
+    "parts": [
+     2.0,
+     0.5,
+     0.5,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-3n-e4b",
+  "model": "Gemma 3n E4B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-06-26",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-3n-e4b-1.webp",
+    "w": 800,
+    "h": 640,
+    "label": "7.5GB Q4_K_M via Ollama",
+    "alt": "Grey oval blob with two small ovals, side flaps, a dot eye and orange curved beak, floating apart from a black rectangle with two black semicircle wheels on light blue.",
+    "post": "https://simonwillison.net/2025/Jun/26/gemma-3n/",
+    "parts": [
+     1.0,
+     0.5,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "img": "gemma-3n-e4b-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "15.7GB bf16 via mlx-vlm",
+    "alt": "Cream bird body with small head and black triangular beak sits on a wavy black line connecting two solid black wheels, with a red ellipse and stray strokes on light blue.",
+    "post": "https://simonwillison.net/2025/Jun/26/gemma-3n/",
+    "parts": [
+     1.5,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grok-4",
+  "model": "Grok 4",
+  "vendor": "Other",
+  "lab": "xAI",
+  "date": "2025-07-09",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "grok-4-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White oval bird with yellow triangular beak, small wing and stick legs with yellow dots, above two empty wheel circles joined by slanted lines, green ground strip.",
+    "post": "https://simonwillison.net/2025/Jul/10/grok-4/",
+    "parts": [
+     2.0,
+     1.5,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2-0711",
+  "model": "Kimi K2 (0711)",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2025-07-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k2-0711-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Moonshot API",
+    "alt": "White duck-like bird with an orange bill and orange legs perches atop a tall red frame joining two spoked wheels, with a dark saddle to its side and a small crank circle.",
+    "post": "https://simonwillison.net/2025/Jul/11/kimi-k2/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-235b-a22b-instruct-2507",
+  "model": "Qwen3-235B-A22B-Instruct-2507",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-07-21",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-235b-a22b-instruct-2507-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White bird with small orange beak and raised wing lies facing left across a black bicycle frame below the saddle, with blue sky, cloud, sun and green ground.",
+    "post": "https://simonwillison.net/2025/Jul/22/qwen3-235b-a22b-instruct-2507/",
+    "parts": [
+     2.0,
+     3.0,
+     1.5,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-coder-480b-a35b-instruct",
+  "model": "Qwen3-Coder-480B-A35B-Instruct",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-07-22",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-coder-480b-a35b-instruct-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Hyperbolic",
+    "alt": "Pale yellow round bird with yellow bill and red hanging pouch, body overlapping a triangular frame between two large black-outlined wheels, orange dots below, a black post with ball above.",
+    "post": "https://simonwillison.net/2025/Jul/22/qwen3-coder/",
+    "parts": [
+     3.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-235b-a22b-thinking-2507",
+  "model": "Qwen3-235B-A22B-Thinking-2507",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-07-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-235b-a22b-thinking-2507-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "via OpenRouter",
+    "alt": "Pale round bird with orange beak and blue wing overlaps a purple quadrilateral between two grey wheels, with a seat post, T shape and scattered dots.",
+    "post": "https://simonwillison.net/2025/Jul/25/qwen3-235b-a22b-thinking-2507/",
+    "parts": [
+     2.0,
+     1.5,
+     1.0,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-4-5",
+  "model": "GLM-4.5",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2025-07-28",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-4-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "reasoning on, chat.z.ai",
+    "alt": "White bird with orange bill and small pouch sits on a small red bicycle, grey wing extending to handlebars, orange legs to a pedal, with speed lines, shadow and ground line on pale blue.",
+    "post": "https://simonwillison.net/2025/Jul/28/glm-45/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-4-5-air",
+  "model": "GLM-4.5 Air",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2025-07-28",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-4-5-air-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "reasoning on, chat.z.ai",
+    "alt": "Front-facing pale grey bird with two oval wings and short orange rectangular beak sits on a brown saddle, feet dangling, above a thin grey bike with spoked wheels.",
+    "post": "https://simonwillison.net/2025/Jul/28/glm-45/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "glm-4-5-air-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "3-bit MLX, run locally",
+    "alt": "Cream blob bird with a small orange beak facing left above a dark V-shaped frame joining two spoked wheels, orange feet below, teal ground ellipse, blue sky.",
+    "post": "https://simonwillison.net/2025/Jul/29/space-invaders/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-30b-a3b-thinking-2507",
+  "model": "Qwen3-30B-A3B-Thinking-2507",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-07-30",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-30b-a3b-thinking-2507-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "reasoning on, chat.qwen.ai",
+    "alt": "Grey circle body and head with small orange triangle beak between two outlined circles, a diamond outline above and a horizontal line with dot ends.",
+    "post": "https://simonwillison.net/2025/Jul/30/qwen3-30b-a3b-thinking-2507/",
+    "parts": [
+     1.5,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-coder-30b-a3b-instruct",
+  "model": "Qwen3-Coder-30B-A3B-Instruct",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-07-31",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-coder-30b-a3b-instruct-1.webp",
+    "w": 368,
+    "h": 245,
+    "label": "6-bit MLX, run locally",
+    "alt": "White oval bird with round head and small orange triangular beak, orange legs, overlapping two black circles, a square and stray thick black lines.",
+    "post": "https://simonwillison.net/2025/Jul/31/qwen3-coder-flash/",
+    "parts": [
+     2.0,
+     1.5,
+     1.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-deep-think",
+  "model": "Gemini 2.5 Deep Think",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-08-01",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-deep-think-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "run by a Hacker News reader",
+    "alt": "White pelican with long neck and yellow-orange pouch bill rides a red bicycle with grey wheels, wing extended to the handlebar, orange legs reaching a pedal, grey road.",
+    "post": "https://simonwillison.net/2025/Aug/1/deep-think-in-the-gemini-app/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "xbai-o4",
+  "model": "XBai o4",
+  "vendor": "Other",
+  "lab": "MetaStone AI",
+  "date": "2025-08-01",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "xbai-o4-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "6-bit MLX, run locally",
+    "alt": "Blue oval body with small blue head, red semicircle patch and orange stick legs over a black bar joining two dark filled circles, blue curved lines at each side.",
+    "post": "https://simonwillison.net/2025/Aug/3/xbai-o4/",
+    "parts": [
+     1.0,
+     1.5,
+     1.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4-1",
+  "model": "Claude Opus 4.1",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-08-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-opus-4-1-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Outlined white bird with short orange bill and wing sits atop a red-framed bicycle with two widely spaced wheels, orange legs reaching down to a pedal crank.",
+    "post": "https://simonwillison.net/2025/Aug/5/claude-opus-41/",
+    "parts": [
+     2.0,
+     2.5,
+     3.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-oss-120b",
+  "model": "gpt-oss-120b",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-oss-120b-1.webp",
+    "w": 800,
+    "h": 480,
+    "label": "via Cerebras",
+    "alt": "Small yellow chick-like bird with an orange beak lies across the top of a dark line-drawn bicycle with two large white wheels and a rectangular saddle, on a pale blue background.",
+    "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
+    "parts": [
+     1.5,
+     2.5,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-oss-20b",
+  "model": "gpt-oss-20b",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-05",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-oss-20b-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "low reasoning",
+    "alt": "Yellow chick-like bird with a small orange beak stands over a grey diamond shape flanked by two dark wheel rings, with a short lever on the right wheel.",
+    "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
+    "parts": [
+     2.0,
+     1.0,
+     1.5,
+     1.5
+    ]
+   },
+   {
+    "img": "gpt-oss-20b-2.webp",
+    "w": 800,
+    "h": 414,
+    "label": "medium reasoning",
+    "alt": "Blue and white bird with a small orange beak seen front-on, overlapping two spoked wheels at different heights joined by scattered grey bars on white.",
+    "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
+    "parts": [
+     1.5,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "img": "gpt-oss-20b-3.webp",
+    "w": 800,
+    "h": 533,
+    "label": "high reasoning",
+    "alt": "Small grey circle head and oval body with tiny yellow triangle beak above a black triangle frame joining two pale wheels, thin line to a handlebar, white background.",
+    "post": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
+    "parts": [
+     1.5,
+     2.0,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-4b-instruct-2507",
+  "model": "Qwen3-4B-Instruct-2507",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-08-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-4b-instruct-2507-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "8-bit GGUF, run locally",
+    "alt": "Yellow and orange overlapping ovals stacked over two grey circles and a dark vertical rectangle on a sky blue background, with overlapping caption text.",
+    "post": "https://simonwillison.net/2025/Aug/10/qwen3-4b/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-4b-thinking-2507",
+  "model": "Qwen3-4B-Thinking-2507",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-08-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-4b-thinking-2507-1.webp",
+    "w": 800,
+    "h": 400,
+    "label": "8-bit GGUF, run locally",
+    "alt": "Blue circle with black curved mark and yellow sliver beside a brown circle over a dark polygon, with red caption text reading 'This is art - pelicans don't ride bikes!'",
+    "post": "https://simonwillison.net/2025/Aug/10/qwen3-4b/",
+    "parts": [
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5",
+  "model": "GPT-5",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "medium effort (default)",
+    "alt": "White oval bird with a small head and orange bill with lower pouch sits on a teal diamond-frame bicycle with thick black tyres, orange legs reaching the pedals.",
+    "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
+    "parts": [
+     3.0,
+     4.0,
+     4.0,
+     3.5
+    ]
+   },
+   {
+    "img": "gpt-5-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Codex backend API",
+    "alt": "White round bird with small head and open yellow beak crouches on a blue-framed bicycle, wing reaching handlebar, orange legs on pedals with crank, thick spoked wheels, shadows.",
+    "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
+    "parts": [
+     2.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-pro",
+  "model": "GPT-5 Pro",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-pro-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "high effort",
+    "alt": "White oval bird with grey wing and orange bill with pouch leans over a teal-framed bicycle, orange legs on pedals with crank, spoked wheels, faint ground lines.",
+    "post": "https://simonwillison.net/2025/Oct/6/gpt-5-pro/",
+    "parts": [
+     3.0,
+     3.5,
+     4.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-mini",
+  "model": "GPT-5 mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-mini-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican with long orange bill and curved neck leaning forward over a blue-framed bicycle with spoked wheels, orange feet on pedals, gradient sky, clouds, ground shadow.",
+    "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
+    "parts": [
+     4.0,
+     3.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-nano",
+  "model": "GPT-5 nano",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-08-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-nano-1.webp",
+    "w": 800,
+    "h": 480,
+    "label": "",
+    "alt": "White oval bird body with thin neck, small head and long orange bill, hovering between two dark outlined wheels joined by a few disconnected angled lines, grey shadow beneath.",
+    "post": "https://simonwillison.net/2025/Aug/7/gpt-5/",
+    "parts": [
+     3.0,
+     1.5,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3-1",
+  "model": "DeepSeek V3.1",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-08-21",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-1-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Small white bird with orange beak facing left perched over two white wheels linked by a thin arc and short lines, blue sky and bright green ground.",
+    "post": "https://simonwillison.net/2025/Aug/22/deepseek-31/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2-0905",
+  "model": "Kimi K2 (0905)",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2025-09-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k2-0905-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Groq",
+    "alt": "Outlined white bird with two oval wings, thin neck, small head and orange beak facing left, sitting on a red-framed bicycle with handlebar, chainring and orange pedals.",
+    "post": "https://simonwillison.net/2025/Sep/6/kimi-k2-instruct-0905/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-next-80b-a3b-instruct",
+  "model": "Qwen3-Next-80B-A3B-Instruct",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-09-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-next-80b-a3b-instruct-1.webp",
+    "w": 800,
+    "h": 480,
+    "label": "via OpenRouter",
+    "alt": "White oval bird with yellow pointed beak and grey wings on a black line cart with two small black wheels, blue sky, brown ground, title text.",
+    "post": "https://simonwillison.net/2025/Sep/12/qwen3-next/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-next-80b-a3b-thinking",
+  "model": "Qwen3-Next-80B-A3B-Thinking",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2025-09-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-next-80b-a3b-thinking-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Two black circle wheels joined by a long horizontal bar with a T handlebar, small outlined oval bird with orange triangular beak standing on the bar, white background.",
+    "post": "https://simonwillison.net/2025/Sep/12/qwen3-next/",
+    "parts": [
+     1.5,
+     2.0,
+     2.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-codex",
+  "model": "GPT-5-Codex",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-09-15",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-codex-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via API",
+    "alt": "Cream-coloured plump bird with large orange bill, tan wing and tail, leaning over a dark blue bicycle with spoked wheels, orange leg on pedal, speed lines, pale ground shadow.",
+    "post": "https://simonwillison.net/2025/Sep/23/gpt-5-codex/",
+    "parts": [
+     3.0,
+     3.0,
+     3.5,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-5-codex-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Codex Cloud, altered prompt",
+    "alt": "White bird with a large orange bill and orange feet stands in front of a dark bicycle on grass, with a road band, gradient sky and small clouds behind.",
+    "post": "https://simonwillison.net/2025/Sep/15/gpt-5-codex/",
+    "parts": [
+     3.0,
+     2.5,
+     1.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-codex-3.webp",
+    "w": 800,
+    "h": 587,
+    "label": "Codex backend, later run",
+    "alt": "Cream bird with large round head and curved orange bill lying horizontally over two thick black wheels, with grey angular frame lines and yellow legs to small pedals.",
+    "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
+    "parts": [
+     2.5,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grok-4-fast",
+  "model": "Grok 4 Fast",
+  "vendor": "Other",
+  "lab": "xAI",
+  "date": "2025-09-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "grok-4-fast-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "reasoning on",
+    "alt": "White upright bird with peach pointed bill and detached yellow pouch shape sitting above a black line bicycle with two ringed wheels, brown stick legs, clouds, blue sky, green ground.",
+    "post": "https://simonwillison.net/2025/Sep/20/grok-4-fast/",
+    "parts": [
+     2.5,
+     2.0,
+     2.0,
+     2.5
+    ]
+   },
+   {
+    "img": "grok-4-fast-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "no reasoning",
+    "alt": "Outlined white bird with oval body, wing ellipse, round head, thin yellow beak and yellow crescent, orange bent legs, lying over two thick black wheels joined by straight lines.",
+    "post": "https://simonwillison.net/2025/Sep/20/grok-4-fast/",
+    "parts": [
+     2.5,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash-preview-09-2025",
+  "model": "Gemini 2.5 Flash Preview 09-2025",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-09-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-preview-09-2025-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "no thinking",
+    "alt": "Light blue oval bird with green tail and cream boxy bill perched on a stick bicycle with two hollow wheels, thin legs ending in orange dots, grey background.",
+    "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
+    "parts": [
+     2.0,
+     2.5,
+     2.5,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-flash-preview-09-2025-2.webp",
+    "w": 800,
+    "h": 514,
+    "label": "thinking, 4000 budget",
+    "alt": "White oval body with small round head and a yellow-orange trapezoid bill, sitting on a grey line bicycle with two cross-spoked wheels, thin black legs toward a crank disc.",
+    "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-2-5-flash-lite-preview-09-2025",
+  "model": "Gemini 2.5 Flash-Lite Preview 09-2025",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-09-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-2-5-flash-lite-preview-09-2025-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "no thinking",
+    "alt": "Pale yellow oval body with a rounded rectangle head, tan triangle beak and brown outline lines, overlapping two dark filled wheels, brown leg stubs, green ground line on white.",
+    "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "img": "gemini-2-5-flash-lite-preview-09-2025-2.webp",
+    "w": 800,
+    "h": 533,
+    "label": "thinking on",
+    "alt": "White oval bird with round head and yellow downward bill lies over two solid black wheels joined by a dark bar and post, peach legs dangling, white background.",
+    "post": "https://simonwillison.net/2025/Sep/25/improved-gemini-25-flash-and-flash-lite/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-sonnet-4-5",
+  "model": "Claude Sonnet 4.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-09-29",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-sonnet-4-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "no thinking",
+    "alt": "White pelican with long neck and large orange pouch bill sits on a red-framed bicycle with thin spoked wheels, orange feet near a small crank circle.",
+    "post": "https://simonwillison.net/2025/Sep/29/claude-sonnet-4-5/",
+    "parts": [
+     3.5,
+     3.0,
+     3.0,
+     2.0
+    ]
+   },
+   {
+    "img": "claude-sonnet-4-5-2.webp",
+    "w": 800,
+    "h": 533,
+    "label": "thinking, 4000 budget",
+    "alt": "White round bird with grey wing and orange pouched bill sits on a red stick-frame bike with two outline wheels, orange legs dangling to a small pedal, on plain blue background.",
+    "post": "https://simonwillison.net/2025/Sep/29/claude-sonnet-4-5/",
+    "parts": [
+     3.5,
+     2.5,
+     3.0,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3-2-exp",
+  "model": "DeepSeek V3.2 Exp",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-09-29",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-2-exp-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Line-drawn bird with long curved neck, small head and orange triangular beak, oval body atop a triangular bike frame with two dotted-rim wheels, chainring with orange pedals, dashed ground.",
+    "post": "https://simonwillison.net/2025/Oct/1/two-pelicans/",
+    "parts": [
+     2.0,
+     3.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-4-6",
+  "model": "GLM-4.6",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2025-09-30",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-4-6-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Plump white bird with short orange pointed beak perched on a small dark bicycle with two hollow wheels and brown seat, orange feet forward, sun and clouds.",
+    "post": "https://simonwillison.net/2025/Oct/1/two-pelicans/",
+    "parts": [
+     2.0,
+     2.0,
+     3.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-haiku-4-5",
+  "model": "Claude Haiku 4.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-10-15",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-haiku-4-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Round beige bird with two tan wings and a pink bill perched at the apex of an inverted V joining two spoked wheels, orange legs dangling, sky and grass.",
+    "post": "https://simonwillison.net/2025/Oct/15/claude-haiku-45/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "minimax-m2",
+  "model": "MiniMax M2",
+  "vendor": "Other",
+  "lab": "MiniMax",
+  "date": "2025-10-27",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "minimax-m2-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "via MiniMax API",
+    "alt": "White pelican with a huge orange bill lying horizontally across a low blue bicycle with two spoked wheels, pale sky gradient and light green ground.",
+    "post": "https://simonwillison.net/2025/Oct/29/minimax-m2/",
+    "parts": [
+     3.0,
+     3.0,
+     1.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "composer-1",
+  "model": "Composer 1",
+  "vendor": "Other",
+  "lab": "Cursor",
+  "date": "2025-10-29",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "composer-1-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Cursor Ask mode",
+    "alt": "Cream-coloured bird with a yellow pointed beak lies across a small bicycle with two white wheels, orange legs trailing to the hub, blue sky, sun, cloud and green ground.",
+    "post": "https://simonwillison.net/2025/Oct/29/cursor-composer/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "swe-1-5",
+  "model": "SWE-1.5",
+  "vendor": "Other",
+  "lab": "Cognition (Windsurf)",
+  "date": "2025-10-29",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "swe-1-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "in Windsurf, via Cerebras",
+    "alt": "White bird with grey wing and thin orange beak stands on long orange legs above an orange-red frame joining two dark solid wheels, sky, clouds, sun and grass.",
+    "post": "https://simonwillison.net/2025/Oct/29/swe-15/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2-thinking",
+  "model": "Kimi K2 Thinking",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2025-11-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k2-thinking-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Moonshot API",
+    "alt": "White bird with orange bill and pink pouch patch, grey wings, perched on red lines joining two spoked wheels, one orange leg hanging down, blue background.",
+    "post": "https://simonwillison.net/2025/Nov/6/kimi-k2-thinking/",
+    "parts": [
+     3.0,
+     1.5,
+     1.5,
+     2.0
+    ]
+   },
+   {
+    "img": "kimi-k2-thinking-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White bird with yellow bill and orange pouch facing left sits inside a tall triangular frame above two spoked wheels, with handlebars, a high saddle and brown ground.",
+    "post": "https://simonwillison.net/2025/Nov/6/kimi-k2-thinking/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-codex-mini",
+  "model": "GPT-5-Codex-Mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-11-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-codex-mini-1.webp",
+    "w": 800,
+    "h": 560,
+    "label": "via Codex backend API",
+    "alt": "Dark grey line bicycle with two large wheels and tangled frame strokes, a white blob with a dot eye and yellow dash overlapping the frame, pale blue background.",
+    "post": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
+    "parts": [
+     1.0,
+     3.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-1",
+  "model": "GPT-5.1",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-11-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-1-1.webp",
+    "w": 800,
+    "h": 587,
+    "label": "no thinking",
+    "alt": "Grey-white bird with long open orange bill leans forward on a black bicycle, orange legs reaching a pedal, wing toward handlebars, ground line and shadow on pale background.",
+    "post": "https://simonwillison.net/2025/Nov/13/gpt-51/",
+    "parts": [
+     3.0,
+     3.0,
+     3.5,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-1-2.webp",
+    "w": 800,
+    "h": 800,
+    "label": "high effort",
+    "alt": "White round-bodied bird with large orange bill and pale wing sits over a blue bike frame, orange legs reaching pedals, dark wheels with cross spokes, light blue background.",
+    "post": "https://simonwillison.net/2025/Nov/13/gpt-51/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-pro-preview",
+  "model": "Gemini 3 Pro Preview",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-11-18",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gemini-3-pro-preview-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "thinking low",
+    "alt": "White pelican in a blue hat on a red bicycle, wing reaching the handlebar, orange leg to pedal, pale sun, green ground, speed lines behind.",
+    "post": "https://simonwillison.net/2025/Nov/18/gemini-3/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gemini-3-pro-preview-2.webp",
+    "w": 800,
+    "h": 640,
+    "label": "thinking high",
+    "alt": "White pelican with orange bill and pale pouch seated on a red bicycle, wing reaching the grey handlebar, orange leg to pedal, spoked wheels, green ground strip.",
+    "post": "https://simonwillison.net/2025/Nov/18/gemini-3/",
+    "parts": [
+     4.0,
+     3.5,
+     4.5,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-1-codex-max",
+  "model": "GPT-5.1-Codex-Max",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-11-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-1-codex-max-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "medium effort",
+    "alt": "Large white round bird with orange beak and pointed crest sits over a red bicycle with spoked wheels, orange legs splayed down, on a beach with sea and sky gradient.",
+    "post": "https://simonwillison.net/2025/Nov/19/gpt-51-codex-max/",
+    "parts": [
+     2.0,
+     2.5,
+     2.5,
+     3.5
+    ]
+   },
+   {
+    "img": "gpt-5-1-codex-max-2.webp",
+    "w": 800,
+    "h": 677,
+    "label": "xhigh effort",
+    "alt": "Plump white bird with orange beak crouched over two thick black wheels with blue struts, dark handlebar line across its head, orange legs, motion streaks on gradient blue.",
+    "post": "https://simonwillison.net/2025/Nov/19/gpt-51-codex-max/",
+    "parts": [
+     2.5,
+     2.0,
+     3.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "olmo-3-think-32b",
+  "model": "Olmo 3-Think 32B",
+  "vendor": "Other",
+  "lab": "AI2",
+  "date": "2025-11-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "olmo-3-think-32b-1.webp",
+    "w": 800,
+    "h": 798,
+    "label": "run locally in LM Studio",
+    "alt": "Abstract arrangement of a brown rectangle, two partial black circle arcs with thick bars, black triangles and grey triangles on white; no identifiable bird.",
+    "post": "https://simonwillison.net/2025/Nov/22/olmo-3/",
+    "parts": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4-5",
+  "model": "Claude Opus 4.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2025-11-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-opus-4-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Cream bird with orange pouched bill facing left sits on a red bicycle with spoked wheels, short orange legs dangling, small wing near handlebar, green ground.",
+    "post": "https://simonwillison.net/2026/Feb/17/claude-sonnet-46/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3-2",
+  "model": "DeepSeek V3.2",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-12-01",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-2-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "via OpenRouter",
+    "alt": "Small white bird with orange beak hovering above the saddle of a brown bicycle with dark spoked wheels, on a road with dashed centre line, gradient sky, sun, clouds, grass.",
+    "post": "https://simonwillison.net/2025/Dec/1/deepseek-v32/",
+    "parts": [
+     2.0,
+     3.0,
+     2.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3-2-speciale",
+  "model": "DeepSeek V3.2 Speciale",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2025-12-01",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v3-2-speciale-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "Line-drawn bicycle with two spoked wheels and angular frame, an outlined oval with an orange pouch shape and long thin line bill sitting at the saddle position, white background.",
+    "post": "https://simonwillison.net/2025/Dec/1/deepseek-v32/",
+    "parts": [
+     1.0,
+     3.0,
+     1.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "devstral-2",
+  "model": "Devstral 2",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-12-09",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "devstral-2-1.webp",
+    "w": 800,
+    "h": 400,
+    "label": "via Mistral API",
+    "alt": "White bird with small orange beak lying on a grey slab with two dark wheels resembling a cart, black legs dangling, green ground, blue sky, yellow sun.",
+    "post": "https://simonwillison.net/2025/Dec/9/devstral-2/",
+    "parts": [
+     2.0,
+     1.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "devstral-small-2",
+  "model": "Devstral Small 2",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2025-12-09",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "devstral-small-2-1.webp",
+    "w": 800,
+    "h": 480,
+    "label": "via Mistral API",
+    "alt": "White oval bird with small triangular beak and red patch standing on a dark cart-like block with two small wheels, grey road, blue sky, spoked yellow sun.",
+    "post": "https://simonwillison.net/2025/Dec/9/devstral-2/",
+    "parts": [
+     2.0,
+     1.0,
+     2.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-2",
+  "model": "GPT-5.2",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-12-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-2-1.webp",
+    "w": 800,
+    "h": 462,
+    "label": "",
+    "alt": "Cream outlined pelican with orange bill and pouch and pink scarf leaning forward on a blue-framed bicycle with spoked wheels, sun, clouds, road and motion lines.",
+    "post": "https://simonwillison.net/2025/Dec/11/gpt-52/",
+    "parts": [
+     4.0,
+     3.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-flash-preview",
+  "model": "Gemini 3 Flash Preview",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2025-12-17",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gemini-3-flash-preview-1.webp",
+    "w": 720,
+    "h": 721,
+    "label": "thinking minimal",
+    "alt": "White bird with orange bill and red helmet perched over a dark blue bike frame, one orange leg reaching a pedal, saddle oddly at the front, grey ground line.",
+    "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     2.5
+    ]
+   },
+   {
+    "img": "gemini-3-flash-preview-2.webp",
+    "w": 720,
+    "h": 721,
+    "label": "thinking low",
+    "alt": "White bird with large blocky orange bill leans forward on a red-framed bicycle with two dark wheels, wing touching the handlebar and one yellow leg ending in a flat foot.",
+    "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     3.5,
+     2.5
+    ]
+   },
+   {
+    "img": "gemini-3-flash-preview-3.webp",
+    "w": 720,
+    "h": 721,
+    "label": "thinking medium",
+    "alt": "White egg-shaped bird with round head and big rounded orange bill resting on a red-framed bicycle with two black wheels, drop handlebar, single pedal and dashed ground line.",
+    "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gemini-3-flash-preview-4.webp",
+    "w": 720,
+    "h": 721,
+    "label": "thinking high",
+    "alt": "Line-art white bird with round head and wide orange bill sitting on a dark thin-framed bicycle, orange leg to a flat pedal, within a pale blue circle.",
+    "post": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-2-codex",
+  "model": "GPT-5.2-Codex",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2025-12-18",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-2-codex-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "medium effort, Codex CLI",
+    "alt": "Cream pelican with big orange bill crouched over a teal bicycle with dark wheels, legs to pedals, wing toward handlebar, speed lines, sun, sandy ground in beige tones.",
+    "post": "https://simonwillison.net/2025/Dec/19/introducing-gpt-52-codex/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2-5",
+  "model": "Kimi K2.5",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2026-01-27",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k2-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White pelican with orange bill and pouch rides a green-framed bicycle with spoked wheels, crank and pedals under orange legs, wing reaching toward handlebar, gradient sky and green hill.",
+    "post": "https://simonwillison.net/2026/Jan/27/kimi-k25/",
+    "parts": [
+     4.0,
+     3.5,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4-6",
+  "model": "Claude Opus 4.6",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-02-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-opus-4-6-1.webp",
+    "w": 800,
+    "h": 640,
+    "label": "",
+    "alt": "Cream pelican with long curved neck and orange pouch bill sits on a red bicycle saddle, wing reaching the handlebar, orange legs to pedals, spoked wheels, blue sky, sun, clouds, grass.",
+    "post": "https://simonwillison.net/2026/Feb/17/claude-sonnet-46/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-3-codex",
+  "model": "GPT-5.3-Codex",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-02-05",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-3-codex-1.webp",
+    "w": 800,
+    "h": 462,
+    "label": "medium effort, Codex CLI",
+    "alt": "Outlined cream pelican with open orange bill on a dark navy bicycle with spoked wheels, thin legs to pedals, line wing reaching toward handlebars, grass, gradient sky.",
+    "post": "https://simonwillison.net/2026/Feb/12/codex-spark/",
+    "parts": [
+     4.0,
+     3.5,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-5-3-codex-2.webp",
+    "w": 800,
+    "h": 400,
+    "label": "via Codex app",
+    "alt": "White bird with open orange bill sitting on a thin dark bicycle with cross-spoked wheels and chainring, orange legs to pedals, pale wing toward handlebar, sun and pale grass.",
+    "post": "https://simonwillison.net/2026/Feb/5/two-new-models/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-5",
+  "model": "GLM-5",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2026-02-11",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White pelican with orange bill and pouch sits on a red bicycle with spoked wheels, orange legs reaching pedals, grey wing toward the bars, sun, cloud, grass and motion dashes.",
+    "post": "https://simonwillison.net/2026/Feb/11/glm-5/",
+    "parts": [
+     3.5,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-3-codex-spark",
+  "model": "GPT-5.3-Codex-Spark",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-02-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-3-codex-spark-1.webp",
+    "w": 800,
+    "h": 400,
+    "label": "via Codex CLI",
+    "alt": "Orange long-necked bird with a thin yellow beak and spread wing shapes perches on a dark bicycle with spoked wheels and detached pedal cranks, against sky and green ground.",
+    "post": "https://simonwillison.net/2026/Feb/12/codex-spark/",
+    "parts": [
+     2.0,
+     3.0,
+     2.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-deep-think-feb-2026",
+  "model": "Gemini 3 Deep Think (Feb 2026)",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-02-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-3-deep-think-feb-2026-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Outlined pelican in pink cap and bandana pedalling a teal bicycle with chain and front basket holding a fish, sunset over sea, clouds, birds, sparkles.",
+    "post": "https://simonwillison.net/2026/Feb/12/gemini-3-deep-think/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-5-397b-a17b",
+  "model": "Qwen3.5-397B-A17B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-02-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-5-397b-a17b-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "via OpenRouter",
+    "alt": "Upright white pelican with orange bill and yellow pouch sits on a red-framed bicycle, wing extended to the black handlebar, orange feet near the crank, speed lines and shadow.",
+    "post": "https://simonwillison.net/2026/Feb/17/qwen35/",
+    "parts": [
+     4.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-5-plus-2026-02-15",
+  "model": "Qwen3.5-Plus (2026-02-15)",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-02-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-5-plus-2026-02-15-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican with yellow bill and orange pouch sits on a red-framed bicycle, orange legs dangling near the frame, pink wing mark, motion lines and brown ground line.",
+    "post": "https://simonwillison.net/2026/Feb/17/qwen35/",
+    "parts": [
+     4.0,
+     4.0,
+     3.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-sonnet-4-6",
+  "model": "Claude Sonnet 4.6",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-02-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-sonnet-4-6-1.webp",
+    "w": 800,
+    "h": 700,
+    "label": "",
+    "alt": "White bird in a top hat with orange open bill sits on an orange-framed bicycle with spoked wheels, orange legs reaching pedals, blue sky and green ground.",
+    "post": "https://simonwillison.net/2026/Feb/17/claude-sonnet-46/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-1-pro-preview",
+  "model": "Gemini 3.1 Pro Preview",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-02-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-3-1-pro-preview-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Google AI Studio",
+    "alt": "White pelican in a cap with large orange pouch riding a red bicycle with chain, fenders and a front basket holding a fish, wing on grip, road, sun, clouds.",
+    "post": "https://simonwillison.net/2026/Feb/19/gemini-31-pro/",
+    "parts": [
+     4.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-1-flash-lite-preview",
+  "model": "Gemini 3.1 Flash-Lite Preview",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-03-03",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gemini-3-1-flash-lite-preview-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "thinking minimal",
+    "alt": "Upright grey bird with a yellow triangular beak and small wing standing on top of two dark wheels joined by an inverted V of lines, white background.",
+    "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
+    "parts": [
+     2.0,
+     1.0,
+     2.0,
+     1.5
+    ]
+   },
+   {
+    "img": "gemini-3-1-flash-lite-preview-2.webp",
+    "w": 800,
+    "h": 800,
+    "label": "thinking low",
+    "alt": "Light blue upright bird with round head and yellow pouch-like beak shape on its chest, orange legs, standing over two wheels joined by a V of dark lines.",
+    "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
+    "parts": [
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gemini-3-1-flash-lite-preview-3.webp",
+    "w": 800,
+    "h": 800,
+    "label": "thinking medium",
+    "alt": "Grey oval bird with round head and drooping yellow beak atop two thick diagonal lines leading to two black wheel rings, one yellow bent leg, white background.",
+    "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
+    "parts": [
+     2.0,
+     1.5,
+     2.0,
+     1.0
+    ]
+   },
+   {
+    "img": "gemini-3-1-flash-lite-preview-4.webp",
+    "w": 800,
+    "h": 600,
+    "label": "thinking high",
+    "alt": "Grey oval bird with round head and large yellow triangular beak sits above a triangle frame joining two thick-outlined wheels, one orange leg, ground line.",
+    "post": "https://simonwillison.net/2026/Mar/3/gemini-31-flash-lite/",
+    "parts": [
+     2.0,
+     2.0,
+     2.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-4",
+  "model": "GPT-5.4",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-03-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-4-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "",
+    "alt": "Grey outlined pelican with orange bill and pale pouch leans forward over a navy bicycle, wing reaching handlebars, long orange legs to pedals, motion lines, pale blue background.",
+    "post": "https://simonwillison.net/2026/Mar/5/introducing-gpt54/",
+    "parts": [
+     4.0,
+     3.5,
+     4.5,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-4-pro",
+  "model": "GPT-5.4 Pro",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-03-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-5-4-pro-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "",
+    "alt": "White pelican with grey wing, long orange bill and pink pouch leans forward on a navy bicycle, wing gripping the handlebar, orange legs toward pedals, pale green hills.",
+    "post": "https://simonwillison.net/2026/Mar/5/introducing-gpt54/",
+    "parts": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mistral-small-4",
+  "model": "Mistral Small 4",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2026-03-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "mistral-small-4-1.webp",
+    "w": 800,
+    "h": 667,
+    "label": "",
+    "alt": "Tangle of dark lines with three circles resembling an inverted stick frame, a separate flat grey wavy shape with a dot eye and orange triangle beak beside it, blue sky, brown ground.",
+    "post": "https://simonwillison.net/2026/Mar/16/mistral-small-4/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-4-mini",
+  "model": "GPT-5.4 mini",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-03-17",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-4-mini-1.webp",
+    "w": 246,
+    "h": 186,
+    "label": "low effort",
+    "alt": "Round white bird with orange bill hunches over a dark line-drawn bicycle with spoked wheels, speed lines beside it and a green ground line.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     3.5,
+     3.5,
+     2.5
+    ]
+   },
+   {
+    "img": "gpt-5-4-mini-2.webp",
+    "w": 246,
+    "h": 186,
+    "label": "medium effort",
+    "alt": "White rounded bird with orange pointed beak leaning forward over a small bicycle with two spoked wheels, orange feet near pedals, shadow below.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     2.5,
+     2.5,
+     3.5,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-mini-3.webp",
+    "w": 246,
+    "h": 186,
+    "label": "high effort",
+    "alt": "Cream duck-like bird with a long orange bill sits on a dark bicycle, orange legs to the crank, blue gradient sky, clouds and green ground.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     3.5,
+     3.5,
+     3.5
+    ]
+   },
+   {
+    "img": "gpt-5-4-mini-4.webp",
+    "w": 246,
+    "h": 186,
+    "label": "xhigh effort",
+    "alt": "Plump white bird with thin orange bill sits low over a dark bicycle with spoked wheels, orange feet near the crank, pale blue gradient backdrop.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     3.5,
+     3.5,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-mini-5.webp",
+    "w": 246,
+    "h": 186,
+    "label": "no reasoning",
+    "alt": "Cream bird with orange belly and long yellow bill stands over a dark bicycle with two spoked wheels, feet on the ground, sun in sky.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     2.5,
+     2.5,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-4-nano",
+  "model": "GPT-5.4 nano",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-03-17",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-4-nano-1.webp",
+    "w": 246,
+    "h": 186,
+    "label": "low effort",
+    "alt": "Round white bird with short orange beak standing in front of two spoked wheels joined by thin lines, legs on the ground, sun, sky and green hills.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     2.5,
+     2.5,
+     1.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-nano-2.webp",
+    "w": 246,
+    "h": 186,
+    "label": "medium effort",
+    "alt": "Small round white bird with a large ringed eye and short orange beak perched on a dark bicycle with two solid black wheels over a pale blue ground patch.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     2.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-nano-3.webp",
+    "w": 246,
+    "h": 186,
+    "label": "high effort",
+    "alt": "Small white bird with red crest and orange pouch-like bill sits low between two dark spoked wheels, sun and green hill in the background.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     2.5,
+     2.5,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-nano-4.webp",
+    "w": 246,
+    "h": 186,
+    "label": "xhigh effort",
+    "alt": "Small white bird with orange bill and pouch positioned between two spoked wheels of a dark bicycle, orange feet hanging, sun in blue sky above grass.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     3.0,
+     2.5,
+     2.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-5-4-nano-5.webp",
+    "w": 246,
+    "h": 186,
+    "label": "no reasoning",
+    "alt": "White goose-like bird with orange bill stands on grass in front of a dark outlined bicycle, overlapping it, with clouds and a pale sun.",
+    "post": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+    "parts": [
+     2.0,
+     2.5,
+     1.0,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-5-1",
+  "model": "GLM-5.1",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2026-03-27",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-5-1-1.webp",
+    "w": 800,
+    "h": 571,
+    "label": "via OpenRouter",
+    "alt": "Small white pelican with orange pouch and thin neck perched on a red bicycle with spoked wheels and chain, grassy hills, sun, clouds, small flowers.",
+    "post": "https://simonwillison.net/2026/Apr/7/glm-51/",
+    "parts": [
+     3.5,
+     4.0,
+     3.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-4-26b-a4b",
+  "model": "Gemma 4 26B-A4B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-04-02",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-4-26b-a4b-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "GGUF in LM Studio, run locally",
+    "alt": "White bird with curved neck and long orange triangular bill resting on a red bicycle frame with two dark wheels, single pale leg line, detached handlebar, green ground.",
+    "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
+    "parts": [
+     3.0,
+     3.0,
+     2.5,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-4-31b",
+  "model": "Gemma 4 31B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-04-02",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-4-31b-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via Gemini API",
+    "alt": "Pale grey pelican with a curved neck and a big orange pouch sits on the saddle of a red-framed bicycle, an orange leg reaching the pedal, with motion lines and a ground line.",
+    "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
+    "parts": [
+     3.5,
+     3.0,
+     3.5,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-4-e2b",
+  "model": "Gemma 4 E2B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-04-02",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-4-e2b-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "GGUF in LM Studio, run locally",
+    "alt": "Orange rounded blob with a yellow triangle and black triangle sits between two solid blue circles overlapping a brown horizontal rectangle on a white background.",
+    "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
+    "parts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemma-4-e4b",
+  "model": "Gemma 4 E4B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-04-02",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemma-4-e4b-1.webp",
+    "w": 800,
+    "h": 450,
+    "label": "GGUF in LM Studio, run locally",
+    "alt": "Two solid dark wheels joined by a long grey curved wedge with a green ellipse; above floats a white bowl shape with a pale blue ellipse and small red triangles.",
+    "post": "https://simonwillison.net/2026/Apr/2/gemma-4/",
+    "parts": [
+     1.0,
+     1.0,
+     0.5,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse-spark",
+  "model": "Muse Spark",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2026-04-08",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "muse-spark-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Instant mode",
+    "alt": "White oval bird with round head and orange bill sits on a red-framed bicycle, orange legs reaching toward a dark crank hub, grey ground line.",
+    "post": "https://simonwillison.net/2026/Apr/8/muse-spark/",
+    "parts": [
+     2.5,
+     3.0,
+     4.0,
+     2.5
+    ]
+   },
+   {
+    "img": "muse-spark-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Thinking mode",
+    "alt": "Outlined white pelican with an orange bill and pouch and a blue helmet sits on a red-framed bicycle, wings reaching to the handlebar and orange feet on the pedals.",
+    "post": "https://simonwillison.net/2026/Apr/8/muse-spark/",
+    "parts": [
+     3.5,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4-7",
+  "model": "Claude Opus 4.7",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-04-16",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "claude-opus-4-7-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "max thinking",
+    "alt": "White pelican with orange bill and pouch and grey wing sitting on a red-framed bicycle, orange legs reaching both pedals, spoked wheels, sun, cloud, green ground.",
+    "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
+    "parts": [
+     4.0,
+     3.5,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-7-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican with orange bill and pouch sitting on a red bicycle facing right while handlebars are on the left, grey wing reaching back to bars, orange legs to pedals, grass, sun.",
+    "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
+    "parts": [
+     3.5,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-6-35b-a3b",
+  "model": "Qwen3.6-35B-A3B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-04-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-6-35b-a3b-1.webp",
+    "w": 800,
+    "h": 667,
+    "label": "Q4_K_S GGUF, run locally",
+    "alt": "Cream pelican with orange bill and hanging pouch loop rides a red bicycle, wing on handlebar, feet on pedals, clouds, road with yellow dashes, caption text below.",
+    "post": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
+    "parts": [
+     3.5,
+     4.0,
+     5.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2-6",
+  "model": "Kimi K2.6",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2026-04-20",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k2-6-1.webp",
+    "w": 800,
+    "h": 500,
+    "label": "via OpenRouter, HTML page",
+    "alt": "White bird with curved neck and orange bill on a red bicycle with spoked wheels and chain, yellow legs reaching toward pedals, banded sky, grey ground, shadow.",
+    "post": "https://simonwillison.net/2026/Apr/20/llm-openrouter/",
+    "parts": [
+     3.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-6-27b",
+  "model": "Qwen3.6-27B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-04-22",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-6-27b-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "Q4_K_M GGUF, run locally",
+    "alt": "White pelican with long neck and orange pouched bill on a red diamond-frame bicycle with spoked wheels, chain and cranks, wing reaching toward handlebars, orange legs on pedals, sun, clouds, grass.",
+    "post": "https://simonwillison.net/2026/Apr/22/qwen36-27b/",
+    "parts": [
+     4.0,
+     5.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-5",
+  "model": "GPT-5.5",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-04-23",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "xhigh effort",
+    "alt": "Shaded white pelican with large orange pouch sitting on a blue bicycle with spoked wheels, orange feet on pedals, wing toward handlebars, grassy hill, clouds, motion lines.",
+    "post": "https://simonwillison.net/2026/Apr/23/gpt-5-5/",
+    "parts": [
+     5.0,
+     4.0,
+     4.0,
+     5.0
+    ]
+   },
+   {
+    "img": "gpt-5-5-2.webp",
+    "w": 800,
+    "h": 500,
+    "label": "default effort",
+    "alt": "White pelican with orange bill leaning forward on a blue bicycle with spoked wheels, orange legs reaching pedals, handlebar near the neck, sun, speed lines, green hill.",
+    "post": "https://simonwillison.net/2026/Apr/23/gpt-5-5/",
+    "parts": [
+     3.5,
+     3.5,
+     4.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v4-flash",
+  "model": "DeepSeek V4 Flash",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2026-04-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v4-flash-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White pelican with orange bill and yellow pouch sits on a red-framed bicycle, wing reaching the handlebar, orange leg to pedal, dotted chain, speed lines, teal ground.",
+    "post": "https://simonwillison.net/2026/Apr/24/deepseek-v4/",
+    "parts": [
+     4.0,
+     4.5,
+     5.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v4-pro",
+  "model": "DeepSeek V4 Pro",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2026-04-24",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "deepseek-v4-pro-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "via OpenRouter",
+    "alt": "Outlined white pelican with open orange bill and yellow pouch on a red and yellow bicycle with drop handlebar, chainring, pedals, densely spoked wheels, sun and shadow.",
+    "post": "https://simonwillison.net/2026/Apr/24/deepseek-v4/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "granite-4-1-3b",
+  "model": "Granite 4.1 3B",
+  "vendor": "Other",
+  "lab": "IBM",
+  "date": "2026-04-29",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "granite-4-1-3b-1.webp",
+    "w": 582,
+    "h": 437,
+    "label": "UD-Q3_K_XL GGUF",
+    "alt": "Blue ellipses and triangles with two dot eyes and a brown half-disc beak in the top left, a separate green rectangle with two small dots, on a yellow background.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "img": "granite-4-1-3b-2.webp",
+    "w": 582,
+    "h": 437,
+    "label": "Q3_K_M GGUF",
+    "alt": "Green wavy hill shapes across a white background, a small black shape with two black circles, and two black curved strokes below.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     0.0,
+     0.5,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "img": "granite-4-1-3b-3.webp",
+    "w": 582,
+    "h": 437,
+    "label": "Q3_K_S GGUF",
+    "alt": "Dark red circles of several sizes with a large yellow wedge shape and small black strokes on a beige background.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     1.0,
+     1.0,
+     0.5,
+     1.0
+    ]
+   },
+   {
+    "img": "granite-4-1-3b-4.webp",
+    "w": 582,
+    "h": 437,
+    "label": "UD-IQ3_XXS GGUF",
+    "alt": "A peach square with yellow outline, three yellow circles, several black circles and a black ellipse with a short stick, arranged loosely on white.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "img": "granite-4-1-3b-5.webp",
+    "w": 582,
+    "h": 437,
+    "label": "UD-Q2_K_XL GGUF",
+    "alt": "Two white circles joined by lines at top, a large white curved shape below, and an orange oval with an eye on beige background.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "img": "granite-4-1-3b-6.webp",
+    "w": 582,
+    "h": 437,
+    "label": "UD-IQ2_M GGUF",
+    "alt": "Pink background with the text Pelican Rides, a pale circle beside a purple triangle, and below them two blue outlined circles joined by a few blue lines.",
+    "post": "https://simonwillison.net/2026/May/4/granite-41-3b-svg-pelican-gallery/",
+    "parts": [
+     1.0,
+     2.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-5-flash",
+  "model": "Gemini 3.5 Flash",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-05-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-3-5-flash-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican in sunglasses with large orange pouch rides a teal bicycle with spoked wheels and headlight beam, against a striped sunset sun and dark mountains.",
+    "post": "https://simonwillison.net/2026/May/19/gemini-35-flash/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-4-8",
+  "model": "Claude Opus 4.8",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-05-28",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "claude-opus-4-8-1.webp",
+    "w": 800,
+    "h": 640,
+    "label": "low thinking",
+    "alt": "White long-necked bird with orange bill and small pouch standing on a dark bicycle with cross-spoked wheels, two straight orange legs reaching one pedal, sky and grass.",
+    "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-8-2.webp",
+    "w": 800,
+    "h": 800,
+    "label": "medium thinking",
+    "alt": "White long-necked bird with orange bill and small pouch sits upright on a dark line bicycle with spokeless wheels, wing to handlebar, orange legs to a pedal, blue sky and green ground.",
+    "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-8-3.webp",
+    "w": 800,
+    "h": 600,
+    "label": "high thinking",
+    "alt": "White bird with curved neck, round head and orange bill with small pouch sitting above a dark bicycle frame, one orange leg to the crank, cross-spoked wheels, pale sun, ground line.",
+    "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+    "parts": [
+     3.5,
+     3.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-8-4.webp",
+    "w": 800,
+    "h": 640,
+    "label": "xhigh thinking",
+    "alt": "White pelican with orange bill and large pouch sitting on a dark bicycle frame with two spokeless wheels, orange legs reaching a pedal, sun, blue sky, green ground.",
+    "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+    "parts": [
+     4.0,
+     3.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-4-8-5.webp",
+    "w": 800,
+    "h": 800,
+    "label": "max thinking",
+    "alt": "White pelican with orange bill and pouch sits on a red-framed bicycle with spoked wheels, orange legs reaching pedals, wing toward handlebars, sun, cloud, grass.",
+    "post": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-fable-5",
+  "model": "Claude Fable 5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-06-09",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "claude-fable-5-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "low effort",
+    "alt": "White pelican with orange pouched bill sits on a red diamond-frame bicycle, wing reaching the handlebar and orange leg to a pedal, spoked wheels, sun, sky and grass.",
+    "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+    "parts": [
+     3.5,
+     4.0,
+     4.5,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-fable-5-2.webp",
+    "w": 960,
+    "h": 720,
+    "label": "medium effort",
+    "alt": "White pelican with orange bill and pouch perched on the seat of a red bicycle with spoked wheels, one orange leg reaching a pedal, grass, cloud, sun, speed lines.",
+    "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+    "parts": [
+     3.5,
+     3.5,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-fable-5-3.webp",
+    "w": 960,
+    "h": 720,
+    "label": "high effort",
+    "alt": "White pelican with orange bill and small pouch sits on a red-framed bicycle with spoked wheels, wing on handlebar, orange legs on pedals, yellow sun, blue sky, green grass.",
+    "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-fable-5-4.webp",
+    "w": 960,
+    "h": 768,
+    "label": "xhigh effort",
+    "alt": "Outlined white pelican with orange bill and pouch sits on a red diamond-frame bicycle, wing gripping the handlebar, orange legs on both pedals, sun, clouds, grass and speed lines.",
+    "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.5
+    ]
+   },
+   {
+    "img": "claude-fable-5-5.webp",
+    "w": 960,
+    "h": 768,
+    "label": "max effort",
+    "alt": "White pelican with curved neck and orange pouched bill seated on a red diamond-frame bicycle with spokes and chain, wing on handlebar, orange legs on pedals, cloud and sun.",
+    "post": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+    "parts": [
+     4.0,
+     4.5,
+     5.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "diffusiongemma-26b-a4b",
+  "model": "DiffusionGemma 26B-A4B",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-06-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "diffusiongemma-26b-a4b-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "via NVIDIA NIM",
+    "alt": "White oval bird with round head and large orange wedge bill above two dark wheels joined by partial red frame lines, orange stick legs, green ground line.",
+    "post": "https://simonwillison.net/2026/Jun/10/diffusiongemma/",
+    "parts": [
+     3.0,
+     2.0,
+     2.5,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-5-2",
+  "model": "GLM-5.2",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2026-06-13",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-5-2-1.webp",
+    "w": 960,
+    "h": 800,
+    "label": "via OpenRouter",
+    "alt": "Cream shaded pelican with large orange pouch and red scarf leaning forward on a teal bicycle with black spoked wheels, wing on handlebars, orange legs on pedals, tan road with dashed line.",
+    "post": "https://simonwillison.net/2026/Jun/17/glm-52/",
+    "parts": [
+     4.5,
+     4.0,
+     5.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ornith-1-0-35b",
+  "model": "Ornith-1.0 35B",
+  "vendor": "Other",
+  "lab": "DeepReinforce",
+  "date": "2026-06-25",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "ornith-1-0-35b-1.webp",
+    "w": 800,
+    "h": 800,
+    "label": "Q4_K_M GGUF, LM Studio",
+    "alt": "Thick-outlined cartoon white pelican with large orange pouched bill sitting on a red bicycle with spoked red wheels and a black handlebar, yellow leg to pedal, sun, clouds, green hills.",
+    "post": "https://simonwillison.net/2026/Jun/29/ornith/",
+    "parts": [
+     4.0,
+     2.0,
+     3.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-sonnet-5",
+  "model": "Claude Sonnet 5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-06-30",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-sonnet-5-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "Light grey long-necked bird with orange two-part bill standing upright over a dark grey bicycle with spoked wheels, wing reaching a flat handlebar, orange feet dangling above pedals, brown ground line.",
+    "post": "https://simonwillison.net/2026/Jun/30/claude-sonnet-5/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hy3",
+  "model": "Hy3",
+  "vendor": "Other",
+  "lab": "Tencent",
+  "date": "2026-07-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "hy3-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "via OpenRouter",
+    "alt": "White pelican with curved neck and yellow-orange pouched bill sits on a red diamond-frame bicycle with saddle, handlebar and spoked wheels, orange legs to pedals, speed lines.",
+    "post": "https://simonwillison.net/2026/Jul/6/hy3/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-6-luna",
+  "model": "GPT-5.6 Luna",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-07-09",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-6-luna-1.webp",
+    "w": 529,
+    "h": 396,
+    "label": "high effort",
+    "alt": "Outlined white pelican with orange bill and pouch sits upright on a teal bicycle, grey wing reaching the handlebar, orange legs on pedals, sun and green hills.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-5-6-luna-2.webp",
+    "w": 529,
+    "h": 396,
+    "label": "xhigh effort",
+    "alt": "Grey and white pelican with large orange pouched bill seated on a teal bicycle, wing gripping the handlebar, legs on pedals, sky, sun, clouds, hills.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-5-6-luna-3.webp",
+    "w": 529,
+    "h": 396,
+    "label": "max effort",
+    "alt": "Round white bird with orange bill and grey wing perches upright on an orange bicycle, thin legs reaching the pedals, clouds and sun behind.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     3.5,
+     4.0,
+     3.5,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-6-sol",
+  "model": "GPT-5.6 Sol",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-07-09",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-6-sol-1.webp",
+    "w": 529,
+    "h": 352,
+    "label": "high effort",
+    "alt": "Cartoon white pelican with big orange pouch rides a teal bicycle, wing gripping handlebar, feet on pedals, green hills, blue sky, sun and clouds.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-5-6-sol-2.webp",
+    "w": 529,
+    "h": 396,
+    "label": "xhigh effort",
+    "alt": "White pelican with orange bill sits on a red bicycle with spoked wheels, feet at the crank, blue sky, sun, clouds and green hills behind.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.5
+    ]
+   },
+   {
+    "img": "gpt-5-6-sol-3.webp",
+    "w": 529,
+    "h": 369,
+    "label": "max effort",
+    "alt": "White pelican with orange pouched bill leans over a teal bicycle, wing on handlebar, orange feet on pedals, chain visible, road, sun and clouds.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.5,
+     5.0,
+     5.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-5-6-terra",
+  "model": "GPT-5.6 Terra",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-07-09",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-5-6-terra-1.webp",
+    "w": 530,
+    "h": 396,
+    "label": "high effort",
+    "alt": "Grey cartoon pelican with large orange bill rides a red bicycle, wing gripping the handlebar and feet on the yellow crank, with green hills, blue sky, clouds and speed lines.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     3.5,
+     4.5,
+     5.0
+    ]
+   },
+   {
+    "img": "gpt-5-6-terra-2.webp",
+    "w": 530,
+    "h": 396,
+    "label": "xhigh effort",
+    "alt": "White pelican with a large orange pouch rides a teal bicycle, grey wing gripping the handlebar, orange feet on pedals, sun, clouds and green hill.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.0,
+     3.5,
+     4.5,
+     4.5
+    ]
+   },
+   {
+    "img": "gpt-5-6-terra-3.webp",
+    "w": 530,
+    "h": 341,
+    "label": "max effort",
+    "alt": "White pelican with large orange pouched bill on a teal bicycle, wing on handlebar, orange legs to pedals, road, green hills, sun and clouds.",
+    "post": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+    "parts": [
+     4.5,
+     3.5,
+     5.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse-spark-1-1",
+  "model": "Muse Spark 1.1",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2026-07-09",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "muse-spark-1-1-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican with pink cap, yellow bill and orange pouch rides a teal bicycle, wing reaching the handlebar, orange feet on pedals, blue sky with clouds and grass.",
+    "post": "https://simonwillison.net/2026/Jul/9/muse-spark-1-1/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inkling",
+  "model": "Inkling",
+  "vendor": "Other",
+  "lab": "Thinking Machines Lab",
+  "date": "2026-07-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "inkling-1.webp",
+    "w": 800,
+    "h": 560,
+    "label": "via Tinker API",
+    "alt": "White pelican with angular neck and orange open bill over a dark bicycle with spoked wheels, orange legs to pedals, saddle and bars behind body, green hills, sun, clouds.",
+    "post": "https://simonwillison.net/2026/Jul/16/inkling/",
+    "parts": [
+     3.0,
+     3.0,
+     3.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k3",
+  "model": "Kimi K3",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2026-07-16",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k3-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "max reasoning",
+    "alt": "White pelican with red scarf and orange pouched bill pedalling a red bicycle on a grey road, wing on handlebar, sun, clouds, distant birds, speed lines.",
+    "post": "https://simonwillison.net/2026/Jul/16/kimi-k3/",
+    "parts": [
+     4.5,
+     4.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-8-max-preview",
+  "model": "Qwen3.8-Max-Preview",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-07-19",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-8-max-preview-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "",
+    "alt": "White pelican with orange bill and pouch leaning forward on a red bicycle, wing on handlebar, orange legs on pedals, sun, clouds, speed lines.",
+    "post": "https://simonwillison.net/2026/Jul/20/afraid-of-chinese-models/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-5",
+  "model": "Claude Opus 5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-07-24",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "claude-opus-5-1.webp",
+    "w": 260,
+    "h": 196,
+    "label": "low effort",
+    "alt": "White duck-like bird with orange bill sits on a red bicycle with spoked wheels, one orange leg extending to the pedal, green ground strip.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     2.0,
+     3.5,
+     3.0,
+     2.5
+    ]
+   },
+   {
+    "img": "claude-opus-5-2.webp",
+    "w": 260,
+    "h": 210,
+    "label": "medium effort",
+    "alt": "White bird with orange pouched bill on a red bicycle with spoked wheels, wing reaching the handlebar, orange leg to pedal, sun, cloud, grass.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-5-3.webp",
+    "w": 260,
+    "h": 197,
+    "label": "high effort",
+    "alt": "White pelican with a big orange pouch sits on a red-orange bicycle, legs down to the pedals, with blue sky, clouds, sun, grass strip and speed lines.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "claude-opus-5-4.webp",
+    "w": 260,
+    "h": 196,
+    "label": "xhigh effort",
+    "alt": "White pelican with orange bill leans forward on a red bicycle, wing toward handlebars, orange legs to pedals, pale sky with clouds and green ground.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     3.5
+    ]
+   },
+   {
+    "img": "claude-opus-5-5.webp",
+    "w": 260,
+    "h": 195,
+    "label": "max effort",
+    "alt": "Plump white pelican with orange pouch hunched over a red bicycle, wing on the handlebar, orange leg to pedal, speed lines, sun and clouds.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v4-flash-0731",
+  "model": "DeepSeek V4 Flash 0731",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2026-07-31",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "deepseek-v4-flash-0731-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "high reasoning",
+    "alt": "White pelican with orange pouch holding a blue fish leans forward on a blue and pink bicycle with chainring, spokes, wing on handlebar, legs on pedals, pink circular backdrop.",
+    "post": "https://simonwillison.net/2026/Jul/31/deepseek-v4-flash-0731/",
+    "parts": [
+     4.5,
+     5.0,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "img": "deepseek-v4-flash-0731-2.webp",
+    "w": 800,
+    "h": 600,
+    "label": "default reasoning",
+    "alt": "Large white pelican with orange pouch bill over a blue-framed bicycle with orange half-arc wheels and dotted chain, orange legs to pedals, sun, clouds, speed lines, dark road.",
+    "post": "https://simonwillison.net/2026/Jul/31/deepseek-v4-flash-0731/",
+    "parts": [
+     4.0,
+     3.0,
+     3.5,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse-spark-1-2",
+  "model": "Muse Spark 1.2",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2026-08-05",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "muse-spark-1-2-1.webp",
+    "w": 800,
+    "h": 533,
+    "label": "",
+    "alt": "Cartoon white pelican with large orange pouched bill and yellow cap sitting on a red bicycle with spoked wheels, orange legs reaching pedals, sky, clouds and grass strip.",
+    "post": "https://simonwillison.net/2026/Aug/5/muse-code-and-muse-spark-12/",
+    "parts": [
+     4.0,
+     3.5,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse-glimmer",
+  "model": "Muse Glimmer",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2026-08-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "muse-glimmer-1.webp",
+    "w": 800,
+    "h": 600,
+    "label": "run locally in LM Studio",
+    "alt": "Outlined white bird with round head, orange bill and yellow pouch lies horizontally between two plain wheel circles, legs with orange feet hanging to the ground, pale blue sky.",
+    "post": "https://simonwillison.net/2026/Aug/10/introducing-muse-glimmer/",
+    "parts": [
+     2.5,
+     1.5,
+     1.5,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v4-pro-0813",
+  "model": "DeepSeek V4 Pro 0813",
+  "vendor": "DeepSeek",
+  "lab": "",
+  "date": "2026-08-12",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "deepseek-v4-pro-0813-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "low reasoning",
+    "alt": "Gradient-shaded white pelican in a straw hat with big orange pouch, wing on handlebar and legs to chainring, on a teal frame with chain but no wheels, inside a dashed circle.",
+    "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
+    "parts": [
+     4.5,
+     2.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "deepseek-v4-pro-0813-2.webp",
+    "w": 914,
+    "h": 686,
+    "label": "medium reasoning",
+    "alt": "Outline pelican with large orange pouch, yellow cap and red scarf leaning over a teal bike with dotted chain, orange legs on pedals, half-drawn yellow wheels, sun, clouds, fish basket.",
+    "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "deepseek-v4-pro-0813-3.webp",
+    "w": 914,
+    "h": 686,
+    "label": "high reasoning",
+    "alt": "White pelican with huge yellow bill and pouch riding a red bicycle with chain and crank, wing on handlebars, basket holding a fish, purple flag, music notes, speed lines.",
+    "post": "https://simonwillison.net/2026/Aug/12/deepseek-v4-pro-0813/",
+    "parts": [
+     5.0,
+     4.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-7-flash",
+  "model": "Gemini 3.7 Flash",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-08-13",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-3-7-flash-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "high thinking",
+    "alt": "White pelican in captain's hat and red polka-dot scarf with big orange pouch rides a teal cruiser bicycle with basket holding a blue fish, sun glow, speed lines.",
+    "post": "https://simonwillison.net/2026/Aug/13/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-5-3",
+  "model": "GLM-5.3",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2026-08-14",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "glm-5-3-1.webp",
+    "w": 427,
+    "h": 320,
+    "label": "low effort",
+    "alt": "White round bird with curved neck and short orange bill on a black bicycle with spoked wheels, orange leg to pedal, sun, cloud, sandy ground.",
+    "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "parts": [
+     3.0,
+     3.5,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "glm-5-3-2.webp",
+    "w": 427,
+    "h": 320,
+    "label": "high effort",
+    "alt": "White pelican with a round orange pouch sits on the saddle of a red bicycle, wing on the handlebar, orange legs on pedals, with sun, clouds, grass and speed lines.",
+    "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "parts": [
+     4.5,
+     4.0,
+     5.0,
+     4.5
+    ]
+   },
+   {
+    "img": "glm-5-3-3.webp",
+    "w": 427,
+    "h": 320,
+    "label": "max effort",
+    "alt": "White pelican with orange pouch rides a red bicycle, wing touching handlebar, orange legs on pedals, chain shown, grass, clouds, sun and speed lines.",
+    "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "parts": [
+     4.5,
+     4.5,
+     5.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-8-27b",
+  "model": "Qwen3.8-27B",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-08-14",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-8-27b-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "xhigh, Q4 GGUF, LM Studio",
+    "alt": "White pelican with large orange pouch seated on saddle of red bicycle, wing reaching handlebar, orange legs on pedals, grassy hill, sun, clouds, speed lines.",
+    "post": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.5
+    ]
+   },
+   {
+    "img": "qwen3-8-27b-2.webp",
+    "w": 914,
+    "h": 686,
+    "label": "no reasoning",
+    "alt": "Cream long-necked pelican with open orange bill sits on a black bicycle with spoked wheels, orange legs reaching the pedals, under a yellow sun on blue sky and green grass with speed lines.",
+    "post": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
+    "parts": [
+     3.5,
+     3.5,
+     4.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qwen3-8-flash-next",
+  "model": "Qwen3.8-Flash-Next",
+  "vendor": "Alibaba",
+  "lab": "",
+  "date": "2026-08-26",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "qwen3-8-flash-next-1.webp",
+    "w": 786,
+    "h": 590,
+    "label": "xhigh, Q2 GGUF, DGX Spark",
+    "alt": "White pelican with orange pouch and red scarf rides a red bicycle carrying a wicker basket with a fish, feet on pedals, along a path with trees, sun, clouds and flowers.",
+    "post": "https://simonwillison.net/2026/Aug/26/qwen38-flash-next/",
+    "parts": [
+     4.5,
+     4.0,
+     4.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hy4-preview",
+  "model": "Hy4 Preview",
+  "vendor": "Other",
+  "lab": "Tencent",
+  "date": "2026-08-29",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "hy4-preview-1.webp",
+    "w": 786,
+    "h": 491,
+    "label": "high, via OpenRouter",
+    "alt": "Shaded white pelican with large orange gradient pouch leans forward on a red bicycle with chain and spokes, foot on pedal, road with dashes, clouds, glowing sun, speed lines.",
+    "post": "https://simonwillison.net/2026/Aug/29/hy4/",
+    "parts": [
+     4.5,
+     4.0,
+     4.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-fable-5-1",
+  "model": "Claude Fable 5.1",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-09-01",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "claude-fable-5-1-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "low effort",
+    "alt": "Outlined white pelican with orange bill and pouch seated on a dark line-drawn bicycle, wing reaching the handlebar, orange legs on pedals, speed lines, pale blue background.",
+    "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.5
+    ]
+   },
+   {
+    "img": "claude-fable-5-1-2.webp",
+    "w": 914,
+    "h": 686,
+    "label": "medium effort",
+    "alt": "White pelican with orange bill and pouch seated on a red diamond-frame bicycle, wing reaching the handlebar, orange legs on pedals, spoked wheels, green ground, pale sky.",
+    "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-fable-5-1-3.webp",
+    "w": 914,
+    "h": 686,
+    "label": "high effort",
+    "alt": "White pelican with orange pouch bill seated on black diamond-frame bicycle, wing reaching handlebar, orange legs on both pedals, spoked wheels, road with dashes, grass, sun, speed lines.",
+    "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   },
+   {
+    "img": "claude-fable-5-1-4.webp",
+    "w": 914,
+    "h": 686,
+    "label": "xhigh effort",
+    "alt": "White pelican with large orange pouch bill sits on the saddle of a red diamond-frame bicycle, wing on handlebar, orange legs on pedals, chain and spokes drawn, sky, clouds, sun and grass.",
+    "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     4.5
+    ]
+   },
+   {
+    "img": "claude-fable-5-1-5.webp",
+    "w": 914,
+    "h": 686,
+    "label": "max effort",
+    "alt": "White pelican in a blue helmet with big orange pouch rides a red bicycle with a fish in a front basket along a beach, sea, sailboat, sun and clouds behind.",
+    "post": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-3-8-flash",
+  "model": "Gemini 3.8 Flash",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-09-02",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-3-8-flash-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "high thinking",
+    "alt": "White pelican wearing a red polka-dot scarf with orange-pink pouch rides a teal bicycle with fenders, chain and wicker basket holding a fish on a boardwalk at sunset, gradient shading.",
+    "post": "https://simonwillison.net/2026/Sep/2/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-astra",
+  "model": "GPT-6 Astra",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-09-04",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gpt-6-astra-1.webp",
+    "w": 259,
+    "h": 200,
+    "label": "low effort",
+    "alt": "White pelican with orange bill rides a teal bicycle, wing extended to the handlebars, orange legs on pedals, sun, cloud and speed lines behind.",
+    "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-astra-2.webp",
+    "w": 259,
+    "h": 200,
+    "label": "medium effort",
+    "alt": "White pelican with long yellow bill on a red bicycle with spoked wheels, wing reaching the handlebar, sun, clouds, green hills and sandy ground.",
+    "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-astra-3.webp",
+    "w": 260,
+    "h": 197,
+    "label": "high effort",
+    "alt": "White pelican with orange bill and pouch seated on a teal bicycle, orange legs reaching the pedals, pale circular backdrop with sun, cloud and motion lines.",
+    "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-astra-4.webp",
+    "w": 257,
+    "h": 197,
+    "label": "xhigh effort",
+    "alt": "White pelican wearing a red scarf with long orange bill rides a teal bicycle, wing on the handlebar and legs on pedals, in front of a pale circle with a sun.",
+    "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "img": "gpt-6-astra-5.webp",
+    "w": 257,
+    "h": 202,
+    "label": "max effort",
+    "alt": "White pelican with red scarf and orange pouched bill rides a teal bicycle, wing on the handlebar and feet on pedals, with sea horizon, sun, clouds and sandy ground.",
+    "post": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-opus-5-5",
+  "model": "Claude Opus 5.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-09-22",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "claude-opus-5-5-1.webp",
+    "w": 260,
+    "h": 197,
+    "label": "low effort",
+    "alt": "White pelican with orange bill sits on the saddle of a red bicycle, wing extended to the handlebar, orange legs to pedals, blue sky, grass and speed lines.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.5,
+     4.0,
+     4.5,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-5-5-2.webp",
+    "w": 260,
+    "h": 197,
+    "label": "medium effort",
+    "alt": "White pelican with long orange bill sits on a red bicycle, orange legs to pedals, blue sky with yellow sun, speed lines and green ground.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-5-5-3.webp",
+    "w": 260,
+    "h": 210,
+    "label": "high effort",
+    "alt": "White pelican with orange bill sits on a red bicycle with black wheels, orange legs down to pedals, blue sky, sun, clouds, green ground.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "claude-opus-5-5-4.webp",
+    "w": 260,
+    "h": 209,
+    "label": "xhigh effort",
+    "alt": "White pelican with large orange pouch bill sits on a red bicycle, orange legs reaching the pedals, blue sky with clouds, sun and grass strip.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-luna",
+  "model": "GPT-6 Luna",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-09-22",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gpt-6-luna-1.webp",
+    "w": 220,
+    "h": 162,
+    "label": "low effort",
+    "alt": "Small white bird with orange bill sitting upright on a blue triangle-frame bicycle, long orange legs reaching the pedals, sun and pale ground.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-6-luna-2.webp",
+    "w": 220,
+    "h": 162,
+    "label": "medium effort",
+    "alt": "White bird with long orange bill sits on a teal bicycle, orange legs reaching toward pedals, sun and small birds in a pale sky.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.0,
+     3.5,
+     4.0,
+     3.5
+    ]
+   },
+   {
+    "img": "gpt-6-luna-3.webp",
+    "w": 220,
+    "h": 135,
+    "label": "high effort",
+    "alt": "White bird with orange bill and pouch seated on a dark teal bicycle with diamond frame, orange legs down to pedals, sun in pale sky.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.0,
+     4.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-6-luna-4.webp",
+    "w": 220,
+    "h": 164,
+    "label": "xhigh effort",
+    "alt": "White pelican with orange bill pointing up-right sits on a teal and orange bicycle, legs at pedals, sun and sparkles on cream background.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-luna-5.webp",
+    "w": 220,
+    "h": 154,
+    "label": "max effort",
+    "alt": "White pelican with orange bill and pouch on a dark navy bicycle with thin wheels, orange legs reaching the pedals, beige sky with a yellow sun and soft hills.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-luna-6.webp",
+    "w": 220,
+    "h": 163,
+    "label": "no reasoning",
+    "alt": "Small white bird with orange bill and teal scarf rides a teal bicycle, orange legs to pedals, pale sky, sun and rolling green hills.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     3.5,
+     3.5,
+     4.0,
+     3.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-sol",
+  "model": "GPT-6 Sol",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-09-22",
+  "dateKind": "release",
+  "rep": 2,
+  "variants": [
+   {
+    "img": "gpt-6-sol-1.webp",
+    "w": 220,
+    "h": 146,
+    "label": "low effort",
+    "alt": "Cream pelican with long orange bill sitting upright on a dark navy bicycle, wing to handlebar, orange legs to pedals, green ground and blue sky.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-6-sol-2.webp",
+    "w": 220,
+    "h": 161,
+    "label": "medium effort",
+    "alt": "White pelican with large orange pouched bill on a blue bicycle, orange legs to pedals, sun with cloud, sandy ground strip.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     3.5,
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gpt-6-sol-3.webp",
+    "w": 220,
+    "h": 151,
+    "label": "high effort",
+    "alt": "White pelican with orange pouch and grey wing perched on a teal bicycle, orange legs at the pedals, sun and clouds on pale blue sky.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-sol-4.webp",
+    "w": 220,
+    "h": 155,
+    "label": "xhigh effort",
+    "alt": "White pelican with orange pouch seated on a red bicycle, legs reaching the pedals, wing toward handlebars, sun, clouds and sandy ground behind.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-sol-5.webp",
+    "w": 220,
+    "h": 158,
+    "label": "max effort",
+    "alt": "White pelican with orange pouch sitting on a teal bicycle, legs reaching the pedals, pale sun and clouds on a light background.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-sol-6.webp",
+    "w": 220,
+    "h": 145,
+    "label": "no reasoning",
+    "alt": "Cream pelican with orange pouch bill sits on a dark navy outline bicycle, orange legs to pedals, pale blue sky, yellow sun and green hill.",
+    "post": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+    "parts": [
+     4.0,
+     3.0,
+     4.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-sonnet-5-5",
+  "model": "Claude Sonnet 5.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-09-28",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-sonnet-5-5-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "xhigh effort",
+    "alt": "White pelican with blue helmet and orange bill leans forward on a red bicycle with spoked wheels, grey wing reaching the handlebar, orange legs to pedals, sun, clouds, grass.",
+    "post": "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-1-sol",
+  "model": "GPT-6.1 Sol",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-09-29",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-6-1-sol-1.webp",
+    "w": 394,
+    "h": 296,
+    "label": "high effort",
+    "alt": "White pelican with teal scarf and orange bill seated upright on a teal bicycle with spoked wheels and chainring, orange legs at pedals, sun and clouds.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     4.0,
+     4.5,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-1-sol-2.webp",
+    "w": 394,
+    "h": 320,
+    "label": "xhigh effort",
+    "alt": "White pelican with long yellow-orange pouch bill rides a teal bicycle, wing on handlebar, orange legs on pedals, pale circle backdrop, sun, cloud, speed lines.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     5.0,
+     4.5,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "img": "gpt-6-1-sol-3.webp",
+    "w": 394,
+    "h": 308,
+    "label": "max effort",
+    "alt": "White pelican with long yellow bill sits on a red bicycle, wing stretched to the handlebar, orange legs on pedals, sun, cloud and pale circle backdrop.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mistral-large-4-preview",
+  "model": "Mistral Large 4 Preview",
+  "vendor": "Mistral",
+  "lab": "",
+  "date": "2026-10-06",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "mistral-large-4-preview-1.webp",
+    "w": 914,
+    "h": 762,
+    "label": "reasoning high",
+    "alt": "White pelican with pink pouch and yellow crest riding a red bicycle, wing extended to handlebars, orange legs at pedals, sun, cloud, green road with dashes.",
+    "post": "https://simonwillison.net/2026/Oct/6/le-chonk/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-haiku-5-5",
+  "model": "Claude Haiku 5.5",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-10-07",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-haiku-5-5-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "max effort",
+    "alt": "White pelican with orange pouch and red cap seated on a dark diamond-frame bicycle, wing on handlebars, orange legs on pedals, spoked wheels, sun, clouds, grass, speed lines.",
+    "post": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse-wonder",
+  "model": "Muse Wonder",
+  "vendor": "Meta",
+  "lab": "",
+  "date": "2026-10-12",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "muse-wonder-1.webp",
+    "w": 914,
+    "h": 630,
+    "label": "max reasoning",
+    "alt": "White pelican with helmet, pink scarf and large orange pouch riding a red bicycle with spoked wheels and fenders, wing on handlebar, feet on pedals, road, tree, clouds, sun.",
+    "post": "https://simonwillison.net/2026/Oct/12/llm-meta-ai/",
+    "parts": [
+     5.0,
+     4.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-4-argon",
+  "model": "Gemini 4 Argon",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-10-13",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-4-argon-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "high reasoning",
+    "alt": "Pelican in red cap and striped scarf pedals a red cruiser bicycle with fenders, chain guard and a basket holding a blue fish, along a seaside promenade under a sun.",
+    "post": "https://simonwillison.net/2026/Oct/13/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kimi-k3-1-pro",
+  "model": "Kimi K3.1 Pro",
+  "vendor": "Moonshot",
+  "lab": "",
+  "date": "2026-10-23",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "kimi-k3-1-pro-1.webp",
+    "w": 914,
+    "h": 686,
+    "label": "max effort",
+    "alt": "Cartoon white pelican with long orange pouched bill riding an orange-framed bicycle, wing gripping handlebar, orange legs on pedals, spoked wheels, speed lines, sun, cloud and soft ground shadows.",
+    "post": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
+    "parts": [
+     4.5,
+     4.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-1-terra",
+  "model": "GPT-6.1 Terra",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-10-26",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-6-1-terra-1.webp",
+    "w": 960,
+    "h": 693,
+    "label": "max reasoning",
+    "alt": "Outlined white pelican with large orange pouch bill sits on a red diamond-frame bicycle, wing gripping handlebars, orange legs on pedals, sun, clouds, hills and sandy ground.",
+    "post": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
+    "parts": [
+     5.0,
+     4.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude-fable-5-2",
+  "model": "Claude Fable 5.2",
+  "vendor": "Anthropic",
+  "lab": "",
+  "date": "2026-11-09",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "claude-fable-5-2-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "xhigh effort",
+    "alt": "White pelican with red scarf and large orange pouch bill rides a red bicycle with spokes and chainring along a seaside road, webbed feet on pedals, sun, clouds, sailboat.",
+    "post": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-4-carbon",
+  "model": "Gemini 4 Carbon",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-11-10",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gemini-4-carbon-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "high thinking",
+    "alt": "White pelican in a sailor cap with large orange pouch rides a red cruiser bicycle with fenders, chain guard and a wicker basket holding fish, along a beach road with sun and clouds.",
+    "post": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-4-hydrogen",
+  "model": "Gemini 4 Hydrogen",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-11-12",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gemini-4-hydrogen-1.webp",
+    "w": 564,
+    "h": 422,
+    "label": "low thinking",
+    "alt": "White pelican with large orange bill sits on a red bicycle, long wing reaching the handlebar, orange leg on pedal, spoked wheels, green ground line.",
+    "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     3.0
+    ]
+   },
+   {
+    "img": "gemini-4-hydrogen-2.webp",
+    "w": 564,
+    "h": 422,
+    "label": "medium thinking",
+    "alt": "White pelican with long orange bill and pouch sits on a red bicycle with spoked wheels, wing reaching the handlebar, orange legs on pedals, sky with clouds and green ground.",
+    "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     4.0
+    ]
+   },
+   {
+    "img": "gemini-4-hydrogen-3.webp",
+    "w": 564,
+    "h": 450,
+    "label": "high thinking",
+    "alt": "White pelican with large orange pouch sits on a red bicycle with chain and spokes, wing reaching the handlebar, one orange leg down to a pedal.",
+    "post": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
+    "parts": [
+     4.0,
+     5.0,
+     4.5,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-2-astra",
+  "model": "GPT-6.2 Astra",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-11-17",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "gpt-6-2-astra-1.webp",
+    "w": 960,
+    "h": 640,
+    "label": "max effort",
+    "alt": "White pelican with large orange pouch and red scarf rides a teal bicycle on a beach, wing gripping the handlebar, feet on pedals, sea, hills, sun and gulls behind.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gpt-6-2-sol",
+  "model": "GPT-6.2 Sol",
+  "vendor": "OpenAI",
+  "lab": "",
+  "date": "2026-11-17",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gpt-6-2-sol-1.webp",
+    "w": 395,
+    "h": 277,
+    "label": "high effort",
+    "alt": "White pelican with large orange bill leaning forward on a teal bicycle with spoked wheels, orange legs reaching pedals, sun, clouds and sandy ground behind.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   {
+    "img": "gpt-6-2-sol-2.webp",
+    "w": 395,
+    "h": 279,
+    "label": "xhigh effort",
+    "alt": "White pelican with red scarf and long orange bill riding a teal bicycle with spoked wheels, wing on handlebars, setting sun, sea and beach.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     4.0,
+     4.0,
+     4.5,
+     4.5
+    ]
+   },
+   {
+    "img": "gpt-6-2-sol-3.webp",
+    "w": 396,
+    "h": 265,
+    "label": "max effort",
+    "alt": "White pelican in a teal scarf with long orange bill leaning over a red bicycle with spoked wheels, wing on handlebars, orange sun behind.",
+    "post": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+    "parts": [
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini-4-neon",
+  "model": "Gemini 4 Neon",
+  "vendor": "Google",
+  "lab": "",
+  "date": "2026-11-18",
+  "dateKind": "release",
+  "rep": 1,
+  "variants": [
+   {
+    "img": "gemini-4-neon-1.webp",
+    "w": 539,
+    "h": 404,
+    "label": "low thinking",
+    "alt": "White pelican with large orange pouched bill rides a red bicycle with chain and spokes, wing gripping handlebar, foot on pedal, road, grass, clouds and sun.",
+    "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+    "parts": [
+     4.5,
+     5.0,
+     5.0,
+     4.5
+    ]
+   },
+   {
+    "img": "gemini-4-neon-2.webp",
+    "w": 539,
+    "h": 404,
+    "label": "medium thinking",
+    "alt": "White pelican with orange pouch riding a red bicycle with spokes, chain, fenders and a front basket holding a fish, on a road with hills and sun.",
+    "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   },
+   {
+    "img": "gemini-4-neon-3.webp",
+    "w": 539,
+    "h": 404,
+    "label": "high thinking",
+    "alt": "White pelican with big orange pouch rides a red bicycle with chain, fenders and spokes, wing on handlebar, feet on pedals, beach, sea, road and sun behind.",
+    "post": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+    "parts": [
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glm-5-4",
+  "model": "GLM-5.4",
+  "vendor": "Z.ai",
+  "lab": "",
+  "date": "2026-11-23",
+  "dateKind": "release",
+  "rep": 0,
+  "variants": [
+   {
+    "img": "glm-5-4-1.webp",
+    "w": 960,
+    "h": 720,
+    "label": "max effort",
+    "alt": "White pelican with orange pouch sits on a red bicycle, wing reaching the handlebar, orange legs on pedals, dashed chain, spoked wheels, grass, sun, clouds and speed lines.",
+    "post": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "parts": [
+     4.0,
+     4.0,
+     5.0,
+     4.0
+    ]
+   }
+  ]
+ }
+]

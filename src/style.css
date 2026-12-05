@@ -1,0 +1,448 @@
+:root {
+  --sky: #dbe8ec;
+  --paper: #fbfaf5;
+  --ink: #13262e;
+  --soft: #4d646d;
+  --line: #b9ccd2;
+  --bill: #f2921d;
+  --sea: #17647f;
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--sky);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--sky);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+#app {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2.5rem;
+}
+
+a {
+  color: var(--sea);
+  text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Title */
+
+.top h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5.2vw, 3.75rem);
+  font-weight: 800;
+  font-stretch: 78%;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  max-width: 62ch;
+  margin: 0.9rem 0 1.5rem;
+  color: var(--soft);
+  font-size: 1.0625rem;
+}
+
+.lede q {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Player: the picture and the card that names it */
+
+.deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+/* The picture and its card sit straight in the deck, so a phone can put the controls between them. */
+.player {
+  display: contents;
+}
+
+.timeline {
+  grid-column: 1 / -1;
+}
+
+.stage {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.stage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.stage figcaption {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  border-radius: 3px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.card p {
+  margin: 0;
+}
+
+.date {
+  color: var(--soft);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.card h2 {
+  margin: 0.15rem 0 0.35rem;
+  min-height: 2.1em;
+  font-size: clamp(1.6rem, 2.9vw, 2.5rem);
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
+}
+
+.dot {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+}
+
+.vendor {
+  font-weight: 600;
+}
+
+.run {
+  min-height: 1.45em;
+  color: var(--soft);
+}
+
+.score {
+  display: grid;
+  gap: 0.3rem;
+  margin: 1rem 0;
+  padding: 0.9rem 0 0;
+  border-top: 2px solid var(--ink);
+}
+
+.score > div {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  align-items: center;
+}
+
+.score dt {
+  color: var(--soft);
+}
+
+.score dd {
+  margin: 0;
+}
+
+.score .total dd {
+  font-size: 2.6rem;
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.score .total small {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.pips {
+  display: flex;
+  gap: 4px;
+}
+
+.pips i {
+  width: 1.5rem;
+  height: 0.6rem;
+  background: var(--line);
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+
+.pips i.on {
+  background: var(--bill);
+}
+
+.pips i.half {
+  background: linear-gradient(90deg, var(--bill) 50%, var(--line) 50%);
+}
+
+.variants > p {
+  margin-bottom: 0.4rem;
+  color: var(--soft);
+}
+
+.thumbs {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.thumbs button {
+  width: 5.5rem;
+  padding: 2px;
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.thumbs button[aria-pressed='true'] {
+  border-color: var(--ink);
+}
+
+.thumbs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.thumbs span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.credit {
+  margin-top: auto !important;
+  padding-top: 1rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+/* Timeline */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.controls button,
+.controls select,
+.filter button {
+  min-height: 2.75rem;
+  padding: 0 0.9rem;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.controls .primary {
+  min-width: 7.5rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.controls #peek {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.speed {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--soft);
+}
+
+#position {
+  margin-left: auto;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+#chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.75rem;
+  overflow: visible;
+}
+
+#chart .grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+#chart .tick {
+  stroke: var(--soft);
+  stroke-width: 1;
+}
+
+#chart .axis {
+  fill: var(--soft);
+  font-size: 12px;
+}
+
+#chart .frontier {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 4;
+  stroke-linecap: round;
+}
+
+#chart .dot {
+  stroke: var(--ink);
+  stroke-width: 0.75;
+  cursor: pointer;
+}
+
+#chart .dot.dim {
+  opacity: 0.12;
+}
+
+#chart .cursor {
+  fill: none;
+  stroke-width: 3.5;
+  pointer-events: none;
+}
+
+#scrub {
+  display: block;
+  width: 100%;
+  height: 2.25rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+.filter {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+  color: var(--soft);
+}
+
+.filter > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.filter button {
+  min-height: 2.25rem;
+  padding: 0 0.7rem;
+  border-width: 1.5px;
+  border-color: var(--line);
+  font-weight: 500;
+}
+
+.filter button[aria-pressed='true'] {
+  border-color: var(--ink);
+  font-weight: 700;
+}
+
+footer {
+  max-width: 72ch;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--ink);
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 760px) {
+  #app {
+    padding: 2.75rem 1rem 2rem;
+  }
+
+  .deck {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .timeline {
+    order: 1;
+  }
+
+  .card {
+    order: 2;
+  }
+
+  .card h2 {
+    min-height: 0;
+  }
+
+  .score {
+    margin: 0.6rem 0;
+    padding-top: 0.6rem;
+  }
+
+  .score .total dd {
+    font-size: 2rem;
+  }
+
+  #chart .axis {
+    font-size: 30px;
+  }
+
+  #chart .dot {
+    r: 8px;
+  }
+
+  #chart .cursor {
+    r: 17px;
+    stroke-width: 7;
+  }
+
+  #peek {
+    order: 5;
+    flex: 1 1 100%;
+  }
+}

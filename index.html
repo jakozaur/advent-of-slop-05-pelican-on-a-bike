@@ -3,11 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Pelican on a bike, release by release</title>
+    <meta
+      name="description"
+      content="Two years of language models drawing a pelican riding a bicycle, played in order of release. Pictures from Simon Willison's benchmark."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Pelican on a bike, release by release" />
+    <meta
+      property="og:description"
+      content="Two years of language models drawing a pelican riding a bicycle, played in order of release. Pictures from Simon Willison's benchmark."
+    />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -16,7 +22,93 @@
   </head>
   <body>
     <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
-    <advent-badge day="1" name="Living fishtank"></advent-badge>
-    <main id="app"></main>
+    <advent-badge day="5" name="Pelican on a bike"></advent-badge>
+    <main id="app">
+      <header class="top">
+        <h1>Pelican on a bike, release by release</h1>
+        <p class="lede">
+          Since October 2024 Simon Willison has asked every new language model to
+          <q>Generate an SVG of a pelican riding a bicycle</q>. Here are <span id="count">all the releases</span>, in the
+          order they came out. Watch where the feet meet the pedals.
+        </p>
+      </header>
+
+      <div class="deck">
+      <section class="player" aria-label="Pelican player">
+        <figure class="stage">
+          <img id="frame" alt="" decoding="async" />
+          <figcaption id="peekTag" hidden>The release before</figcaption>
+        </figure>
+
+        <div class="card">
+          <p class="date"><span id="date"></span> <span id="dateKind"></span></p>
+          <h2 id="model"></h2>
+          <p class="vendor"><span class="dot" id="vendorDot"></span><span id="vendor"></span></p>
+          <p class="run" id="run"></p>
+
+          <dl class="score" id="score" aria-label="Score">
+            <div class="total"><dt>Score</dt><dd><span id="total"></span><small> of 20</small></dd></div>
+            <div><dt>Pelican</dt><dd class="pips" id="pPelican"></dd></div>
+            <div><dt>Bicycle</dt><dd class="pips" id="pBicycle"></dd></div>
+            <div><dt>Riding</dt><dd class="pips" id="pRiding"></dd></div>
+            <div><dt>Polish</dt><dd class="pips" id="pPolish"></dd></div>
+          </dl>
+
+          <div class="variants" id="variantsBox" hidden>
+            <p id="variantsTitle"></p>
+            <div class="thumbs" id="variants"></div>
+          </div>
+
+          <p class="credit">
+            From Simon Willison's pelican benchmark: <a id="post" target="_blank" rel="noopener">read the post</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="timeline" aria-label="Timeline">
+        <div class="controls">
+          <button type="button" id="prev" aria-label="Previous release">&#9664;</button>
+          <button type="button" id="play" class="primary">Play</button>
+          <button type="button" id="next" aria-label="Next release">&#9654;</button>
+          <label class="speed">Speed
+            <select id="speed">
+              <option value="2400">Slow</option>
+              <option value="1300" selected>Normal</option>
+              <option value="600">Fast</option>
+              <option value="220">Flipbook</option>
+            </select>
+          </label>
+          <button type="button" id="peek">Hold to see the release before</button>
+          <span id="position"></span>
+        </div>
+
+        <svg id="chart" viewBox="0 0 1000 230" role="img" aria-label="Score of every release over time"></svg>
+        <input type="range" id="scrub" min="0" max="0" value="0" step="1" aria-label="Release, oldest to newest" />
+
+        <div class="filter" role="group" aria-label="Show one lab">
+          <span>Show</span>
+          <div id="vendors"></div>
+        </div>
+      </section>
+      </div>
+
+      <footer>
+        <p>
+          All pictures come from posts tagged
+          <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/" target="_blank" rel="noopener"
+            >pelican-riding-a-bicycle</a
+          >
+          on Simon Willison's blog, where he ran the prompt and rendered the SVG each model wrote. One stop per model
+          release: the default-effort run when the post says which one that is, with the other runs beside it. Some
+          pictures are cut out of his comparison grids. Releases are ordered by the day the
+          model first came out, not the day of the post.
+        </p>
+        <p>
+          The scores are not Simon's. Claude Fable 5.2 looked at every picture twice without being told which model
+          drew it, and gave 0 to 5 for the pelican, the bicycle, the riding and the polish. The line on the chart is
+          the best score so far.
+        </p>
+      </footer>
+    </main>
   </body>
 </html>

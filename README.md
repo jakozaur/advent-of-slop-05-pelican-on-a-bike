@@ -1,29 +1,45 @@
-# My Advent of AI Slop entry
+# Pelican on a bike, release by release
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 5 of [Advent of AI Slop](https://advent-of-slop.quesma.com), "Pelican on a bike".
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Page: https://jakozaur.github.io/advent-of-slop-05-pelican-on-a-bike/
 
-## Publishing
+Two years of language models answering "Generate an SVG of a pelican riding a bicycle", played as a film in the
+order the models were released: 183 releases, 286 pictures. The chart under the picture is the timeline; each dot is
+a release, placed by date and score.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## Sources
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+- Pictures, model names, run settings and post links: Simon Willison's posts tagged
+  [pelican-riding-a-bicycle](https://simonwillison.net/tags/pelican-riding-a-bicycle/) (163 posts read, October 2024 to
+  November 2026; 128 of them supplied pictures). He ran the prompt and rendered each SVG. A few pictures in his posts are runs by other people
+  (for example Andrej Karpathy's Grok 3 runs); the linked post says so. Every frame links to its post; the full
+  list is in [`src/data.json`](src/data.json). The pictures are republished here with credit; no licence for
+  reuse was checked.
+- Release dates: the posts where they state them, otherwise the model's first public availability as known to
+  the agent or found on the web. Not independently audited.
+- Font: [Bricolage Grotesque](https://fontsource.org/fonts/bricolage-grotesque) (SIL Open Font License).
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## How the pictures were picked
 
-## More
+- Only answers to the standard prompt, except where a label says otherwise (one GPT-5-Codex run with an altered
+  prompt, a Gemini 2.5 Deep Think run by a Hacker News reader with slightly different wording, and Kimi K2.6, which
+  answered with an HTML page). Follow-ups ("now animate it"), the longer second prompt, photos and
+  image-model output are left out.
+- One stop per model release. Its picture is the default-effort run from the earliest post when the post says which
+  run that is, else the middle of the published levels, else the only one. Other runs are shown beside it.
+- 27 releases only appear in Simon's comparison grids; their pictures are cut out of those. Slide frames and
+  screenshots around 12 other pictures are cropped away. One slide label (o3) is painted over. Pictures cut from grids are small and soft.
+- Scores are not Simon's. Claude scored every picture twice without the model name, 0 to 5 each for pelican,
+  bicycle, riding and polish; the page shows the mean of the two passes. The two passes differed by 0.7 points of
+  20 on average.
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
+## How it was made
 
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+- Model: Claude Fable 5.2, in Claude Code (inside T3 Code), with GPT-6.2 Astra (Codex) as advisor on the design.
+- Sub-agents: about 125, in multi-agent workflows: reading the 163 posts, scoring pictures, cutting grids,
+  checking release dates, reviewing the page.
+- Tokens: about 6.8 million in sub-agents; the main session was not measured.
 
 ```sh
 pnpm install
