@@ -15,8 +15,8 @@ order the models were released: 183 releases, 286 pictures. The chart under the 
 a release, placed by date and score.
 
 By default the film shows 64 releases: those that set a record or came close to the best pelican of their day. A
-release is kept if it scores at least a share of the best score so far, 100% at the first release easing linearly to
-71% at the last. "All" shows all 183.
+release is kept if it scores at least a share of the best score so far, 100% at the first release bending down
+(quadratically) to 63% at the last. "All" shows all 183.
 
 ## Sources
 
@@ -36,8 +36,8 @@ release is kept if it scores at least a share of the best score so far, 100% at 
   prompt, a Gemini 2.5 Deep Think run by a Hacker News reader with slightly different wording, and Kimi K2.6, which
   answered with an HTML page). Follow-ups ("now animate it"), the longer second prompt, photos and
   image-model output are left out.
-- One stop per model release. Its picture is the default-effort run from the earliest post when the post says which
-  run that is, else the middle of the published levels, else the only one. Other runs are shown beside it.
+- One stop per model release. Its picture is the highest effort or thinking level Simon pictured, else the
+  default run from the earliest post, else the only one. Other runs are shown beside it.
 - 27 releases only appear in Simon's comparison grids; their pictures are cut out of those. Slide frames and
   screenshots around 12 other pictures are cropped away. One slide label (o3) is painted over. Pictures cut from grids are small and soft.
 - Scores are not Simon's. Three models scored every picture without the model name, 0 to 5 each for pelican,

@@ -67,7 +67,6 @@ const frame = el<HTMLImageElement>('frame');
 const chart = el<SVGSVGElement>('chart');
 const scrub = el<HTMLInputElement>('scrub');
 const playButton = el<HTMLButtonElement>('play');
-const speed = el<HTMLSelectElement>('speed');
 const position = el<HTMLOutputElement>('position');
 const variantsBox = el<HTMLElement>('variantsBox');
 const variantThumbs = el<HTMLElement>('variants');
@@ -324,7 +323,7 @@ const tick = (): void => {
     go(index + 1, false);
     if (index >= shown.length - 1) return pause();
     tick();
-  }, Number(speed.value));
+  }, 1300);
 };
 
 const play = (): void => {
@@ -340,13 +339,14 @@ const play = (): void => {
 // --- Showing one lab ---
 
 // The film, unless asked for everyone: the releases that matched or came near the best pelican of their day.
-// The bar starts at the record itself and eases to 71% of it by the last release, when good pelicans are common.
+// The bar starts at the record itself and bends down to 63% of it by the last release: it stays strict while
+// good pelicans are rare and loosens fastest at the end, when they are common.
 const nearRecord = new Set<Release>();
 {
   let best = -1;
   all.forEach((release, at) => {
     const score = total(repOf(release));
-    if (score >= (1 - 0.29 * (at / (all.length - 1))) * best) nearRecord.add(release);
+    if (score >= (1 - 0.37 * (at / (all.length - 1)) ** 2) * best) nearRecord.add(release);
     best = Math.max(best, score);
   });
 }
@@ -367,10 +367,14 @@ const applyFilter = (): void => {
   }
   for (const chip of el<HTMLElement>('vendors').children as Iterable<HTMLButtonElement>) {
     const vendor = chip.dataset.vendor === '' ? null : chip.dataset.vendor!;
-    const count = all.filter((release) => inFilm(release, vendor)).length;
+    const inside = all.filter((release) => inFilm(release, vendor));
+    const count = inside.length;
     chip.setAttribute('aria-pressed', String(vendor === lab));
     chip.disabled = count === 0;
-    chip.lastChild!.textContent = `${chip.dataset.name} ${count}`;
+    // The small labs share one chip; when only one of them is in view, it carries that lab's name.
+    const labs = new Set(inside.map((release) => release.lab));
+    const name = vendor === 'Other' && labs.size === 1 ? [...labs][0] : chip.dataset.name;
+    chip.lastChild!.textContent = `${name} ${count}`;
   }
   scrub.max = String(shown.length - 1);
   drawFrontier();
@@ -444,9 +448,6 @@ el<HTMLButtonElement>('next').addEventListener('click', () => {
 scrub.addEventListener('input', () => {
   pause();
   go(Number(scrub.value), true);
-});
-speed.addEventListener('change', () => {
-  if (playing) play();
 });
 chart.addEventListener('click', (event) => {
   const id = (event.target as Element).closest('.dot')?.getAttribute('data-id');

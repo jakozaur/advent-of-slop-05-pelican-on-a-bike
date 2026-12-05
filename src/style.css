@@ -112,6 +112,7 @@ a {
 
 .date {
   color: var(--soft);
+  font-size: 1.25rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -288,30 +289,23 @@ a {
 }
 
 .controls button,
-.controls select,
 .filter button {
-  min-height: 2.5rem;
-  padding: 0 0.9rem;
-  border: 2px solid var(--ink);
+  min-height: 2rem;
+  padding: 0 0.5rem;
+  border: 1.5px solid var(--line);
   border-radius: 4px;
   background: var(--paper);
   color: var(--ink);
   font: inherit;
-  font-weight: 600;
+  font-size: 0.875rem;
+  font-weight: 500;
   cursor: pointer;
 }
 
 .controls .primary {
-  min-width: 7.5rem;
-  background: var(--ink);
-  color: var(--paper);
-}
-
-.speed {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--soft);
+  min-width: 4rem;
+  border-color: var(--ink);
+  font-weight: 700;
 }
 
 #position {
@@ -399,14 +393,6 @@ a {
   gap: 0.25rem;
 }
 
-.filter button {
-  min-height: 2rem;
-  padding: 0 0.5rem;
-  border-width: 1.5px;
-  border-color: var(--line);
-  font-weight: 500;
-}
-
 .filter button:disabled {
   opacity: 0.4;
   cursor: default;
@@ -451,6 +437,7 @@ footer {
     max-width: none;
   }
 
+  .controls button,
   .filter button {
     min-height: 2.5rem;
   }
