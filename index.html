@@ -26,10 +26,22 @@
     <main id="app">
       <header class="top">
         <h1>Pelican on a bike, release by release</h1>
+        <p class="byline">
+          Pictures and benchmark by
+          <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>, from his
+          <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/" target="_blank" rel="noopener"
+            >pelican-riding-a-bicycle</a
+          >
+          posts.
+        </p>
         <p class="lede">
-          Since October 2024 Simon Willison has asked every new language model to
-          <q>Generate an SVG of a pelican riding a bicycle</q>. Here are <span id="count">all the releases</span>, in the
-          order they came out. Watch where the feet meet the pedals.
+          Since
+          <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/" target="_blank" rel="noopener"
+            >October 2024</a
+          >
+          Simon has asked every new language model to <q>Generate an SVG of a pelican riding a bicycle</q>. Of
+          <span id="count">all</span> model releases, this film shows the <span id="filmCount">few</span> that set a
+          record or came close to the best pelican of their day. Watch where the feet meet the pedals.
         </p>
       </header>
 
@@ -60,7 +72,9 @@
           </div>
 
           <p class="credit">
-            From Simon Willison's pelican benchmark: <a id="post" target="_blank" rel="noopener">read the post</a>
+            Picture by
+            <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>, who ran the
+            prompt and rendered it. See it in <a id="post" target="_blank" rel="noopener">his post</a>.
           </p>
         </div>
       </section>
@@ -85,28 +99,42 @@
         <svg id="chart" viewBox="0 0 1000 230" role="img" aria-label="Score of every release over time"></svg>
         <input type="range" id="scrub" min="0" max="0" value="0" step="1" aria-label="Release, oldest to newest" />
 
-        <div class="filter" role="group" aria-label="Show one lab">
+        <div class="filter" role="group" aria-label="Which pelicans">
           <span>Show</span>
+          <div id="modes"></div>
+        </div>
+        <div class="filter" role="group" aria-label="Which labs">
+          <span>From</span>
           <div id="vendors"></div>
         </div>
       </section>
       </div>
 
       <footer>
-        <p>
-          All pictures come from posts tagged
+        <p class="thanks">
+          Every picture here is
+          <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>'s work. He invented
+          the
+          <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/" target="_blank" rel="noopener"
+            >pelican on a bicycle benchmark</a
+          >, ran the prompt against each model as it came out, rendered the SVG and wrote about the result. This page
+          only puts his pictures in a row. Read the originals, with his commentary, under
           <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/" target="_blank" rel="noopener"
             >pelican-riding-a-bicycle</a
           >
-          on Simon Willison's blog, where he ran the prompt and rendered the SVG each model wrote. One stop per model
-          release: the default-effort run when the post says which one that is, with the other runs beside it. Some
-          pictures are cut out of his comparison grids. Releases are ordered by the day the
-          model first came out, not the day of the post.
+          on his blog; each picture above links to the post it came from.
+        </p>
+        <p>
+          One stop per model release: the default-effort run when the post says which one that is, with the other runs
+          beside it. Some pictures are cut out of his comparison grids. Releases are ordered by the day the model first
+          came out, not the day of the post.
         </p>
         <p>
           The scores are not Simon's. Claude Fable 5.2 looked at every picture twice without being told which model
-          drew it, and gave 0 to 5 for the pelican, the bicycle, the riding and the polish. The line on the chart is
-          the best score so far.
+          drew it, and gave 0 to 5 for the pelican, the bicycle, the riding and the polish. The dotted line on the
+          chart is the best score so far. The film keeps a release if it scores at least a set share of that best: all
+          of it at the start, easing to 73% by the last release, because good pelicans became common.
+          <q>Every pelican</q> shows the rest.
         </p>
       </footer>
     </main>

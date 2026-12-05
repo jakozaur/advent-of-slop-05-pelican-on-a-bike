@@ -4,9 +4,19 @@ Day 5 of [Advent of AI Slop](https://advent-of-slop.quesma.com), "Pelican on a b
 
 Page: https://jakozaur.github.io/advent-of-slop-05-pelican-on-a-bike/
 
+All pictures are [Simon Willison](https://simonwillison.net/)'s: he invented the
+[pelican on a bicycle benchmark](https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/), ran it against each
+model and published the results under
+[pelican-riding-a-bicycle](https://simonwillison.net/tags/pelican-riding-a-bicycle/). This page only puts them in a
+row.
+
 Two years of language models answering "Generate an SVG of a pelican riding a bicycle", played as a film in the
 order the models were released: 183 releases, 286 pictures. The chart under the picture is the timeline; each dot is
 a release, placed by date and score.
+
+By default the film shows 64 releases: those that set a record or came close to the best pelican of their day. A
+release is kept if it scores at least a share of the best score so far, 100% at the first release easing linearly to
+73% at the last. "Every pelican" shows all 183.
 
 ## Sources
 

@@ -49,9 +49,15 @@ a {
   letter-spacing: -0.02em;
 }
 
+.byline {
+  margin: 0.8rem 0 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
 .lede {
   max-width: 62ch;
-  margin: 0.9rem 0 1.5rem;
+  margin: 0.5rem 0 1.5rem;
   color: var(--soft);
   font-size: 1.0625rem;
 }
@@ -343,8 +349,14 @@ a {
   cursor: pointer;
 }
 
+#chart .dot.off {
+  opacity: 0.3;
+  r: 3px;
+  stroke: none;
+}
+
 #chart .dot.dim {
-  opacity: 0.12;
+  opacity: 0.1;
 }
 
 #chart .cursor {
@@ -383,9 +395,23 @@ a {
   font-weight: 500;
 }
 
+.filter > span {
+  min-width: 2.75rem;
+}
+
+.filter button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
 .filter button[aria-pressed='true'] {
   border-color: var(--ink);
   font-weight: 700;
+}
+
+footer .thanks {
+  color: var(--ink);
+  font-size: 1.0625rem;
 }
 
 footer {

@@ -70,6 +70,8 @@ const day = (date: string): number => Date.parse(`${date}T00:00:00Z`);
 const longDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 // What is on screen.
+let frontierOnly = true;
+let lab: string | null = null;
 let shown: Release[] = all;
 let index = 0;
 let variantIndex = 0;
@@ -126,7 +128,10 @@ const showCaption = (variant: Variant): void => {
   pips('pRiding', riding);
   pips('pPolish', polish);
   el<HTMLElement>('run').textContent = variant.label;
-  el<HTMLAnchorElement>('post').href = variant.post;
+  const post = el<HTMLAnchorElement>('post');
+  post.href = variant.post;
+  const [, year, month, date] = /\/(\d{4})\/(\w{3})\/(\d+)\//.exec(variant.post) ?? [];
+  post.textContent = year === undefined ? 'his post' : `his post of ${date} ${month} ${year}`;
 };
 
 // --- The chart: one dot per release, by date and score. It is also the map of where the player is. ---
@@ -309,23 +314,65 @@ const play = (): void => {
 
 // --- Showing one lab ---
 
-const applyFilter = (vendor: string | null): void => {
+// The film, unless asked for everyone: the releases that matched or came near the best pelican of their day.
+// The bar starts at the record itself and eases to 73% of it by the last release, when good pelicans are common.
+const nearRecord = new Set<Release>();
+{
+  let best = -1;
+  all.forEach((release, at) => {
+    const score = total(repOf(release));
+    if (score >= (1 - 0.27 * (at / (all.length - 1))) * best) nearRecord.add(release);
+    best = Math.max(best, score);
+  });
+}
+
+const inFilm = (release: Release, vendor: string | null): boolean =>
+  (!frontierOnly || nearRecord.has(release)) && (vendor === null || release.vendor === vendor);
+
+const applyFilter = (): void => {
   const current = shown[index];
-  shown = vendor === null ? all : all.filter((release) => release.vendor === vendor);
+  shown = all.filter((release) => inFilm(release, lab));
   for (const release of all) {
-    dots.get(release.id)!.classList.toggle('dim', vendor !== null && release.vendor !== vendor);
+    const dot = dots.get(release.id)!;
+    dot.classList.toggle('dim', lab !== null && release.vendor !== lab);
+    dot.classList.toggle('off', frontierOnly && !nearRecord.has(release));
   }
-  for (const chip of el<HTMLElement>('vendors').children) {
-    chip.setAttribute('aria-pressed', String((chip as HTMLElement).dataset.vendor === (vendor ?? '')));
+  for (const chip of el<HTMLElement>('modes').children) {
+    chip.setAttribute('aria-pressed', String(((chip as HTMLElement).dataset.mode === 'film') === frontierOnly));
+  }
+  for (const chip of el<HTMLElement>('vendors').children as Iterable<HTMLButtonElement>) {
+    const vendor = chip.dataset.vendor === '' ? null : chip.dataset.vendor!;
+    const count = all.filter((release) => inFilm(release, vendor)).length;
+    chip.setAttribute('aria-pressed', String(vendor === lab));
+    chip.disabled = count === 0;
+    chip.lastChild!.textContent = `${chip.dataset.name} ${count}`;
   }
   scrub.max = String(shown.length - 1);
   drawFrontier();
-  // Stay on the same release if it is still there, else start this lab's story from its beginning.
+  // Stay on the same release if it is still there, else start this story from its beginning.
   const kept = current === undefined ? -1 : shown.indexOf(current);
   go(kept === -1 ? 0 : kept, true);
 };
 
 const drawFilter = (): void => {
+  for (const [mode, name] of [
+    ['film', `Near the record ${nearRecord.size}`],
+    ['all', `Every pelican ${all.length}`],
+  ] as const) {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.dataset.mode = mode;
+    chip.textContent = name;
+    chip.addEventListener('click', () => {
+      pause();
+      frontierOnly = mode === 'film';
+      // A lab with nobody near the record has no film of its own.
+      if (lab !== null && !all.some((release) => inFilm(release, lab))) lab = null;
+      applyFilter();
+    });
+    el<HTMLElement>('modes').append(chip);
+  }
+
   const host = el<HTMLElement>('vendors');
   const counts = new Map<string, number>();
   for (const release of all) counts.set(release.vendor, (counts.get(release.vendor) ?? 0) + 1);
@@ -336,18 +383,18 @@ const drawFilter = (): void => {
     const chip = document.createElement('button');
     chip.type = 'button';
     chip.dataset.vendor = vendor;
-    chip.setAttribute('aria-pressed', String(vendor === ''));
+    chip.dataset.name = vendor === '' ? 'All labs' : vendor === 'Other' ? 'Other labs' : vendor;
     if (vendor !== '') {
       const dot = document.createElement('span');
       dot.className = 'dot';
       dot.style.background = color(vendor);
       chip.append(dot);
     }
-    const name = vendor === '' ? 'Everyone' : vendor === 'Other' ? 'Other labs' : vendor;
-    chip.append(`${name} ${vendor === '' ? all.length : counts.get(vendor)}`);
+    chip.append('');
     chip.addEventListener('click', () => {
       pause();
-      applyFilter(vendor === '' ? null : vendor);
+      lab = vendor === '' ? null : vendor;
+      applyFilter();
     });
     host.append(chip);
   }
@@ -368,9 +415,8 @@ const peekAt = (on: boolean): void => {
 
 drawChart();
 drawFilter();
-el<HTMLElement>('count').textContent = `${all.length} model releases`;
-scrub.max = String(shown.length - 1);
-drawFrontier();
+el<HTMLElement>('count').textContent = String(all.length);
+el<HTMLElement>('filmCount').textContent = String(nearRecord.size);
 
 playButton.addEventListener('click', () => (playing ? pause() : play()));
 el<HTMLButtonElement>('prev').addEventListener('click', () => {
@@ -393,7 +439,12 @@ chart.addEventListener('click', (event) => {
   if (id == null) return;
   pause();
   const release = all.find((one) => one.id === id)!;
-  if (!shown.includes(release)) applyFilter(null);
+  if (!shown.includes(release)) {
+    // A dot outside the film: widen the film just enough to hold it.
+    if (!nearRecord.has(release)) frontierOnly = false;
+    if (lab !== null && release.vendor !== lab) lab = null;
+    applyFilter();
+  }
   go(shown.indexOf(release), true);
 });
 
@@ -427,8 +478,11 @@ document.addEventListener('visibilitychange', () => {
 });
 
 // A link to one pelican opens on it and stays there. Otherwise the film starts by itself, unless motion is unwelcome.
-const wanted = all.findIndex((release) => release.id === location.hash.slice(1));
-go(wanted === -1 ? 0 : wanted, false);
+const linked = all.find((release) => release.id === location.hash.slice(1));
+if (linked !== undefined && !nearRecord.has(linked)) frontierOnly = false;
+applyFilter();
+const wanted = linked === undefined ? -1 : shown.indexOf(linked);
+if (wanted !== -1) go(wanted, false);
 if (wanted === -1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   void load(src(repOf(shown[0]!))).then(
     () => {
