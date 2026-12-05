@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pelican on a bike, release by release</title>
+    <title>64 Pelicans on a bike: May 2024 - Nov 2026</title>
     <meta
       name="description"
       content="Two years of language models drawing a pelican riding a bicycle, played in order of release. Pictures from Simon Willison's benchmark."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Pelican on a bike, release by release" />
+    <meta property="og:title" content="64 Pelicans on a bike: May 2024 - Nov 2026" />
     <meta
       property="og:description"
       content="Two years of language models drawing a pelican riding a bicycle, played in order of release. Pictures from Simon Willison's benchmark."
@@ -26,7 +26,7 @@
     <advent-badge day="5" name="Pelican on a bike"></advent-badge>
     <main id="app">
       <header class="top">
-        <h1>Pelican on a bike, release by release</h1>
+        <h1>64 Pelicans on a bike: May 2024 - Nov 2026</h1>
         <p class="byline">
           Pictures and benchmark by
           <a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a>, from his
@@ -41,14 +41,21 @@
       <section class="player" aria-label="Pelican player">
         <figure class="stage">
           <img id="frame" alt="" decoding="async" />
-          <figcaption id="peekTag" hidden>The release before</figcaption>
         </figure>
 
         <div class="card">
+          <div class="facts">
+          <div class="who">
           <p class="date"><span id="date"></span> <span id="dateKind"></span></p>
           <h2 id="model"></h2>
           <p class="vendor"><span class="dot" id="vendorDot"></span><span id="vendor"></span></p>
           <p class="run" id="run"></p>
+
+          <div class="variants" id="variantsBox" hidden>
+            <p id="variantsTitle"></p>
+            <div class="thumbs" id="variants"></div>
+          </div>
+          </div>
 
           <dl class="score" id="score" aria-label="Score">
             <div class="total" id="totalRow" tabindex="0"><dt>Score</dt><dd><span id="total"></span><small> of 20</small></dd></div>
@@ -57,10 +64,6 @@
             <div data-name="Riding" tabindex="0"><dt>Riding</dt><dd class="pips" id="pRiding"></dd></div>
             <div data-name="Polish" tabindex="0"><dt>Polish</dt><dd class="pips" id="pPolish"></dd></div>
           </dl>
-
-          <div class="variants" id="variantsBox" hidden>
-            <p id="variantsTitle"></p>
-            <div class="thumbs" id="variants"></div>
           </div>
 
           <p class="credit">
@@ -84,17 +87,16 @@
               <option value="220">Flipbook</option>
             </select>
           </label>
-          <button type="button" id="peek">Hold to see the release before</button>
+          <div class="filter" role="group" aria-label="Which pelicans">
+            <span>Show</span>
+            <div id="modes"></div>
+          </div>
           <span id="position"></span>
         </div>
 
         <svg id="chart" viewBox="0 0 1000 230" role="img" aria-label="Score of every release over time"></svg>
         <input type="range" id="scrub" min="0" max="0" value="0" step="1" aria-label="Release, oldest to newest" />
 
-        <div class="filter" role="group" aria-label="Which pelicans">
-          <span>Show</span>
-          <div id="modes"></div>
-        </div>
         <div class="filter" role="group" aria-label="Which labs">
           <span>From</span>
           <div id="vendors"></div>
@@ -132,7 +134,7 @@
           lowest rating to the highest, and hovering a row lists who gave what. The dotted line on the
           chart is the best score so far. The film keeps a release if it scores at least a set share of that best: all
           of it at the start, easing to 71% by the last release, because good pelicans became common.
-          <q>Every pelican</q> shows the rest.
+          <q>All</q> shows the rest.
         </p>
       </footer>
     </main>

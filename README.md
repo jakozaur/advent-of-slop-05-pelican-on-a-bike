@@ -16,7 +16,7 @@ a release, placed by date and score.
 
 By default the film shows 64 releases: those that set a record or came close to the best pelican of their day. A
 release is kept if it scores at least a share of the best score so far, 100% at the first release easing linearly to
-71% at the last. "Every pelican" shows all 183.
+71% at the last. "All" shows all 183.
 
 ## Sources
 

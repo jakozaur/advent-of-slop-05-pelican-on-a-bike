@@ -64,12 +64,10 @@ const svgEl = (name: string, attrs: Record<string, string | number>): SVGElement
 };
 
 const frame = el<HTMLImageElement>('frame');
-const peekTag = el<HTMLElement>('peekTag');
 const chart = el<SVGSVGElement>('chart');
 const scrub = el<HTMLInputElement>('scrub');
 const playButton = el<HTMLButtonElement>('play');
 const speed = el<HTMLSelectElement>('speed');
-const peek = el<HTMLButtonElement>('peek');
 const position = el<HTMLOutputElement>('position');
 const variantsBox = el<HTMLElement>('variantsBox');
 const variantThumbs = el<HTMLElement>('variants');
@@ -161,7 +159,10 @@ const showCaption = (variant: Variant): void => {
 
 // --- The chart: one dot per release, by date and score. It is also the map of where the player is. ---
 
-const box = { left: 34, right: 990, top: 12, bottom: 196 };
+// Short on a wide screen, so the whole player fits one window; taller on a phone, where the page scrolls anyway.
+const tall = matchMedia('(max-width: 1000px)').matches;
+const box = { left: 34, right: 990, top: 12, bottom: tall ? 196 : 92 };
+chart.setAttribute('viewBox', `0 0 1000 ${box.bottom + 34}`);
 const first = Math.min(...all.map((release) => day(release.date)));
 const last = Math.max(...all.map((release) => day(release.date)));
 const x = (date: string): number => box.left + ((day(date) - first) / (last - first)) * (box.right - box.left);
@@ -172,7 +173,7 @@ const frontier = svgEl('path', { class: 'frontier' });
 const cursor = svgEl('circle', { class: 'cursor', r: 9 });
 
 const drawChart = (): void => {
-  for (const score of [0, 5, 10, 15, 20]) {
+  for (const score of tall ? [0, 5, 10, 15, 20] : [0, 10, 20]) {
     chart.append(svgEl('line', { class: 'grid', x1: box.left, x2: box.right, y1: y(score), y2: y(score) }));
     const label = svgEl('text', { class: 'axis', x: box.left - 8, y: y(score) + 4, 'text-anchor': 'end' });
     label.textContent = String(score);
@@ -253,7 +254,6 @@ const show = (announce: boolean): void => {
   const variant = repOf(release);
   void showPicture(variant);
   showCaption(variant);
-  peekTag.hidden = true;
 
   el<HTMLElement>('date').textContent = longDate.format(day(release.date));
   el<HTMLElement>('dateKind').textContent = release.dateKind === 'published' ? '(published)' : '';
@@ -381,8 +381,8 @@ const applyFilter = (): void => {
 
 const drawFilter = (): void => {
   for (const [mode, name] of [
-    ['film', `Near the record ${nearRecord.size}`],
-    ['all', `Every pelican ${all.length}`],
+    ['film', `Top ${nearRecord.size}`],
+    ['all', `All ${all.length}`],
   ] as const) {
     const chip = document.createElement('button');
     chip.type = 'button';
@@ -425,17 +425,6 @@ const drawFilter = (): void => {
   }
 };
 
-// --- Hold to see the release before ---
-
-const peekAt = (on: boolean): void => {
-  if (on && index === 0) return;
-  if (!on && peekTag.hidden) return;
-  if (on) pause();
-  peekTag.hidden = !on;
-  const release = shown[on ? index - 1 : index]!;
-  void showPicture(on ? repOf(release) : release.variants[variantIndex]!);
-};
-
 // --- Wiring ---
 
 drawChart();
@@ -472,14 +461,6 @@ chart.addEventListener('click', (event) => {
   }
   go(shown.indexOf(release), true);
 });
-
-peek.addEventListener('pointerdown', () => peekAt(true));
-for (const end of ['pointerup', 'pointerleave', 'pointercancel', 'blur']) peek.addEventListener(end, () => peekAt(false));
-peek.addEventListener('keydown', (event) => {
-  if ((event.key === ' ' || event.key === 'Enter') && !event.repeat) peekAt(true);
-});
-peek.addEventListener('keyup', () => peekAt(false));
-peek.addEventListener('contextmenu', (event) => event.preventDefault());
 
 document.addEventListener('keydown', (event) => {
   const target = event.target as HTMLElement;
