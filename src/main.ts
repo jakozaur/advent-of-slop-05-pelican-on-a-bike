@@ -65,7 +65,6 @@ const svgEl = (name: string, attrs: Record<string, string | number>): SVGElement
 
 const frame = el<HTMLImageElement>('frame');
 const chart = el<SVGSVGElement>('chart');
-const scrub = el<HTMLInputElement>('scrub');
 const playButton = el<HTMLButtonElement>('play');
 const position = el<HTMLOutputElement>('position');
 const variantsBox = el<HTMLElement>('variantsBox');
@@ -289,8 +288,6 @@ const show = (announce: boolean): void => {
     });
   }
 
-  scrub.value = String(index);
-  scrub.setAttribute('aria-valuetext', `${release.model}, ${longDate.format(day(release.date))}`);
   position.textContent = `${index + 1} of ${shown.length}`;
   cursor.setAttribute('cx', String(x(release.date)));
   cursor.setAttribute('cy', String(y(total(variant))));
@@ -376,7 +373,6 @@ const applyFilter = (): void => {
     const name = vendor === 'Other' && labs.size === 1 ? [...labs][0] : chip.dataset.name;
     chip.lastChild!.textContent = `${name} ${count}`;
   }
-  scrub.max = String(shown.length - 1);
   drawFrontier();
   // Stay on the same release if it is still there, else start this story from its beginning.
   const kept = current === undefined ? -1 : shown.indexOf(current);
@@ -444,10 +440,6 @@ el<HTMLButtonElement>('prev').addEventListener('click', () => {
 el<HTMLButtonElement>('next').addEventListener('click', () => {
   pause();
   go(index + 1, true);
-});
-scrub.addEventListener('input', () => {
-  pause();
-  go(Number(scrub.value), true);
 });
 chart.addEventListener('click', (event) => {
   const id = (event.target as Element).closest('.dot')?.getAttribute('data-id');
